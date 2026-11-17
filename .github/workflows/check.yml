@@ -1,0 +1,26 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  rule-zero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rule Zero validator
+        run: npm run check
+      - name: Build the public Atlas
+        run: npm run build
+      - name: Refuse a reviewed status set by a bot
+        run: |
+          # A scheduled run may stage. Only a human sets reviewed.
+          if git log -1 --pretty=%an | grep -qiE 'claude|bot|action'; then
+            if git diff --unified=0 HEAD~1 HEAD -- data/ 2>/dev/null | grep -qE '^\+.*"status": *"reviewed"'; then
+              echo "This commit sets status:reviewed and was not authored by a human. Refusing."
+              exit 1
+            fi
+          fi

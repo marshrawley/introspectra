@@ -1,0 +1,16 @@
+# Static build. No framework, no server, no client JavaScript in the output.
+# If the Next.js app in CLAUDE.md's stack section lands later, this moves to Vercel
+# and the static Atlas builds as routes inside it. One decision, not yet made.
+[build]
+  command = "npm run check && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"

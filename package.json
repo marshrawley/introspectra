@@ -1,0 +1,10 @@
+{
+  "name": "introspectra",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run check && npm run build"
+  }
+}
