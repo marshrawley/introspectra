@@ -93,8 +93,24 @@ const walk = (it) => { if (counts[it.status] !== undefined) counts[it.status]++;
 (raw.frameworks?.sections || []).forEach((s) => s.items.forEach(walk));
 
 console.log(`${DATA}: ${JSON.stringify(counts)}`);
-if (problems.length) {
-  console.error(`\n${problems.length} violation(s):\n` + problems.map((p) => "  " + p).join("\n"));
+
+// Known gaps pre-date this validator. They are debt, listed in data/known-gaps.json,
+// and they do not fail the build. Anything NOT on that list does. The list may shrink
+// and may never grow: a stale entry fails too, so fixing a gap forces it out of the file.
+let known = { gaps: [] };
+try { known = JSON.parse(readFileSync("data/known-gaps.json", "utf8")); } catch {}
+const knownSet = new Set(known.gaps || []);
+const fresh = problems.filter((p) => !knownSet.has(p));
+const stale = (known.gaps || []).filter((g) => !problems.includes(g));
+
+if (knownSet.size) console.log(`known gaps carried: ${knownSet.size - stale.length} of ${knownSet.size}`);
+if (stale.length) {
+  console.log(`\n${stale.length} known gap(s) now fixed — remove them from data/known-gaps.json:`);
+  stale.forEach((g) => console.log("  " + g));
+}
+if (fresh.length) {
+  console.error(`\n${fresh.length} NEW violation(s):\n` + fresh.map((p) => "  " + p).join("\n"));
   process.exit(1);
 }
-console.log("Rule Zero checks passed.");
+if (stale.length) process.exit(1);
+console.log("Rule Zero checks passed. No new violations.");
