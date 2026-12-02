@@ -1,0 +1,44 @@
+{
+ "note": "Path pages for the Atlas (decisions D13, D16). Practice tier: written for someone preparing on their own, with notes for when a sitter is present. States no dose figure, combination or clinical claim of its own: those are linked to the Codex Risk sections and to TripSit, PsychonautWiki and DanceSafe. Drafted 2026-12-01. Nothing here is published until it is marked reviewed.",
+ "sections": [
+  {
+   "name": "before",
+   "title": "Preparations for departure",
+   "items": [
+    {"station": "whether", "label": "Is this right for you, right now?", "value": "Be honest about where your life is. A crisis, a recent loss, weeks of poor sleep or heavy stress all make a difficult experience more likely. Waiting is always an option, and it costs nothing.", "tier": "practice", "status": "draft"},
+    {"station": "whether", "label": "Your medications", "value": "Write down everything you take: prescriptions, supplements and other substances, including antidepressants, mood stabilisers and anything for the heart or blood pressure. Check each one in the Risk section of the compound's Codex page and in TripSit's combination chart. If anything is flagged, or you are not sure, talk to a doctor or pharmacist before going further. You can tell them what you are considering.", "tier": "practice", "status": "draft"},
+    {"station": "whether", "label": "Your history", "value": "Clinical trials ask every volunteer whether they or a close relative have been diagnosed with a psychotic illness or bipolar disorder, and whether they have a heart condition. If any of that applies to you, read the Risk section of the Codex page and talk to a doctor before going further.", "tier": "practice", "status": "draft"},
+    {"station": "whether", "label": "Know what you have", "value": "Substances bought outside a clinic are often not what they were sold as, and mushrooms vary widely in strength, even within one species (see Taxonomy). Test what you have with a reagent kit, and use fentanyl test strips on any powder. DanceSafe explains how to do both.", "tier": "practice", "status": "draft"},
+    {"station": "arrangements", "label": "How much is a dose?", "value": "Look up your compound on TripSit and PsychonautWiki before you decide anything; the Codex page for each compound links straight to the right page. They list amounts from threshold to strong. The first time, start at the low end. Weigh it on a milligram scale instead of guessing by eye. Effects can take a while to arrive, and taking more because nothing seems to be happening is one of the commonest ways people end up overwhelmed.", "tier": "practice", "status": "draft"},
+    {"station": "arrangements", "label": "If you will be alone", "value": "Tell one person you trust what you are doing, where you will be, and when you will message them afterwards, and agree what they should do if they do not hear from you. Save 911, Poison Help (1-800-222-1222) and the Fireside Project line (62-FIRESIDE) in your phone, and keep it charged.", "tier": "practice", "status": "draft"},
+    {"station": "arrangements", "label": "Your space", "value": "Choose a place you know, where you will not be interrupted and do not have to go anywhere. Put the car keys out of reach. Have water, a blanket, something to listen to, and somewhere comfortable to lie down.", "tier": "practice", "status": "draft"},
+    {"station": "arrangements", "label": "Clear the next day", "value": "Keep the day after free: no work, no driving, no big decisions.", "tier": "practice", "status": "draft"},
+    {"station": "last-checks", "label": "Sleep and food", "value": "Sleep properly the night before and eat lightly on the day. Do not add alcohol or anything else unless you have checked that combination on TripSit's chart.", "tier": "practice", "status": "draft"},
+    {"station": "last-checks", "label": "A last look", "value": "Go over your medications and your plan once more. If anything has changed, or the day feels wrong, postpone. There is no deadline.", "tier": "practice", "status": "draft"}
+   ]
+  },
+  {
+   "name": "during",
+   "title": "On the day",
+   "items": [
+    {"station": "the-day", "label": "Stay put", "value": "Stay in the place you prepared. Do not drive, swim, cook over a flame or go out on your own.", "tier": "practice", "status": "draft"},
+    {"station": "the-day", "label": "If it gets hard", "value": "Difficult stretches are common, and they pass as the effects wear off. Change one thing: lie down, change the music or turn it off, open a window, hold something warm, breathe slowly. Remind yourself what you took and when.", "tier": "practice", "status": "draft"},
+    {"station": "the-day", "label": "Talk to someone", "value": "Call or text the Fireside Project on 62-FIRESIDE (623-473-7433), any day from 11 a.m. to 11 p.m., for peer support from people trained for exactly this. Help now lists every number.", "tier": "practice", "status": "draft"},
+    {"station": "the-day", "label": "When to call 911", "value": "Call 911 if anyone is unconscious, not breathing normally, having a seizure or chest pain, very hot, or in danger. Say what was taken. Do not wait to see whether it passes.", "tier": "practice", "status": "draft"},
+    {"station": "the-day", "label": "If someone is with you", "value": "A sitter stays sober, stays present and does not steer. Their job is safety and quiet reassurance, not interpretation. Agree beforehand when they will call for help, and that they will.", "tier": "practice", "status": "draft"}
+   ]
+  },
+  {
+   "name": "after",
+   "title": "Integration",
+   "items": [
+    {"station": "after", "label": "Rest", "value": "Rest, eat, drink water, and go easy on yourself.", "tier": "practice", "status": "draft"},
+    {"station": "after", "label": "Write it down", "value": "Write down what happened before it fades: images, feelings, anything that seemed to matter. Do not try to make sense of it yet.", "tier": "practice", "status": "draft"},
+    {"station": "after", "label": "Hold off on big decisions", "value": "Give any major decision that came out of the experience a few weeks before you act on it.", "tier": "practice", "status": "draft"},
+    {"station": "settling", "label": "What held", "value": "Look back at what you wrote. What still feels true? Bathje and colleagues describe six areas worth checking: mind and emotions, body, meaning and spirituality, daily habits, relationships, and the natural world. Integration tends to show up as small, concrete changes in these, more than as insight alone.", "tier": "practice", "status": "draft", "source": {"label": "Bathje, Majeski and Kudowor 2022, Frontiers in Psychology", "url": "https://doi.org/10.3389/fpsyg.2022.824077"}},
+    {"station": "settling", "label": "When to get support", "value": "If you have unusual fear, distressing memories you did not have before, or you feel detached from yourself or the world for more than a few days, talk to a doctor or a licensed therapist and say what you took. In a crisis, call or text 988.", "tier": "practice", "status": "draft"},
+    {"station": "settling", "label": "Talk about it", "value": "Share it with someone you trust, or come to a monthly drop-in. Saying it out loud is often where it starts to make sense.", "tier": "practice", "status": "draft"}
+   ]
+  }
+ ]
+}

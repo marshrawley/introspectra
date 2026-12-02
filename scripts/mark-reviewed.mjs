@@ -8,7 +8,7 @@
 // pending, or a sourced value with no source_quote (unless kind is "citation").
 // Reviewer names stay off the public repo and site: reviewed_by holds a role label, and who
 // reviewed is recorded privately by Marshall.
-import { readFileSync, writeFileSync, appendFileSync } from "node:fs";
+import { readFileSync, writeFileSync, appendFileSync, existsSync } from "node:fs";
 
 const DATA = "data/atlas-data.json";
 const args = Object.fromEntries(
@@ -30,6 +30,10 @@ for (const m of d.molecules || []) for (const [sec, items] of Object.entries(m.s
   items.forEach((it, i) => all.push([`${m.id}/${sec}[${i}]`, it]));
 for (const s of d.frameworks?.sections || []) s.items.forEach((it, i) => all.push([`frameworks/${s.name}[${i}]`, it]));
 for (const s of d.paths?.sections || []) (s.items || []).forEach((it, i) => all.push([`paths/${s.name}[${i}]`, it]));
+const PATHS = "data/paths.json";
+let pathsRaw = null, pathsDoc = null;
+if (existsSync(PATHS)) { pathsRaw = readFileSync(PATHS, "utf8"); pathsDoc = JSON.parse(pathsRaw);
+  for (const s of pathsDoc.sections || []) (s.items || []).forEach((it, i) => all.push([`paths/${s.name}[${i}]`, it])); }
 
 const known = new Set(all.map(([loc]) => loc));
 for (const loc of [...hold, ...only]) if (!known.has(loc)) { console.error(`unknown location: ${loc}`); process.exit(1); }
@@ -51,6 +55,7 @@ for (const [loc, it] of all) {
 
 const indent = raw.startsWith("{\n") ? 1 : undefined;
 writeFileSync(DATA, JSON.stringify(d, null, indent) + (raw.endsWith("\n") ? "\n" : ""));
+if (pathsDoc) writeFileSync(PATHS, JSON.stringify(pathsDoc, null, 1) + "\n");
 
 const summary = [
   `Marked reviewed: ${tally.marked} (date ${date}, label "${label}")`,
