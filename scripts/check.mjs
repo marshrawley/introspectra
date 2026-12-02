@@ -68,8 +68,12 @@ function checkItem(where, it) {
       if (re.test(text)) add(where, `practice entry states a clinical value (${re})`);
     }
   }
+  // Words inside double quotation marks are the source's own, attributed by the quote marks,
+  // and are exempt from the register check (Marshall, 2026-12-01). System copy outside quotes
+  // is still checked. Single quotes are not exempt: they double as apostrophes.
+  const unquoted = text.replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, " ");
   for (const re of BANNED) {
-    if (re.test(text)) add(where, `banned register (${re})`);
+    if (re.test(unquoted)) add(where, `banned register (${re})`);
   }
 }
 
@@ -81,6 +85,11 @@ for (const m of raw.molecules || []) {
 for (const s of raw.frameworks?.sections || []) {
   s.items.forEach((it, i) => checkItem(`frameworks/${s.name}[${i}] ${it.label || ""}`.trim(), it));
 }
+// Decision D13: path and scope pages. Same rules as every other entry.
+for (const s of raw.paths?.sections || []) {
+  if (!/^[a-z0-9-]+$/.test(s.name || "")) add(`paths/${s.name}`, "section name must be a lowercase slug");
+  (s.items || []).forEach((it, i) => checkItem(`paths/${s.name}[${i}] ${it.label || ""}`.trim(), it));
+}
 for (const g of raw.taxonomy?.genera || []) {
   for (const sp of g.species || []) {
     if (!sp.source || !sp.source.url) add(`taxonomy/${sp.name}`, "species with no nomenclature source");
@@ -91,6 +100,7 @@ const counts = { reviewed: 0, unreviewed: 0, draft: 0, pending: 0 };
 const walk = (it) => { if (counts[it.status] !== undefined) counts[it.status]++; };
 (raw.molecules || []).forEach((m) => Object.values(m.sections).forEach((s) => s.forEach(walk)));
 (raw.frameworks?.sections || []).forEach((s) => s.items.forEach(walk));
+(raw.paths?.sections || []).forEach((s) => (s.items || []).forEach(walk));
 
 console.log(`${DATA}: ${JSON.stringify(counts)}`);
 

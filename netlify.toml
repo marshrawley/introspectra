@@ -1,6 +1,6 @@
 # Static build. No framework, no server, no client JavaScript in the output.
-# If the Next.js app in CLAUDE.md's stack section lands later, this moves to Vercel
-# and the static Atlas builds as routes inside it. One decision, not yet made.
+# Stack decided 2026-12-01: static on Netlify (see CLAUDE.md, Stack). Built by the
+# introspectra-staging project; the live domain is a separate cutover.
 [build]
   command = "npm run check && npm run build"
   publish = "dist"
