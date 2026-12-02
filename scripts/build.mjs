@@ -1,6 +1,7 @@
 // Builds the PUBLIC Atlas: static HTML, no client JavaScript, reviewed entries only.
 // The review gate is enforced here, in the build, not in a template or a CSS class.
-// An entry that has not been signed off by a named human cannot reach dist/.
+// An entry that has not been signed off by a human cannot reach dist/. Reviewer names are
+// kept off the public site (Marshall, 2026-12-01); only the review date is shown.
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 
@@ -28,7 +29,7 @@ const page = (title, body) => `<!doctype html>
 <title>${esc(title)} · Introspectra</title>
 <style>${CSS}</style></head><body><main>${body}
 <footer><p>Introspectra Foundation. Educational information only. Not medical or legal advice.</p>
-<p>Literature metadata retrieved from PubMed. No entry renders without a source and a named reviewer.</p>
+<p>Literature metadata retrieved from PubMed. No entry renders until it has a source and has passed review.</p>
 <p>Atlas data ${esc(d.updated)}.</p></footer></main></body></html>\n`;
 
 rmSync(OUT, { recursive: true, force: true });
@@ -46,7 +47,7 @@ for (const m of d.molecules) {
     for (const it of items) {
       body += `<h3>${esc(it.heading || it.label)}</h3><p>${esc(it.value)}</p>`;
       if (it.source) body += `<p class="src"><a href="${esc(it.source.url)}">${esc(it.source.label)}</a>`
-        + ` · reviewed by ${esc(it.reviewed_by)} ${esc(it.reviewed_at)}</p>`;
+        + ` · reviewed ${esc(it.reviewed_at)}</p>`;
       n++;
     }
   }
@@ -75,7 +76,7 @@ for (const sec of d.paths?.sections || []) {
   for (const it of items) {
     body += `<h3>${esc(it.heading || it.label)}</h3><p>${esc(it.value)}</p>`;
     if (it.source) body += `<p class="src"><a href="${esc(it.source.url)}">${esc(it.source.label)}</a>`
-      + ` · reviewed by ${esc(it.reviewed_by)} ${esc(it.reviewed_at)}</p>`;
+      + ` · reviewed ${esc(it.reviewed_at)}</p>`;
     total++;
   }
   const html = page(title, body + `<nav><a href="./">Home</a><a href="atlas.html">The Atlas</a></nav>`);
@@ -84,7 +85,7 @@ for (const sec of d.paths?.sections || []) {
 }
 
 const atlasBody = built.length
-  ? `<p class="lab">Atlas</p><h1>The Atlas</h1><p>One compound at a time. Every entry below carries its source and the name of the reviewer who signed it off.</p><ul>`
+  ? `<p class="lab">Atlas</p><h1>The Atlas</h1><p>One compound at a time. Every entry below carries its source and the date it was reviewed.</p><ul>`
       + built.map((b) => `<li><a href="${b.id}.html">${esc(b.name)}</a> — ${b.entries} entries</li>`).join("") + `</ul>`
   : `<p class="lab">Atlas</p><h1>The Atlas</h1><p>Nothing is published here yet.</p>
 <p>The Atlas currently holds entries awaiting review by the Foundation's pharmacologist. An entry is published only once a named reviewer has signed it off, so this page stays empty until that review happens. It is not a placeholder for content that exists elsewhere on the site.</p>`;

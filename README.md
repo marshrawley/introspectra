@@ -11,13 +11,15 @@ Public site, Atlas data, and the checks that keep unsourced material off the sit
                             Home opens on Before / During / After (decision D13); the
                             Atlas is at atlas.html, one page per molecule.
     data/known-gaps.json    violations that pre-date the validator. May shrink, never grow.
+    fulltext/               openly licensed full text, manifest and coverage report (weekly Action)
+    scripts/mark-reviewed.mjs   used only by the Mark reviewed Action
     runs/<date>.md          one file per unattended run: what ran, what needs review
     dist/                   build output, not committed
 
 ## The two surfaces
 
 **The review page** is private and shows everything, including unreviewed entries, each
-labelled. It is how Marshall and Justin read the corpus. It is published as a Claude
+labelled. It is how Marshall and the reviewing pharmacologist read the corpus. It is published as a Claude
 artifact and is not part of this repo's output.
 
 **The public Atlas** is `dist/`, built by `npm run build`. It contains only entries whose
@@ -38,8 +40,9 @@ unreviewed claim onto the site.
    `source_quote` under 15 words, sets `status: "unreviewed"`, and opens a pull request.
 2. CI runs `check`. Missing source, missing quote, over-long quote, a dose figure in the
    practice tier, or a `reviewed` status with no named reviewer all fail the build.
-3. A human reads the entry against its source. If it is right, they set `status: "reviewed"`
-   and add `reviewed_by` and `reviewed_at` in that pull request, and merge.
+3. A human reads the entry against its source. Marshall then runs the "Mark reviewed" Action
+   (Actions tab), which sets `status`, a `reviewed_by` role label and `reviewed_at`, and opens a
+   pull request. Reviewer names are not published.
 4. The merge builds `dist/` and the entry appears on the site.
 
 Step 3 is the only step a scheduled run may not perform. Branch protection on `main`

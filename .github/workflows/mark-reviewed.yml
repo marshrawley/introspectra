@@ -1,0 +1,77 @@
+name: Mark reviewed
+# The one way entries become "reviewed". Started by hand from the Actions tab, and only
+# Marshall's account can run it. It opens a pull request; nothing is published until that
+# pull request is merged. Reviewer names are not stored: reviewed_by holds a role label.
+on:
+  workflow_dispatch:
+    inputs:
+      reviewed_at:
+        description: "Date the review took place (YYYY-MM-DD)"
+        required: true
+      confirm:
+        description: "I confirm these entries were reviewed by Marshall and/or the pharmacologist"
+        type: boolean
+        required: true
+        default: false
+      hold:
+        description: "Locations to hold back, separated by ; (for example psilocybin/safety[3]). Leave empty for none."
+        required: false
+        default: ""
+      only:
+        description: "Optional: mark ONLY these locations, separated by ;. Leave empty to mark everything eligible."
+        required: false
+        default: ""
+      label:
+        description: "Label stored in reviewed_by (shown nowhere on the public site)"
+        required: false
+        default: "Introspectra pharmacology review"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  mark:
+    if: github.actor == 'marshrawley'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require the confirmation box
+        if: ${{ !inputs.confirm }}
+        run: |
+          echo "The confirmation box was not ticked. Nothing was changed."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Mark entries reviewed
+        env:
+          SUMMARY_FILE: ${{ runner.temp }}/summary.txt
+        run: >
+          node scripts/mark-reviewed.mjs
+          --date "${{ inputs.reviewed_at }}"
+          --label "${{ inputs.label }}"
+          --hold "${{ inputs.hold }}"
+          --only "${{ inputs.only }}"
+      - name: Validate and build
+        run: npm test
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY_FILE: ${{ runner.temp }}/summary.txt
+        run: |
+          if git diff --quiet; then echo "Nothing to mark."; exit 0; fi
+          BRANCH="review/${{ inputs.reviewed_at }}-${{ github.run_id }}"
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add data/atlas-data.json
+          git commit -m "Mark entries reviewed (${{ inputs.reviewed_at }})" \
+            -m "Started by ${{ github.actor }} from the Mark reviewed workflow, run ${{ github.run_id }}." \
+            -m "$(cat "$SUMMARY_FILE")"
+          git push -u origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "Mark entries reviewed (${{ inputs.reviewed_at }})" \
+            --body "Started by ${{ github.actor }} from the Mark reviewed workflow. Merge to publish.
+
+          $(cat "$SUMMARY_FILE")"
