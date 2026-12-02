@@ -2,32 +2,10 @@
  "recorded": "2026-11-17",
  "why": "Entries seeded before the validator existed. Each is a figure extracted from a paper with no source_quote recorded. Fixing one means re-reading its source, not editing this file. This list may shrink and may never grow.",
  "gaps": [
-  "dmt/practice[2] Preparation that has evidence behind it: sourced entry has a value but no source_quote",
-  "dmt/practice[3] Measuring whether integration is happening: sourced entry has a value but no source_quote",
-  "dmt/safety[0] guideline review: sourced entry has a value but no source_quote",
-  "frameworks/Integration[1] Measuring integration: sourced entry has a value but no source_quote",
-  "mescaline/practice[2] Preparation that has evidence behind it: sourced entry has a value but no source_quote",
-  "mescaline/practice[3] Measuring whether integration is happening: sourced entry has a value but no source_quote",
-  "mescaline/safety[0] guideline review: sourced entry has a value but no source_quote",
-  "mescaline/safety[1] observational population: sourced entry has a value but no source_quote",
-  "psilocybin/nature[0] Psilocybe cyanescens: sourced entry has a value but no source_quote",
   "psilocybin/nature[1] Psilocybe semilanceata: sourced entry has a value but no source_quote",
-  "psilocybin/nature[2] Psilocybe zapotecorum: sourced entry has a value but no source_quote",
   "psilocybin/nature[3] Psilocybe ovoideocystidiata: sourced entry has a value but no source_quote",
-  "psilocybin/nature[4] Psilocybe caerulipes: sourced entry has a value but no source_quote",
-  "psilocybin/nature[5] Psilocybe mexicana: sourced entry has a value but no source_quote",
-  "psilocybin/nature[6] Psilocybe cubensis: sourced entry has a value but no source_quote",
-  "psilocybin/nature[7] Psilocybe serbica var. bohemica: sourced entry has a value but no source_quote",
-  "psilocybin/nature[8] Psilocybe serbica var. arcana: sourced entry has a value but no source_quote",
-  "psilocybin/nature[9] Read this before the numbers: sourced entry has a value but no source_quote",
-  "psilocybin/practice[2] Preparation that has evidence behind it: sourced entry has a value but no source_quote",
-  "psilocybin/practice[3] Measuring whether integration is happening: sourced entry has a value but no source_quote",
   "psilocybin/research[0] Read this before the list: sourced entry has a value but no source url",
-  "psilocybin/research[0] Read this before the list: sourced entry has a value but no source_quote",
-  "psilocybin/safety[0] instrument validation: sourced entry has a value but no source_quote",
-  "psilocybin/safety[1] observational survey: sourced entry has a value but no source_quote",
-  "psilocybin/safety[2] guideline review: sourced entry has a value but no source_quote",
-  "psilocybin/safety[3] observational prospective: sourced entry has a value but no source_quote",
-  "psilocybin/safety[4] observational population: sourced entry has a value but no source_quote"
- ]
+  "psilocybin/research[0] Read this before the list: sourced entry has a value but no source_quote"
+ ],
+ "reconciled": "2026-12-01: 23 gaps removed because their entries now carry a source_quote (unit 2c-3, runs 2026-11-17 and 2026-11-19). Nothing added."
 }
