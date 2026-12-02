@@ -29,6 +29,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 jobs:
   mark:
@@ -75,3 +76,6 @@ jobs:
             --body "Started by ${{ github.actor }} from the Mark reviewed workflow. Merge to publish.
 
           $(cat "$SUMMARY_FILE")"
+          # A pull request opened by an Action does not start other workflows, so start the
+          # required rule-zero check on the new branch explicitly (GitHub allows this one).
+          gh workflow run check.yml --ref "$BRANCH"
