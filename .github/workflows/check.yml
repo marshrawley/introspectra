@@ -3,13 +3,14 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 jobs:
   rule-zero:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -18,11 +19,16 @@ jobs:
       - name: Build the public Atlas
         run: npm run build
       - name: Refuse a reviewed status set by a bot
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           # A scheduled run may stage. Only a human sets reviewed.
-          if git log -1 --pretty=%an | grep -qiE 'claude|bot|action'; then
-            if git diff --unified=0 HEAD~1 HEAD -- data/ 2>/dev/null | grep -qE '^\+.*"status": *"reviewed"'; then
-              echo "This commit sets status:reviewed and was not authored by a human. Refusing."
-              exit 1
-            fi
+          # Checks every real commit in the change, not GitHub's test merge commit (on a pull
+          # request opened by an Action, that merge commit is attributed to the Action's bot).
+          # Commits made by the Mark reviewed workflow carry the account that started it, and
+          # that workflow refuses to run for anyone but marshrawley.
+          if [ -z "$BASE" ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            BASE=$(git merge-base origin/main "$HEAD_SHA" 2>/dev/null || echo "$HEAD_SHA~1")
           fi
+          node scripts/guard-reviewed.mjs "$BASE" "$HEAD_SHA"
