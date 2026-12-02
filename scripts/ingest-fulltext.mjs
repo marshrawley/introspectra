@@ -51,6 +51,9 @@ export function collectCitations(d) {
 }
 
 export async function run() {
+  // A mocked network (tests) must never write into the repository's fulltext/ folder.
+  if (globalThis.__mockFetch && !process.env.INGEST_TEST_DIR) throw new Error("tests must set INGEST_TEST_DIR and run outside the repository");
+  if (process.env.INGEST_TEST_DIR) process.chdir(process.env.INGEST_TEST_DIR);
   const d = JSON.parse(readFileSync("data/atlas-data.json", "utf8"));
   const byDoi = collectCitations(d);
   const dois = [...byDoi.keys()].sort();
