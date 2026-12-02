@@ -10,10 +10,12 @@ const git = (...a) => execFileSync("git", a, { encoding: "utf8", maxBuffer: 64 *
 const BOT = /claude|bot|action/i;
 
 function reviewedAt(rev) {
-  let raw;
-  try { raw = git("show", `${rev}:data/atlas-data.json`); } catch { return new Map(); }
-  const d = JSON.parse(raw);
   const out = new Map();
+  let raw;
+  try { raw = git("show", `${rev}:data/paths.json`); for (const s of JSON.parse(raw).sections || []) (s.items || []).forEach((it) => {
+    if (it.status === "reviewed") out.set(JSON.stringify([`pathsfile/${s.name}`, it.label ?? "", it.value ?? "", ""]), `${it.reviewed_by}|${it.reviewed_at}`); }); } catch {}
+  try { raw = git("show", `${rev}:data/atlas-data.json`); } catch { return out; }
+  const d = JSON.parse(raw);
   const add = (where, it) => {
     if (it.status !== "reviewed") return;
     const key = JSON.stringify([where, it.label ?? "", it.value ?? "", it.source?.url ?? ""]);
@@ -30,7 +32,8 @@ let bad = 0;
 for (const c of commits) {
   const author = git("log", "-1", "--pretty=%an", c).trim();
   if (!BOT.test(author)) continue;
-  const touched = git("show", "--name-only", "--format=", c).split("\n").includes("data/atlas-data.json");
+  const files = git("show", "--name-only", "--format=", c).split("\n");
+  const touched = files.includes("data/atlas-data.json") || files.includes("data/paths.json");
   if (!touched) continue;
   const before = reviewedAt(`${c}^`);
   const after = reviewedAt(c);

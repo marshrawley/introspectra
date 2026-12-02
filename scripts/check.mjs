@@ -85,8 +85,14 @@ for (const m of raw.molecules || []) {
 for (const s of raw.frameworks?.sections || []) {
   s.items.forEach((it, i) => checkItem(`frameworks/${s.name}[${i}] ${it.label || ""}`.trim(), it));
 }
-// Decision D13: path and scope pages. Same rules as every other entry.
-for (const s of raw.paths?.sections || []) {
+// Decision D13: path and scope pages. Same rules as every other entry. They live in
+// data/paths.json (so the scheduled copy of the Atlas data cannot overwrite them).
+let pathsFile = { sections: [] };
+try { pathsFile = JSON.parse(readFileSync("data/paths.json", "utf8")); } catch (e) {
+  if (e.code !== "ENOENT") { console.error(`data/paths.json does not parse: ${e.message}`); process.exit(1); }
+}
+const allPathSections = [...(raw.paths?.sections || []), ...(pathsFile.sections || [])];
+for (const s of allPathSections) {
   if (!/^[a-z0-9-]+$/.test(s.name || "")) add(`paths/${s.name}`, "section name must be a lowercase slug");
   (s.items || []).forEach((it, i) => checkItem(`paths/${s.name}[${i}] ${it.label || ""}`.trim(), it));
 }
@@ -100,7 +106,7 @@ const counts = { reviewed: 0, unreviewed: 0, draft: 0, pending: 0 };
 const walk = (it) => { if (counts[it.status] !== undefined) counts[it.status]++; };
 (raw.molecules || []).forEach((m) => Object.values(m.sections).forEach((s) => s.forEach(walk)));
 (raw.frameworks?.sections || []).forEach((s) => s.items.forEach(walk));
-(raw.paths?.sections || []).forEach((s) => (s.items || []).forEach(walk));
+allPathSections.forEach((s) => (s.items || []).forEach(walk));
 
 console.log(`${DATA}: ${JSON.stringify(counts)}`);
 

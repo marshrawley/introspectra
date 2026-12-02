@@ -66,7 +66,7 @@ jobs:
           git config user.name "${{ github.actor }}"
           git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
           git checkout -b "$BRANCH"
-          git add data/atlas-data.json
+          git add data/atlas-data.json data/paths.json
           git commit -m "Mark entries reviewed (${{ inputs.reviewed_at }})" \
             -m "Started by ${{ github.actor }} from the Mark reviewed workflow, run ${{ github.run_id }}." \
             -m "$(cat "$SUMMARY_FILE")"

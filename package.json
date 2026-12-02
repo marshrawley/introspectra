@@ -6,5 +6,8 @@
     "check": "node scripts/check.mjs",
     "build": "node scripts/build.mjs",
     "test": "npm run check && npm run build"
+  },
+  "dependencies": {
+    "@rdkit/rdkit": "2026.9.3"
   }
 }

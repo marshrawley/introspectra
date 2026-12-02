@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Install build dependencies (RDKit for structure drawings)
+        run: npm ci --ignore-scripts
       - name: Rule Zero validator
         run: npm run check
       - name: Build the public Atlas

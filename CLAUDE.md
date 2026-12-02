@@ -125,9 +125,9 @@ recorded here and in the decisions doc.**
   JavaScript. Every page works with JavaScript disabled and stays under 100kb. These are the live
   site's stated targets, and the build fails if a page breaks them.
 - **Hosting:** Netlify. Repo previews and `main` builds go to the Netlify project
-  `introspectra-staging`. The project `introspectra` holds introspectra.org and still serves the
-  hand-deployed prototype. Moving the domain to the repo build is a separate cutover that needs
-  Marshall's go-ahead.
+  `introspectra-staging`. Since 2026-12-01 `introspectra-staging` also holds introspectra.org (D15); the old project
+  `introspectra` is an archive of the hand-deployed prototype. Changing where the domain points
+  needs Marshall's go-ahead.
 - **Not adopted:** Next.js, Supabase/Postgres, Vercel. They are deferred, not rejected. Revisit
   only when a feature needs server state that static files cannot provide (search over the corpus
   is the likely first case), and record the decision before writing any of it. When that happens,
@@ -146,3 +146,9 @@ tests, infrastructure, non-clinical drafting within register.
 
 Forbidden: publishing review-gated content, writing to `main` on a safety path, setting
 `status: "reviewed"`, deploying, any irreversible action.
+
+## Atlas v2 (D16, 2026-12-01)
+
+Path items live in `data/paths.json`, practice tier, `status: "draft"` until reviewed. Deploy
+previews show drafts with a label; production never does. Compound pages link to TripSit and
+PsychonautWiki for dose amounts and state none of their own.
