@@ -68,8 +68,12 @@ function checkItem(where, it) {
       if (re.test(text)) add(where, `practice entry states a clinical value (${re})`);
     }
   }
+  // Words inside double quotation marks are the source's own, attributed by the quote marks,
+  // and are exempt from the register check (Marshall, 2026-12-01). System copy outside quotes
+  // is still checked. Single quotes are not exempt: they double as apostrophes.
+  const unquoted = text.replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, " ");
   for (const re of BANNED) {
-    if (re.test(text)) add(where, `banned register (${re})`);
+    if (re.test(unquoted)) add(where, `banned register (${re})`);
   }
 }
 

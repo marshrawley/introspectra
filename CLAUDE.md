@@ -63,6 +63,9 @@ cardiotoxicity. If they do not match, one is advocacy.
 
 `scripts/check.mjs` enforces the vocabulary on entry text. A build that fails on vocabulary
 is working correctly.
+Words inside double quotation marks are a source's own wording and are exempt (decided
+2026-12-01). Use them only for verbatim words from a fetched source, never to slip system copy
+past the check.
 
 ## Editorial standing decisions
 
