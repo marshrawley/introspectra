@@ -1,0 +1,1160 @@
+{
+ "generated": "2026-12-02",
+ "papers": {
+  "10.1001/archgenpsychiatry.2010.116": {
+   "doi": "10.1001/archgenpsychiatry.2010.116",
+   "pmid": "1000",
+   "pmcid": "PMC500",
+   "cited_by": [
+    "psilocybin/dose[27]",
+    "psilocybin/research[25]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1001/jamanetworkopen.2024.49026": {
+   "doi": "10.1001/jamanetworkopen.2024.49026",
+   "pmid": "1001",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[29]",
+    "psilocybin/research[27]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1001/jamanetworkopen.2026.0972": {
+   "doi": "10.1001/jamanetworkopen.2026.0972",
+   "pmid": "1002",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[17]",
+    "psilocybin/research[15]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1001/jamanetworkopen.2026.11029": {
+   "doi": "10.1001/jamanetworkopen.2026.11029",
+   "pmid": "1003",
+   "pmcid": "PMC503",
+   "cited_by": [
+    "psilocybin/dose[18]",
+    "psilocybin/research[16]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC503.xml"
+  },
+  "10.1001/jamapsychiatry.2020.3285": {
+   "doi": "10.1001/jamapsychiatry.2020.3285",
+   "pmid": "1004",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[1]",
+    "psilocybin/research[8]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1001/jamapsychiatry.2022.2096": {
+   "doi": "10.1001/jamapsychiatry.2022.2096",
+   "pmid": "1005",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[13]",
+    "psilocybin/research[11]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1001/jamapsychiatry.2023.4685": {
+   "doi": "10.1001/jamapsychiatry.2023.4685",
+   "pmid": "1006",
+   "pmcid": "PMC506",
+   "cited_by": [
+    "psilocybin/dose[31]",
+    "psilocybin/research[29]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1002/cpt.2821": {
+   "doi": "10.1002/cpt.2821",
+   "pmid": "1007",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[6]",
+    "psilocybin/dose[7]",
+    "psilocybin/dose[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1002/psp4.12933": {
+   "doi": "10.1002/psp4.12933",
+   "pmid": "1008",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1007/s00213-014-3446-0": {
+   "doi": "10.1007/s00213-014-3446-0",
+   "pmid": "1009",
+   "pmcid": "PMC509",
+   "cited_by": [
+    "dmt/overview[4]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC509.xml"
+  },
+  "10.1007/s00702-009-0308-8": {
+   "doi": "10.1007/s00702-009-0308-8",
+   "pmid": "1010",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[6]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1007/s13311-020-00962-y": {
+   "doi": "10.1007/s13311-020-00962-y",
+   "pmid": "1011",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[23]",
+    "psilocybin/research[21]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1007/s13318-023-00822-y": {
+   "doi": "10.1007/s13318-023-00822-y",
+   "pmid": "1012",
+   "pmcid": "PMC512",
+   "cited_by": [
+    "dmt/dose[4]",
+    "dmt/dose[8]",
+    "dmt/overview[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1007/s40262-017-0540-6": {
+   "doi": "10.1007/s40262-017-0540-6",
+   "pmid": "1013",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[0]",
+    "psilocybin/dose[10]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1007/s40262-025-01544-x": {
+   "doi": "10.1007/s40262-025-01544-x",
+   "pmid": "1014",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/dose[0]",
+    "mescaline/dose[3]",
+    "mescaline/dose[4]",
+    "mescaline/dose[6]",
+    "mescaline/overview[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/bs.irn.2025.02.003": {
+   "doi": "10.1016/bs.irn.2025.02.003",
+   "pmid": "1015",
+   "pmcid": "PMC515",
+   "cited_by": [
+    "dmt/overview[8]",
+    "mescaline/overview[7]",
+    "psilocybin/overview[19]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC515.xml"
+  },
+  "10.1016/j.biopha.2022.113612": {
+   "doi": "10.1016/j.biopha.2022.113612",
+   "pmid": "1016",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/overview[15]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.brainresbull.2016.04.016": {
+   "doi": "10.1016/j.brainresbull.2016.04.016",
+   "pmid": "1017",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[11]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.drugalcdep.2026.113387": {
+   "doi": "10.1016/j.drugalcdep.2026.113387",
+   "pmid": "1018",
+   "pmcid": "PMC518",
+   "cited_by": [
+    "psilocybin/dose[14]",
+    "psilocybin/research[12]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1016/j.euroneuro.2023.04.019": {
+   "doi": "10.1016/j.euroneuro.2023.04.019",
+   "pmid": "1019",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/research[35]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.genhosppsych.2025.08.001": {
+   "doi": "10.1016/j.genhosppsych.2025.08.001",
+   "pmid": "1020",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[28]",
+    "psilocybin/research[26]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.genhosppsych.2025.10.010": {
+   "doi": "10.1016/j.genhosppsych.2025.10.010",
+   "pmid": "1021",
+   "pmcid": "PMC521",
+   "cited_by": [
+    "frameworks/Set and setting[8]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC521.xml"
+  },
+  "10.1016/j.jad.2024.09.133": {
+   "doi": "10.1016/j.jad.2024.09.133",
+   "pmid": "1022",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[34]",
+    "psilocybin/research[32]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.jpsychires.2023.03.031": {
+   "doi": "10.1016/j.jpsychires.2023.03.031",
+   "pmid": "1023",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[21]",
+    "psilocybin/research[19]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.medj.2024.01.005": {
+   "doi": "10.1016/j.medj.2024.01.005",
+   "pmid": "1024",
+   "pmcid": "PMC524",
+   "cited_by": [
+    "psilocybin/dose[5]",
+    "psilocybin/research[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1016/j.neuropharm.2022.109294": {
+   "doi": "10.1016/j.neuropharm.2022.109294",
+   "pmid": "1025",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/overview[8]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.pnpbp.2025.111419": {
+   "doi": "10.1016/j.pnpbp.2025.111419",
+   "pmid": "1026",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/safety[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/j.psychres.2023.115531": {
+   "doi": "10.1016/j.psychres.2023.115531",
+   "pmid": "1027",
+   "pmcid": "PMC527",
+   "cited_by": [
+    "psilocybin/research[6]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC527.xml"
+  },
+  "10.1016/s0031-6865(97)00014-9": {
+   "doi": "10.1016/s0031-6865(97)00014-9",
+   "pmid": "1028",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[11]",
+    "psilocybin/dose[8]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1016/s0378-8741(98)00168-8": {
+   "doi": "10.1016/s0378-8741(98)00168-8",
+   "pmid": "1029",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/dose[13]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1017/s0033291718001356": {
+   "doi": "10.1017/s0033291718001356",
+   "pmid": "1030",
+   "pmcid": "PMC530",
+   "cited_by": [
+    "dmt/dose[10]",
+    "dmt/dose[9]",
+    "dmt/research[0]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1021/acsptsci.0c00187": {
+   "doi": "10.1021/acsptsci.0c00187",
+   "pmid": "1031",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Set and setting[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41386-019-0324-9": {
+   "doi": "10.1038/s41386-019-0324-9",
+   "pmid": "1032",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/overview[10]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41386-022-01297-2": {
+   "doi": "10.1038/s41386-022-01297-2",
+   "pmid": "1033",
+   "pmcid": "PMC533",
+   "cited_by": [
+    "psilocybin/dose[36]",
+    "psilocybin/research[34]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC533.xml"
+  },
+  "10.1038/s41386-023-01607-2": {
+   "doi": "10.1038/s41386-023-01607-2",
+   "pmid": "1034",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/dose[2]",
+    "mescaline/overview[3]",
+    "mescaline/research[1]",
+    "psilocybin/overview[14]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41386-024-02041-8": {
+   "doi": "10.1038/s41386-024-02041-8",
+   "pmid": "1035",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/dose[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41386-025-02091-6": {
+   "doi": "10.1038/s41386-025-02091-6",
+   "pmid": "1036",
+   "pmcid": "PMC536",
+   "cited_by": [
+    "dmt/dose[6]",
+    "dmt/research[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1038/s41398-023-02477-4": {
+   "doi": "10.1038/s41398-023-02477-4",
+   "pmid": "1037",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/dose[0]",
+    "dmt/dose[1]",
+    "dmt/dose[7]",
+    "dmt/research[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41398-024-03116-2": {
+   "doi": "10.1038/s41398-024-03116-2",
+   "pmid": "1038",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/dose[1]",
+    "mescaline/dose[5]",
+    "mescaline/overview[1]",
+    "mescaline/research[0]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41398-026-03987-7": {
+   "doi": "10.1038/s41398-026-03987-7",
+   "pmid": "1039",
+   "pmcid": "PMC539",
+   "cited_by": [
+    "dmt/dose[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC539.xml"
+  },
+  "10.1038/s41591-023-02455-9": {
+   "doi": "10.1038/s41591-023-02455-9",
+   "pmid": "1040",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[22]",
+    "psilocybin/research[20]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1038/s41598-024-53363-y": {
+   "doi": "10.1038/s41598-024-53363-y",
+   "pmid": "1041",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/research[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1056/nejmoa2032994": {
+   "doi": "10.1056/nejmoa2032994",
+   "pmid": "1042",
+   "pmcid": "PMC542",
+   "cited_by": [
+    "psilocybin/dose[4]",
+    "psilocybin/research[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1056/nejmoa2206443": {
+   "doi": "10.1056/nejmoa2206443",
+   "pmid": "1043",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[3]",
+    "psilocybin/research[7]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1073/pnas.2218949120": {
+   "doi": "10.1073/pnas.2218949120",
+   "pmid": "1044",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1080/14656566.2023.2281582": {
+   "doi": "10.1080/14656566.2023.2281582",
+   "pmid": "1045",
+   "pmcid": "PMC545",
+   "cited_by": [
+    "dmt/research[4]",
+    "mescaline/research[3]",
+    "psilocybin/research[4]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC545.xml"
+  },
+  "10.1080/17512433.2023.2295997": {
+   "doi": "10.1080/17512433.2023.2295997",
+   "pmid": "1046",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Set and setting[7]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1089/acm.2006.6203": {
+   "doi": "10.1089/acm.2006.6203",
+   "pmid": "1047",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Grof's cartography of the psyche[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1089/acm.2014.0297": {
+   "doi": "10.1089/acm.2014.0297",
+   "pmid": "1048",
+   "pmcid": "PMC548",
+   "cited_by": [
+    "frameworks/Grof's cartography of the psyche[10]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1093/toxsci/kfaf118": {
+   "doi": "10.1093/toxsci/kfaf118",
+   "pmid": "1049",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/nature[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1111/acps.13778": {
+   "doi": "10.1111/acps.13778",
+   "pmid": "1050",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/research[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1111/cts.13410": {
+   "doi": "10.1111/cts.13410",
+   "pmid": "1051",
+   "pmcid": "PMC551",
+   "cited_by": [
+    "dmt/overview[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC551.xml"
+  },
+  "10.1111/cts.70234": {
+   "doi": "10.1111/cts.70234",
+   "pmid": "1052",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/dose[5]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1111/head.14420": {
+   "doi": "10.1111/head.14420",
+   "pmid": "1053",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[25]",
+    "psilocybin/research[23]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1111/head.14837": {
+   "doi": "10.1111/head.14837",
+   "pmid": "1054",
+   "pmcid": "PMC554",
+   "cited_by": [
+    "psilocybin/dose[35]",
+    "psilocybin/research[33]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1111/head.70024": {
+   "doi": "10.1111/head.70024",
+   "pmid": "1055",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[24]",
+    "psilocybin/research[22]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1111/j.1360-0443.2006.01652.x": {
+   "doi": "10.1111/j.1360-0443.2006.01652.x",
+   "pmid": "1056",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/safety[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1111/j.1468-5906.2012.01685.x": {
+   "doi": "10.1111/j.1468-5906.2012.01685.x",
+   "pmid": "1057",
+   "pmcid": "PMC557",
+   "cited_by": [
+    "frameworks/Mystical-type experience[0]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC557.xml"
+  },
+  "10.1124/jpet.103.049882": {
+   "doi": "10.1124/jpet.103.049882",
+   "pmid": "1058",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/dose[11]",
+    "dmt/dose[12]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1124/jpet.122.001454": {
+   "doi": "10.1124/jpet.122.001454",
+   "pmid": "1059",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[5]",
+    "psilocybin/overview[16]",
+    "psilocybin/overview[17]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1136/bmj-2023-078084": {
+   "doi": "10.1136/bmj-2023-078084",
+   "pmid": "1060",
+   "pmcid": "PMC560",
+   "cited_by": [
+    "psilocybin/research[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1176/appi.ajp.20231063": {
+   "doi": "10.1176/appi.ajp.20231063",
+   "pmid": "1061",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[33]",
+    "psilocybin/research[31]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881108093587": {
+   "doi": "10.1177/0269881108093587",
+   "pmid": "1062",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/safety[0]",
+    "mescaline/safety[0]",
+    "psilocybin/safety[2]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881114548296": {
+   "doi": "10.1177/0269881114548296",
+   "pmid": "1063",
+   "pmcid": "PMC563",
+   "cited_by": [
+    "psilocybin/dose[15]",
+    "psilocybin/research[13]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC563.xml"
+  },
+  "10.1177/0269881114565653": {
+   "doi": "10.1177/0269881114565653",
+   "pmid": "1064",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/safety[1]",
+    "psilocybin/safety[4]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881115609019": {
+   "doi": "10.1177/0269881115609019",
+   "pmid": "1065",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Mystical-type experience[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881116662634": {
+   "doi": "10.1177/0269881116662634",
+   "pmid": "1066",
+   "pmcid": "PMC566",
+   "cited_by": [
+    "psilocybin/safety[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1177/0269881116675512": {
+   "doi": "10.1177/0269881116675512",
+   "pmid": "1067",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[26]",
+    "psilocybin/research[24]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881116675513": {
+   "doi": "10.1177/0269881116675513",
+   "pmid": "1068",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[2]",
+    "psilocybin/research[10]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881116677852": {
+   "doi": "10.1177/0269881116677852",
+   "pmid": "1069",
+   "pmcid": "PMC569",
+   "cited_by": [
+    "frameworks/Set and setting[0]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC569.xml"
+  },
+  "10.1177/0269881116678781": {
+   "doi": "10.1177/0269881116678781",
+   "pmid": "1070",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/safety[0]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881117736919": {
+   "doi": "10.1177/0269881117736919",
+   "pmid": "1071",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[10]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/0269881118754710": {
+   "doi": "10.1177/0269881118754710",
+   "pmid": "1072",
+   "pmcid": "PMC572",
+   "cited_by": [
+    "frameworks/Set and setting[4]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1177/02698811251338214": {
+   "doi": "10.1177/02698811251338214",
+   "pmid": "1073",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Set and setting[6]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/02698811251362390": {
+   "doi": "10.1177/02698811251362390",
+   "pmid": "1074",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[30]",
+    "psilocybin/research[28]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/02698811261424214": {
+   "doi": "10.1177/02698811261424214",
+   "pmid": "1075",
+   "pmcid": "PMC575",
+   "cited_by": [
+    "psilocybin/dose[20]",
+    "psilocybin/research[18]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC575.xml"
+  },
+  "10.1177/1363461520983684": {
+   "doi": "10.1177/1363461520983684",
+   "pmid": "1076",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Set and setting[5]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/2045125316689030": {
+   "doi": "10.1177/2045125316689030",
+   "pmid": "1077",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/safety[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1177/2050324516683325": {
+   "doi": "10.1177/2050324516683325",
+   "pmid": "1078",
+   "pmcid": "PMC578",
+   "cited_by": [
+    "frameworks/Set and setting[1]",
+    "frameworks/Set and setting[2]",
+    "frameworks/Set and setting[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.1371/journal.pone.0009019": {
+   "doi": "10.1371/journal.pone.0009019",
+   "pmid": "1079",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/overview[7]",
+    "mescaline/overview[6]",
+    "psilocybin/overview[18]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.1523/jneurosci.3007-12.2013": {
+   "doi": "10.1523/jneurosci.3007-12.2013",
+   "pmid": "1080",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/overview[11]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.2174/1570159x22666231027111147": {
+   "doi": "10.2174/1570159x22666231027111147",
+   "pmid": "1081",
+   "pmcid": "PMC581",
+   "cited_by": [
+    "dmt/research[5]",
+    "psilocybin/research[5]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC581.xml"
+  },
+  "10.2174/1874467211666181010154139": {
+   "doi": "10.2174/1874467211666181010154139",
+   "pmid": "1082",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/overview[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.3109/00952990.2016.1170135": {
+   "doi": "10.3109/00952990.2016.1170135",
+   "pmid": "1083",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[16]",
+    "psilocybin/research[14]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.3389/fphar.2018.00897": {
+   "doi": "10.3389/fphar.2018.00897",
+   "pmid": "1084",
+   "pmcid": "PMC584",
+   "cited_by": [
+    "dmt/practice[2]",
+    "mescaline/practice[2]",
+    "psilocybin/practice[2]",
+    "psilocybin/safety[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.3389/fphar.2021.651037": {
+   "doi": "10.3389/fphar.2021.651037",
+   "pmid": "1085",
+   "pmcid": null,
+   "cited_by": [
+    "frameworks/Set and setting[10]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.3389/fphar.2021.794254": {
+   "doi": "10.3389/fphar.2021.794254",
+   "pmid": "1086",
+   "pmcid": null,
+   "cited_by": [
+    "mescaline/overview[4]",
+    "mescaline/overview[5]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.3389/fpsyg.2022.824077": {
+   "doi": "10.3389/fpsyg.2022.824077",
+   "pmid": "1087",
+   "pmcid": "PMC587",
+   "cited_by": [
+    "dmt/practice[1]",
+    "frameworks/Integration[0]",
+    "mescaline/practice[1]",
+    "psilocybin/practice[1]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": "cc by",
+   "retrieved_at": "2026-12-02",
+   "status": "full_text",
+   "file": "fulltext/PMC587.xml"
+  },
+  "10.3389/fpsyg.2022.863247": {
+   "doi": "10.3389/fpsyg.2022.863247",
+   "pmid": "1088",
+   "pmcid": null,
+   "cited_by": [
+    "dmt/practice[3]",
+    "frameworks/Integration[1]",
+    "mescaline/practice[3]",
+    "psilocybin/practice[3]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.3390/ijms232214068": {
+   "doi": "10.3390/ijms232214068",
+   "pmid": "1089",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/nature[0]",
+    "psilocybin/nature[1]",
+    "psilocybin/nature[2]",
+    "psilocybin/nature[3]",
+    "psilocybin/nature[4]",
+    "psilocybin/nature[5]",
+    "psilocybin/nature[6]",
+    "psilocybin/nature[7]",
+    "psilocybin/nature[8]",
+    "psilocybin/nature[9]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.3390/pharmaceutics17040411": {
+   "doi": "10.3390/pharmaceutics17040411",
+   "pmid": "1090",
+   "pmcid": "PMC590",
+   "cited_by": [
+    "psilocybin/overview[12]",
+    "psilocybin/overview[13]"
+   ],
+   "checked_at": "2026-12-02",
+   "license": null,
+   "status": "abstract_only",
+   "reason": "PMC copy is not open access"
+  },
+  "10.4088/jcp.25m16227": {
+   "doi": "10.4088/jcp.25m16227",
+   "pmid": "1091",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[32]",
+    "psilocybin/research[30]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  },
+  "10.4088/jcp.v67n1110": {
+   "doi": "10.4088/jcp.v67n1110",
+   "pmid": "1092",
+   "pmcid": null,
+   "cited_by": [
+    "psilocybin/dose[19]",
+    "psilocybin/research[17]"
+   ],
+   "checked_at": "2026-12-02",
+   "status": "abstract_only",
+   "reason": "no PMC copy"
+  }
+ }
+}

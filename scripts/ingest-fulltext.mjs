@@ -19,7 +19,9 @@ const doFetch = globalThis.__mockFetch || fetch;
 
 async function getJSON(url) {
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const r = await doFetch(url, { headers: { "User-Agent": `${TOOL} (github.com/marshrawley/introspectra)` } });
+    let r;
+    try { r = await doFetch(url, { headers: { "User-Agent": `${TOOL} (github.com/marshrawley/introspectra)` }, signal: AbortSignal.timeout(30000) }); }
+    catch (e) { console.log(`  timeout or network error (attempt ${attempt}): ${url}`); await sleep(1500 * attempt); continue; }
     if (r.ok) return r.json();
     if (r.status === 429 || r.status >= 500) { await sleep(1500 * attempt); continue; }
     throw new Error(`${r.status} for ${url}`);
@@ -27,7 +29,7 @@ async function getJSON(url) {
   throw new Error(`gave up on ${url}`);
 }
 async function getText(url) {
-  const r = await doFetch(url, { headers: { "User-Agent": `${TOOL} (github.com/marshrawley/introspectra)` } });
+  const r = await doFetch(url, { headers: { "User-Agent": `${TOOL} (github.com/marshrawley/introspectra)` }, signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error(`${r.status} for ${url}`);
   return r.text();
 }
@@ -55,6 +57,7 @@ export async function run() {
   mkdirSync(OUT, { recursive: true });
   const prev = existsSync(`${OUT}/manifest.json`) ? JSON.parse(readFileSync(`${OUT}/manifest.json`, "utf8")) : { papers: {} };
 
+  console.log(`${dois.length} cited DOIs`);
   // 1. DOI -> PMCID, 100 at a time.
   const ids = {};
   for (let i = 0; i < dois.length; i += 100) {
@@ -98,6 +101,7 @@ export async function run() {
       Object.assign(entry, { status: "error", reason: String(e.message || e) });
     }
     papers[doi] = entry;
+    console.log(`${Object.keys(papers).length}/${dois.length} ${entry.status.padEnd(13)} ${doi}`);
     await sleep(350);
   }
 
