@@ -8,8 +8,9 @@ Public site, Atlas data, and the checks that keep unsourced material off the sit
     data/atlas-data.json    the Atlas. Source of truth. Scheduled runs append to it.
     scripts/check.mjs       Rule Zero validator. Runs in CI. A violation blocks the merge.
     scripts/build.mjs       builds dist/ — static HTML, no client JS, reviewed entries only.
-                            Home opens on Before / During / After (decision D13); the
-                            Atlas is at atlas.html, one page per molecule.
+                            Home is the map of Before / During / After (D13). Codex (one page
+                            per compound), Frameworks, Taxonomy, Help and Alliance (D14).
+    static/                 copied into dist/ as is: self-hosted fonts (SIL OFL), no third-party requests
     data/known-gaps.json    violations that pre-date the validator. May shrink, never grow.
     fulltext/               openly licensed full text, manifest and coverage report (weekly Action)
     scripts/mark-reviewed.mjs   used only by the Mark reviewed Action
