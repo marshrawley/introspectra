@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 jobs:
   ingest:
@@ -36,3 +37,6 @@ jobs:
           gh pr create --base main --head "$BRANCH" \
             --title "Full-text ingestion $DATE" \
             --body-file fulltext/COVERAGE.md
+          # A pull request opened by an Action does not start other workflows, so start the
+          # required rule-zero check on the new branch explicitly (GitHub allows this one).
+          gh workflow run check.yml --ref "$BRANCH"
