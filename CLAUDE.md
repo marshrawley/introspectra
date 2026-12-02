@@ -104,16 +104,26 @@ the public site are both built from it.
 
 ## Stack
 
-Current: static HTML built by `scripts/build.mjs`, no client JavaScript, each page under
-100kb, deployed from this repo. Those two budgets are the live site's own stated targets and
-the build fails if a page exceeds them.
+**Decided by Marshall, 2026-12-01. Locked; do not build on any other stack without a new decision
+recorded here and in the decisions doc.**
 
-Planned, per the Drive document: Next.js App Router, TypeScript, Tailwind,
-Supabase/Postgres, tsvector and GIN for keyword search, pgvector for semantic retrieval.
-When that lands, the static Atlas becomes routes inside it and the citation-flow rules move
-into the query layer as middleware, rejecting the insert rather than filtering in the UI.
-Not yet decided: whether hosting is Netlify, as the decisions document says, or Vercel, as
-the Drive stack section says.
+- **Public site:** static HTML built by `scripts/build.mjs` from `data/atlas-data.json`. No client
+  JavaScript. Every page works with JavaScript disabled and stays under 100kb. These are the live
+  site's stated targets, and the build fails if a page breaks them.
+- **Hosting:** Netlify. Repo previews and `main` builds go to the Netlify project
+  `introspectra-staging`. The project `introspectra` holds introspectra.org and still serves the
+  hand-deployed prototype. Moving the domain to the repo build is a separate cutover that needs
+  Marshall's go-ahead.
+- **Not adopted:** Next.js, Supabase/Postgres, Vercel. They are deferred, not rejected. Revisit
+  only when a feature needs server state that static files cannot provide (search over the corpus
+  is the likely first case), and record the decision before writing any of it. When that happens,
+  the citation-flow rules move into the query layer as middleware that rejects the insert, not a
+  UI filter.
+- **The private review page** is a Claude artifact and may use JavaScript and a large data file.
+  The budgets above apply to the public site only.
+- **Known defect, not yet fixed:** in the hand-deployed prototype, with JavaScript disabled the
+  corpus renders zero records and the safety page cannot be reached. Any page that replaces it
+  must meet the no-JS rule above. The safety page is never reachable only through JavaScript.
 
 ## Unattended sessions
 
