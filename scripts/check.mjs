@@ -81,6 +81,11 @@ for (const m of raw.molecules || []) {
 for (const s of raw.frameworks?.sections || []) {
   s.items.forEach((it, i) => checkItem(`frameworks/${s.name}[${i}] ${it.label || ""}`.trim(), it));
 }
+// Decision D13: path and scope pages. Same rules as every other entry.
+for (const s of raw.paths?.sections || []) {
+  if (!/^[a-z0-9-]+$/.test(s.name || "")) add(`paths/${s.name}`, "section name must be a lowercase slug");
+  (s.items || []).forEach((it, i) => checkItem(`paths/${s.name}[${i}] ${it.label || ""}`.trim(), it));
+}
 for (const g of raw.taxonomy?.genera || []) {
   for (const sp of g.species || []) {
     if (!sp.source || !sp.source.url) add(`taxonomy/${sp.name}`, "species with no nomenclature source");
@@ -91,6 +96,7 @@ const counts = { reviewed: 0, unreviewed: 0, draft: 0, pending: 0 };
 const walk = (it) => { if (counts[it.status] !== undefined) counts[it.status]++; };
 (raw.molecules || []).forEach((m) => Object.values(m.sections).forEach((s) => s.forEach(walk)));
 (raw.frameworks?.sections || []).forEach((s) => s.items.forEach(walk));
+(raw.paths?.sections || []).forEach((s) => (s.items || []).forEach(walk));
 
 console.log(`${DATA}: ${JSON.stringify(counts)}`);
 

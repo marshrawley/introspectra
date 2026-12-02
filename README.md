@@ -7,7 +7,9 @@ Public site, Atlas data, and the checks that keep unsourced material off the sit
     CLAUDE.md               repo constitution, loaded into every Claude Code session
     data/atlas-data.json    the Atlas. Source of truth. Scheduled runs append to it.
     scripts/check.mjs       Rule Zero validator. Runs in CI. A violation blocks the merge.
-    scripts/build.mjs       builds dist/ — static HTML, no client JS, reviewed entries only
+    scripts/build.mjs       builds dist/ — static HTML, no client JS, reviewed entries only.
+                            Home opens on Before / During / After (decision D13); the
+                            Atlas is at atlas.html, one page per molecule.
     data/known-gaps.json    violations that pre-date the validator. May shrink, never grow.
     runs/<date>.md          one file per unattended run: what ran, what needs review
     dist/                   build output, not committed
