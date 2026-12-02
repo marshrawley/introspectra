@@ -1,0 +1,38 @@
+name: Full-text ingestion
+# Weekly, and on demand from the Actions tab. Fetches openly licensed full text for every paper
+# the Atlas cites and opens a pull request with the coverage report. Never edits the Atlas data.
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # Mondays 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch full text
+        run: node scripts/ingest-fulltext.mjs
+      - name: Open a pull request if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add fulltext
+          if git diff --cached --quiet; then echo "No change in coverage."; exit 0; fi
+          DATE=$(date -u +%F)
+          BRANCH="ingest/$DATE-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git commit -m "Full-text ingestion $DATE"
+          git push -u origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "Full-text ingestion $DATE" \
+            --body-file fulltext/COVERAGE.md

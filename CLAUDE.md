@@ -41,6 +41,17 @@ Anything on a safety path — risk, contraindications, dose or interaction figur
 PhD pharmacologist sign-off, recorded in `reviewed_by` and `reviewed_at`. There is no
 "pending review" publication of a dose or interaction figure.
 
+**How entries become reviewed (2026-12-01).** Only through the "Mark reviewed" GitHub Action,
+which only Marshall's account can start. It opens a pull request; merging it publishes. Reviewer
+names never appear on the public site or in this public repository: `reviewed_by` holds a role
+label, the site shows only the review date, and who reviewed is recorded privately. Do not write a
+reviewer's name into entry notes, run logs or pull requests; write "the reviewing pharmacologist".
+
+**Full text (decision D14).** `scripts/ingest-fulltext.mjs` runs weekly in GitHub Actions and
+stores openly licensed full text (JATS XML from Europe PMC) in `fulltext/`, with
+`fulltext/manifest.json` and `fulltext/COVERAGE.md`. Read full text from there before falling back
+to an abstract. Never commit a paywalled or unlicensed paper: this repository is public.
+
 Unattended sessions may stage review-gated content. They may never publish it. Write to a
 branch, never to `main` on a safety path, and never set `status: "reviewed"`.
 
