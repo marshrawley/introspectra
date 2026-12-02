@@ -11,6 +11,12 @@
 // labelled, so they can be read before review. Production never shows them.
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import initRDKit from "@rdkit/rdkit";
+
+// Structure diagrams (D17): drawn here, at build time, from the compound's REVIEWED SMILES.
+// The drawing is a picture of a reviewed value, not a new claim, and it is checked: RDKit must
+// derive the reviewed InChIKey from that SMILES, or the build fails rather than draw it.
+const RDKit = await initRDKit();
 
 const OUT = "dist";
 const d = JSON.parse(readFileSync("data/atlas-data.json", "utf8"));
@@ -120,6 +126,12 @@ details.src>summary::-webkit-details-marker{display:none}
 details.src>summary::after{content:" +";color:var(--amber-dim)}details.src[open]>summary::after{content:" \\2212"}
 details.src p{margin:6px 0 0;line-height:1.6}details.src a{color:var(--dim)}
 .empty{color:var(--faint);font-style:italic}
+.intro.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:center}
+@media(max-width:860px){.intro.hero{grid-template-columns:1fr}}
+figure.struct{margin:0;padding:12px 14px}figure.struct svg{width:100%;height:auto;display:block}
+figure.struct figcaption{font-family:var(--mono);font-size:12px;color:var(--faint);line-height:1.6}
+figure.struct figcaption strong{font-family:var(--serif);font-size:18px;color:var(--type);font-weight:400}
+figure.struct figcaption a{color:var(--dim)}
 .urgent{border:2px solid var(--amber);padding:20px 22px;margin:20px 0}
 .urgent h2{margin-bottom:8px}.urgent p{margin:0}
 .big{font-size:30px;line-height:1.2;font-weight:600}
@@ -199,6 +211,32 @@ ${m.id === "psilocybin" ? `<li>Mushrooms vary widely in strength, even within on
 <div class="btns"><a class="btn" href="${L.tripsit}">TripSit: ${esc(m.name)}</a><a class="btn" href="${L.pw}">PsychonautWiki</a><a class="btn" href="https://combo.tripsit.me">Combination chart</a></div>${habits}</div>`;
 };
 
+const ident = (m, label) => (m.sections.overview || []).find((it) => it.label === label && published(it));
+function structure(m) {
+  const smi = ident(m, "SMILES"), key = ident(m, "InChIKey"), formula = ident(m, "Molecular formula");
+  if (!smi) return "";
+  const mol = RDKit.get_mol(smi.value);
+  if (!mol || !mol.is_valid()) throw new Error(`${m.id}: reviewed SMILES does not parse`);
+  const got = RDKit.get_inchikey_for_inchi(mol.get_inchi());
+  if (key && got !== key.value) throw new Error(`${m.id}: SMILES gives InChIKey ${got}, reviewed InChIKey is ${key.value}; not drawing`);
+  const svg = mol.get_svg_with_highlights(JSON.stringify({
+    width: 360, height: 260, backgroundColour: [0, 0, 0, 0], bondLineWidth: 1.6, fixedBondLength: 30,
+    symbolColour: [0.86, 0.89, 0.92], annotationColour: [0.86, 0.89, 0.92], legendColour: [0.86, 0.89, 0.92],
+    atomColourPalette: { 6: [0.86, 0.89, 0.92], 7: [0.55, 0.72, 0.95], 8: [0.95, 0.55, 0.5], 15: [0.78, 0.65, 0.29], 1: [0.86, 0.89, 0.92] },
+    clearBackground: false, addStereoAnnotation: false,
+  }));
+  mol.delete();
+  const clean = svg.replace(/<\?xml[^>]*>\s*/, "").replace(/<!-- [^>]*-->\s*/g, "")
+    .replace(/<svg /, `<svg role="img" aria-label="Structure of ${esc(m.name)}" class="mol" `)
+    .replace(/<rect[^>]*style='opacity:1\.0;fill:#FFFFFF[^>]*>\s*<\/rect>/, "")
+    .replace(/(\d+\.\d)\d+/g, "$1").replace(/ class='(bond|atom)-\d+[^']*'/g, "")
+    .replace(/style='fill:none;fill-rule:evenodd;stroke:(#[0-9A-F]{6});stroke-width:[\d.]+px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1'/g, "stroke='$1'")
+    .replace(/style='fill:(#[0-9A-F]{6});fill-rule:evenodd;stroke:#[0-9A-F]{6};stroke-width:[\d.]+px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1'/g, "fill='$1'")
+    .replace(/ xmlns:(rdkit|xlink)='[^']*'| baseProfile='full'| xml:space='preserve'| version='1.1'/g, "")
+    .replace(/<svg /, "<svg fill='none' stroke-width='1.6' ").replace(/\s+/g, " ");
+  return `<figure class="panel struct">${clean}<figcaption>${formula ? `<strong>${esc(formula.value)}</strong><br>` : ""}Drawn from the SMILES in <a href="${esc(smi.source.url)}">${esc(smi.source.label.replace(/\s*\(accessed.*\)/, ""))}</a>, checked against its InChIKey. Reviewed ${esc(smi.reviewed_at)}.</figcaption></figure>`;
+}
+
 const built = [];
 for (const m of d.molecules) {
   const secs = SECTIONS.map(([key, heading, why]) => [key, heading, why, (m.sections[key] || []).filter(published)]).filter(([, , , its]) => its.length);
@@ -207,7 +245,8 @@ for (const m of d.molecules) {
   const count = (k) => (secs.find(([key]) => key === k)?.[3].length || 0);
   const tiles = `<div class="tiles">${[["research", "research entries"], ["safety", "risk findings"], ["dose", "trial doses reported"], ["nature", "natural sources"], ["legal", "legal records"]]
     .filter(([k]) => count(k)).map(([k, label]) => `<a class="tile" href="#${k}"><strong>${count(k)}</strong><span>${label}</span></a>`).join("")}</div>`;
-  const body = `<div class="intro"><p class="mono dim"><a href="codex.html">Codex</a></p><h1>${esc(m.name)}</h1><p class="lede">${esc(m.aka || "")}</p></div>
+  const fig = structure(m);
+  const body = `<div class="intro${fig ? " hero" : ""}"><div><p class="mono dim"><a href="codex.html">Codex</a></p><h1>${esc(m.name)}</h1><p class="lede">${esc(m.aka || "")}</p></div>${fig}</div>
 <div class="grid2">${dosePanel(m)}<div class="panel"><h2>If something goes wrong</h2>
 <p><strong>Call 911</strong> if anyone is unconscious, not breathing normally, having a seizure or chest pain, very hot, or in danger.</p>
 <p>For a hard time that is not an emergency, the Fireside Project takes calls and texts on <a href="tel:16234737433">62-FIRESIDE (623-473-7433)</a>, 11 a.m. to 11 p.m. every day.</p>
