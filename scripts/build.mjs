@@ -128,7 +128,7 @@ details.src p{margin:6px 0 0;line-height:1.6}details.src a{color:var(--dim)}
 .empty{color:var(--faint);font-style:italic}
 .intro.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:center}
 @media(max-width:860px){.intro.hero{grid-template-columns:1fr}}
-figure.struct{margin:0;padding:12px 14px}figure.struct svg{width:100%;height:auto;display:block}
+figure.struct{margin:0;padding:12px 14px;max-width:400px}figure.struct svg{width:100%;height:auto;display:block}
 figure.struct figcaption{font-family:var(--mono);font-size:12px;color:var(--faint);line-height:1.6}
 figure.struct figcaption strong{font-family:var(--serif);font-size:18px;color:var(--type);font-weight:400}
 figure.struct figcaption a{color:var(--dim)}
