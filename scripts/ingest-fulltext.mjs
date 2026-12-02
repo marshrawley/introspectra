@@ -72,8 +72,16 @@ export async function run() {
   }
 
   // 2 and 3. Licence check, then download if openly licensed.
+  // Resumable: a paper checked successfully in the last 30 days is carried over, and the run
+  // stops cleanly when its time budget is spent, saving what it has. The next run continues.
+  const started = Date.now();
+  const budgetMs = Number(process.env.INGEST_BUDGET_MIN || 40) * 60000;
+  const fresh = (p) => p && p.status !== "error" && p.checked_at && (Date.now() - Date.parse(p.checked_at)) < 30 * 86400000;
   const papers = {};
+  let stoppedEarly = false;
   for (const doi of dois) {
+    if (fresh(prev.papers?.[doi])) { papers[doi] = { ...prev.papers[doi], cited_by: [...byDoi.get(doi)].sort() }; continue; }
+    if (Date.now() - started > budgetMs) { stoppedEarly = true; if (prev.papers?.[doi]) papers[doi] = prev.papers[doi]; continue; }
     const { pmid = null, pmcid = null } = ids[doi] || {};
     const entry = { doi, pmid, pmcid, cited_by: [...byDoi.get(doi)].sort(), checked_at: today };
     try {
@@ -104,11 +112,12 @@ export async function run() {
       Object.assign(entry, { status: "error", reason: String(e.message || e) });
     }
     papers[doi] = entry;
+    if (Object.keys(papers).length % 10 === 0) writeFileSync(`${OUT}/manifest.json`, JSON.stringify({ generated: today, partial: true, papers }, null, 1) + "\n");
     console.log(`${Object.keys(papers).length}/${dois.length} ${entry.status.padEnd(13)} ${doi}`);
     await sleep(350);
   }
 
-  writeFileSync(`${OUT}/manifest.json`, JSON.stringify({ generated: today, papers }, null, 1) + "\n");
+  writeFileSync(`${OUT}/manifest.json`, JSON.stringify({ generated: today, complete: !stoppedEarly, papers }, null, 1) + "\n");
 
   const list = Object.values(papers);
   const count = (s) => list.filter((p) => p.status === s).length;
@@ -117,6 +126,7 @@ export async function run() {
     `# Full-text coverage`,
     ``,
     `Generated ${today} by \`scripts/ingest-fulltext.mjs\`. Do not edit by hand.`,
+    ...(stoppedEarly ? [``, `**Partial run:** the time budget ran out before every paper was checked. The next run continues from here.`] : []),
     ``,
     `| | Papers | Atlas entries citing them |`,
     `|---|---|---|`,
