@@ -117,6 +117,16 @@ details.sec>summary .n{font-family:var(--mono);font-size:12px;color:var(--faint)
 details.sec>summary .why{color:var(--dim);font-size:15.5px;margin-left:auto;text-align:right;max-width:42ch}
 @media(max-width:700px){details.sec>summary{flex-wrap:wrap}details.sec>summary .why{margin-left:1.9em;text-align:left}}
 details.sec>.body{padding:0 0 18px 1.9em}
+.tree{margin:4px 0 18px}.tree .root{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:0}
+.tree ul{list-style:none;margin:0;padding:0 0 0 .9em;border-left:1px solid var(--rule)}
+.tree li{position:relative;padding:5px 0 5px 1.3em}
+.tree li::before{content:"";position:absolute;left:0;top:1.2em;width:1em;border-top:1px solid var(--rule)}
+.tree .br{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+details.leaf>summary{cursor:pointer;list-style:none;font-size:19px}
+details.leaf>summary::-webkit-details-marker{display:none}
+details.leaf>summary::before{content:"+";display:inline-block;width:1.1em;color:var(--amber);font-family:var(--mono)}
+details.leaf[open]>summary::before{content:"\\2212"}
+details.leaf>div{padding:4px 0 6px 1.1em}details.leaf p{margin:0 0 4px}
 .entry{padding:14px 0;border-bottom:1px solid var(--rule-soft)}.entry:last-child{border-bottom:0}
 .entry p{margin:0 0 6px}
 .ladder{display:inline-block;font-family:var(--mono);font-size:11.5px;color:var(--amber);border:1px solid var(--amber-dim);padding:1px 7px;margin:0 6px 7px 0}
@@ -189,6 +199,18 @@ const entryHtml = (it) => {
 };
 const sec = (id, title, n, why, inner, open) => `<details class="sec" id="${id}"${open ? " open" : ""}><summary><span class="h">${esc(title)}</span>${n !== "" ? `<span class="n">${n}</span>` : ""}${why ? `<span class="why">${esc(why)}</span>` : ""}</summary><div class="body">${inner}</div></details>`;
 
+// Practice items that carry a "phase" render as a tree: Before, During, After, then what the
+// tab does not cover. Each leaf is a one-line title that opens on tap (<details>, no JavaScript).
+// Drafts appear only in preview builds, labelled, as on the path pages (D16).
+const TREE_PHASES = [["before", "Before"], ["during", "During"], ["after", "After"], ["scope", "Not covered here"]];
+const treeVisible = (it) => it.phase && it.value && (published(it) || (PREVIEW && it.status !== "pending"));
+const practiceTree = (m, its) => {
+  const branches = TREE_PHASES.map(([k, label]) => [label, its.filter((it) => it.phase === k)]).filter(([, l]) => l.length);
+  if (!branches.length) return "";
+  return `<div class="tree"><p class="root">${esc(m.name)}: what is specific to it</p><ul>${branches.map(([label, l]) =>
+    `<li><span class="br">${esc(label)}</span><ul>${l.map((it) => `<li><details class="leaf"><summary>${esc(it.label)}</summary><div>${published(it) ? "" : `<span class="draft">Draft, not yet reviewed</span>`}<p>${esc(it.value)}</p>${sourceBlock(it)}</div></details></li>`).join("")}</ul></li>`).join("")}</ul></div>`;
+};
+
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 if (existsSync("static")) cpSync("static", OUT, { recursive: true });
@@ -239,7 +261,7 @@ function structure(m) {
 
 const built = [];
 for (const m of d.molecules) {
-  const secs = SECTIONS.map(([key, heading, why]) => [key, heading, why, (m.sections[key] || []).filter(published)]).filter(([, , , its]) => its.length);
+  const secs = SECTIONS.map(([key, heading, why]) => [key, heading, why, (m.sections[key] || []).filter((it) => key === "practice" ? (it.phase ? treeVisible(it) : published(it)) : published(it))]).filter(([, , , its]) => its.length);
   const n = secs.reduce((a, [, , , its]) => a + its.length, 0);
   if (!n) continue;
   const count = (k) => (secs.find(([key]) => key === k)?.[3].length || 0);
@@ -252,7 +274,7 @@ for (const m of d.molecules) {
 <p>For a hard time that is not an emergency, the Fireside Project takes calls and texts on <a href="tel:16234737433">62-FIRESIDE (623-473-7433)</a>, 11 a.m. to 11 p.m. every day.</p>
 <p><a href="help.html">All help options</a> · <a href="before.html">Preparations for departure</a></p></div></div>
 ${tiles}
-<div style="margin-top:22px">${secs.map(([key, heading, why, its], i) => sec(key, heading, its.length, why, (key === "dose" ? `<p class="dim">Each figure is the dose one trial gave its own volunteers, in a clinic with staff present. None of them is a recommendation for anyone else.</p>` : "") + its.map(entryHtml).join("\n"), i === 0)).join("\n")}</div>`;
+<div style="margin-top:22px">${secs.map(([key, heading, why, its], i) => sec(key, heading, its.length, why, (key === "dose" ? `<p class="dim">Each figure is the dose one trial gave its own volunteers, in a clinic with staff present. None of them is a recommendation for anyone else.</p>` : "") + (key === "practice" ? practiceTree(m, its) : "") + its.filter((it) => !(key === "practice" && it.phase)).map(entryHtml).join("\n"), i === 0)).join("\n")}</div>`;
   write(`${m.id}.html`, page(`${m.id}.html`, m.name, body, { description: `${m.name}: what it is, risks, research, and where to find dose information.` }));
   built.push({ id: m.id, name: m.name, entries: n });
   total += n;
