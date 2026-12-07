@@ -1,0 +1,571 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="cts13410" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Clin Transl Sci</journal-id><journal-id journal-id-type="iso-abbrev">Clin Transl Sci</journal-id><journal-id journal-id-type="pmc-domain-id">2996</journal-id><journal-id journal-id-type="pmc-domain">cts</journal-id><journal-id journal-id-type="nlm-id">101474067</journal-id><journal-id journal-id-type="publisher-id">CTS</journal-id><journal-title-group><journal-title>Clinical and Translational Science</journal-title></journal-title-group><issn pub-type="ppub">1752-8054</issn><issn pub-type="epub">1752-8062</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9747126</article-id><article-id pub-id-type="pmcid-ver">PMC9747126.1</article-id><article-id pub-id-type="pmcaid">9747126</article-id><article-id pub-id-type="pmcaiid">9747126</article-id><article-id pub-id-type="pmid">36088656</article-id><article-id pub-id-type="doi">10.1111/cts.13410</article-id><article-id pub-id-type="publisher-id">CTS13410</article-id><article-id pub-id-type="other">CTS-2022-0150-T</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research</subject><subj-group subj-group-type="heading"><subject>Articles</subject></subj-group></subj-group></article-categories><title-group><article-title>Population pharmacokinetic/pharmacodynamic modeling of the psychedelic experience induced by N,N‐dimethyltryptamine – Implications for dose considerations</article-title><alt-title alt-title-type="right-running-head">PKPD model of psychedelic intensity induced by DMT</alt-title><alt-title alt-title-type="left-running-head">Eckernäs et al.</alt-title></title-group><contrib-group><contrib id="cts13410-cr-0001" contrib-type="author"><name name-style="western"><surname>Eckernäs</surname><given-names initials="E">Emma</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0625-5616</contrib-id><xref rid="cts13410-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cts13410-cr-0002" contrib-type="author"><name name-style="western"><surname>Timmermann</surname><given-names initials="C">Christopher</given-names></name><xref rid="cts13410-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cts13410-cr-0003" contrib-type="author"><name name-style="western"><surname>Carhart‐Harris</surname><given-names initials="R">Robin</given-names></name><xref rid="cts13410-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="cts13410-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cts13410-cr-0004" contrib-type="author"><name name-style="western"><surname>Röshammar</surname><given-names initials="D">Daniel</given-names></name><xref rid="cts13410-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cts13410-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ashton</surname><given-names initials="M">Michael</given-names></name><xref rid="cts13410-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>michael.ashton@gu.se</email></address></contrib></contrib-group><aff id="cts13410-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Unit for Pharmacokinetics and Drug Metabolism, Department of Pharmacology</named-content>
+<institution>Sahlgrenska Academy at University of Gothenburg</institution>
+<city>Gothenburg</city>
+<country country="SE">Sweden</country>
+</aff><aff id="cts13410-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Division of Psychiatry, Department of Brain Sciences, Centre for Psychedelic Research</named-content>
+<institution>Imperial College London</institution>
+<city>London</city>
+<country country="GB">UK</country>
+</aff><aff id="cts13410-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Psychedelics Division, Neuroscape, Department of Neurology</named-content>
+<institution>University of California San Francisco</institution>
+<city>San Francisco</city>
+<named-content content-type="country-part">California</named-content>
+<country country="US">USA</country>
+</aff><aff id="cts13410-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Pharmetheus AB</institution>
+<city>Uppsala</city>
+<country country="SE">Sweden</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Michael Ashton, Unit for Pharmacokinetics and Drug Metabolism, Sahlgrenska Academy, University of Gothenburg, Box 431, 405 30 Gothenburg, Sweden.<break/>
+Email: <email>michael.ashton@gu.se</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>27</day><month>9</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>12</month><year>2022</year></pub-date><volume>15</volume><issue seq="140">12</issue><issue-id pub-id-type="pmc-issue-id">423629</issue-id><issue-id pub-id-type="doi">10.1111/cts.v15.12</issue-id><fpage>2928</fpage><lpage>2937</lpage><history>
+<date date-type="rev-recd"><day>23</day><month>7</month><year>2022</year></date>
+<date date-type="received"><day>13</day><month>5</month><year>2022</year></date>
+<date date-type="accepted"><day>17</day><month>8</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>01</day><month>12</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>14</day><month>12</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-12-15 00:10:11.390"><day>15</day><month>12</month><year>2022</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Clinical and Translational Science</italic> published by Wiley Periodicals LLC on behalf of American Society for Clinical Pharmacology and Therapeutics.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="CTS-15-2928.pdf"><?pdf-name CTS-15-2928.pdf?><?pdf-size 639461?><?pdf-md5 8b3ae9beadc5dd01756fbd66ffe1529d?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:3a6f/9747126/8b3ae9beadc5/CTS-15-2928.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CTS-15-2928.pdf"/><abstract><title>Abstract</title><p>N,N‐dimethyltryptamine (DMT) is a psychedelic compound that is believed to have potential as a therapeutic option in several psychiatric disorders. The number of clinical investigations with DMT is increasing. However, very little is known about the pharmacokinetic properties of DMT as well as any relationship between its exposure and effects. This study aimed to characterize population pharmacokinetics of DMT as well as the relationship between DMT plasma concentrations and its psychedelic effects as measured through subjective intensity ratings. Data were obtained from 13 healthy subjects after intravenous administration of DMT. The data were analyzed using nonlinear mixed‐effects modeling in NONMEM. DMT plasma concentrations were described by a two‐compartment model with first‐order elimination leading to formation of the major metabolite indole 3‐acetic acid. The relationship between plasma concentrations and psychedelic intensity was described by an effect site compartment model with a sigmoid maximum effect (<italic toggle="no">E</italic>
+<sub>max</sub>) response. DMT clearance was estimated at 26 L/min, a high value indicating elimination of DMT to be independent of blood flow. Higher concentrations of DMT were associated with a more intense experience with the concentration of DMT at the effect site required to produce half of the maximum response estimated at 95 nM. The maximum achievable intensity rating was 10 and the simulated median maximum rating was zero, 2, 4, 8, and 9 after doses of 1, 4, 7, 14, and 20 mg, respectively. The model can be useful in predicting suitable doses for clinical investigations of DMT based on the desired intensity of the subjective experience.</p></abstract><counts><fig-count count="4"/><table-count count="1"/><page-count count="10"/><word-count count="6039"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.2 mode:remove_FC converted:13.12.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="CTS13410-cit-2001">
+<string-name name-style="western">
+<surname>Eckernäs</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Timmermann</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carhart‐Harris</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Röshammar</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ashton</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Population pharmacokinetic/pharmacodynamic modeling of the psychedelic experience induced by N,N‐dimethyltryptamine – Implications for dose considerations</article-title>. <source>Clin Transl Sci</source>. <year>2022</year>;<volume>15</volume>:<fpage>2928</fpage>‐<lpage>2937</lpage>. doi: <pub-id pub-id-type="doi">10.1111/cts.13410</pub-id>
+<pub-id pub-id-type="pmcid">PMC9747126</pub-id><pub-id pub-id-type="pmid">36088656</pub-id></mixed-citation>
+</p></notes></front><body id="cts13410-body-0001"><boxed-text position="float" content-type="box" id="cts13410-blk-0001" orientation="portrait"><caption><title>Study Highlights</title></caption><p>
+<list list-type="simple" id="cts13410-list-0001"><list-item id="cts13410-li-0001"><p>
+<bold>WHAT IS THE CURRENT KNOWLEDGE ON THE TOPIC?</bold>
+</p></list-item></list>
+</p><p>N,N‐dimethyltryptamine (DMT) is a psychedelic compound being investigated as a therapeutic option in psychiatric disorders. Very little is known about its pharmacokinetic/pharmacodynamic properties.
+<list list-type="simple" id="cts13410-list-0002"><list-item id="cts13410-li-0002"><p>
+<bold>WHAT QUESTION DID THIS STUDY ADDRESS?</bold>
+</p></list-item></list>
+</p><p>This study aimed to investigate the pharmacokinetics of DMT and to quantify the relationship between DMT concentrations and intensity of the psychedelic experience after intravenous administration of DMT to 13 healthy subjects.
+<list list-type="simple" id="cts13410-list-0003"><list-item id="cts13410-li-0003"><p>
+<bold>WHAT DOES THIS STUDY ADD TO OUR KNOWLEDGE?</bold>
+</p></list-item></list>
+</p><p>DMT pharmacokinetics were characterized, showing a large DMT clearance of 26 L/min. The relationship between DMT concentrations and psychedelic intensity was also described. The applicability of the model was demonstrated through simulations of obtained intensity at different dose levels, illustrating what doses may be required for suboptimal and maximal responses, respectively.
+<list list-type="simple" id="cts13410-list-0004"><list-item id="cts13410-li-0004"><p>
+<bold>HOW MIGHT THIS CHANGE CLINICAL PHARMACOLOGY OR TRANSLATIONAL SCIENCE?</bold>
+</p></list-item></list>
+</p><p>This is the first time the pharmacokinetics/pharmacodynamics of DMT has been modeled. We believe this model can be useful in guiding DMT dosing in future clinical research. Further, the work demonstrates the benefits of using a quantitative pharmacokinetic/pharmacodynamic approach in future clinical development of psychedelics in general.</p></boxed-text><sec id="cts13410-sec-0003"><title>INTRODUCTION</title><p>Globally, ~ 300 million people are estimated to suffer from depressive disorders, making this one of the single largest contributors to non‐fatal health losses.<xref rid="cts13410-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Around the same number of people suffer from a range of anxiety disorders. Still, a substantial part of the patient population does not respond to standard treatment.<xref rid="cts13410-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The need for new therapeutic options in psychiatric disorders has contributed to renewed interest in the classic serotonergic psychedelics.<xref rid="cts13410-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="cts13410-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="cts13410-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="cts13410-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Early studies have shown these compounds to have remarkably long‐lasting effects after only a single or few dose occasions.<xref rid="cts13410-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="cts13410-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="cts13410-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="cts13410-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>N,N‐dimethyltryptamine (DMT; [molecular weight 188.27 g/mol]) is a naturally occurring compound, belonging to the classical serotonergic psychedelics. It is a weak base with a pKa of 8.68 and a logP of 2.573.<xref rid="cts13410-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> DMT is the main psychoactive component in ayahuasca, a plant‐based tea traditionally used by indigenous peoples in South America.<xref rid="cts13410-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Ayahuasca has shown potential as a treatment alternative in depression.<xref rid="cts13410-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="cts13410-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> However, it is not clear whether these effects can be attributed to DMT alone. Nevertheless, DMT has been shown to elicit antidepressive effects in preclinical models.<xref rid="cts13410-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> DMT is believed to exert its effect primarily through agonism at the 5‐HT2A receptor, although several other targets have been identified, including various 5‐HT receptors, the sigma‐1 receptor, as well as trace amine receptors.<xref rid="cts13410-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="cts13410-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="cts13410-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Furthermore, DMT is believed to be produced endogenously and is being used as a tool in research investigating the neurobiology of the human consciousness.<xref rid="cts13410-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>DMT is not orally available when administered alone.<xref rid="cts13410-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> This is believed to be mainly due to extensive metabolism by monoamine oxidase (MAO)‐A with the formation of the inactive metabolite indole 3‐acetic acid (IAA). Most research on DMT has thus been performed through administration of ayahuasca because the brew contains harmala alkaloids which acts as inhibitors of MAO‐A, making DMT available to the system. After ayahuasca administration, several other metabolites have been identified. With the exception of IAA, DMT N‐oxide has been identified as the most prominent.<xref rid="cts13410-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> However, no DMT N‐oxide was observed after intravenous administration of DMT,<xref rid="cts13410-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> indicating that the metabolic pattern may be influenced by the route of administration as well as the presence or absence of MAO inhibitors. Further, research shows that the fraction excreted unchanged in urine is less than 1% after oral intake of DMT/ayahuasca, whereas this fraction was observed to increase to ~ 10% after smoking of DMT.<xref rid="cts13410-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="cts13410-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> After intravenous administration, DMT is rapidly eliminated leading to a very short half‐life.<xref rid="cts13410-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> However, reports thoroughly examining DMT disposition in humans are scarce. In one study, aimed at exploring target‐controlled intravenous infusion to extend effect duration, pharmacokinetic (PK) parameters were suggested.<xref rid="cts13410-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> However, these estimates have to be regarded with caution with some values being physiologically implausible. Thus, no reliable estimates of the PK parameters describing DMT disposition in humans have been published to date.</p><p>The time course of psychedelic effects has been observed to follow DMT plasma concentrations somewhat closely with a duration of less than 30 min after intravenous bolus administration.<xref rid="cts13410-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="cts13410-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> However, the relationship has never been quantified.</p><p>Consequently, despite the increasing number of clinical investigations with DMT, much work remains in terms of understanding the basic clinical pharmacology of this compound. Having an increased understanding of the underlying PK characteristics as well as how variability in PK might affect the observed response is essential in going forward with DMT as a potential future treatment option. This knowledge could aid in developing new dose regimens, such as infusion protocols to enable the study of DMT over extended periods of time, as well as enabling dose adjustments according to patient characteristics. It would also be beneficial in terms of guiding dose level decisions in future studies with DMT based on a PK/pharmacodynamic (PK/PD) target.</p><p>In this work, a population‐based PK and PK/PD analysis was performed on data from a clinical study where DMT was administered intravenously to 13 healthy subjects.<xref rid="cts13410-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> The present analysis aimed to characterize population PK of DMT as well as the population PK/PD relationship between DMT plasma concentration and psychedelic experience as measured through real‐time subjective intensity ratings. The psychedelic experience is an important factor to consider in clinical research with DMT and is believed to correlate to the therapeutic outcome in the treatment of depression.<xref rid="cts13410-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Hence, the results of this study may be useful in guiding future clinical development of DMT.</p></sec><sec sec-type="methods" id="cts13410-sec-0004"><title>METHODS</title><sec id="cts13410-sec-0005"><title>Clinical trial</title><p>A placebo controlled clinical trial was performed at the National Institute of Health Research (NIHR) Imperial Clinical Research Facility in 13 healthy subjects (7 men, median age 33 years [range 22–48 years]). The study was conducted according to the principles laid down in the revised Declaration of Helsinki (2000), the International Committee on Harmonization Good Clinical Practices guidelines, and the UK National Health Service Research Governance Framework, and was approved by the National Research Ethics (NRES) Committee London – Brent and the Health Research Authority. All subjects provided written informed consent to participate in the study. The study has been described in more detail elsewhere.<xref rid="cts13410-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p><p>In brief, the study used a fixed order design where subjects received a placebo administration at their first visit and DMT during their second visit, which took place a week later. DMT was administered as an intravenous bolus dose and each subject received one of four doses of DMT fumarate: 7 mg (<italic toggle="yes">n</italic> = 3), 14 mg (<italic toggle="yes">n</italic> = 4), 18 mg (<italic toggle="yes">n</italic> = 1), or 20 mg (<italic toggle="yes">n</italic> = 5). Nine blood samples per subject were drawn at staggered timepoints into chilled EDTA tubes from an indwelling forearm vein catheter up to 60 min after drug administration. Plasma was harvested and stored at −80°C before being shipped to Gothenburg on dry ice for bioanalysis. Subjective effects were obtained by asking for ratings of subjective intensity of the psychedelic experience on a scale from zero to 10, where zero is no effect and 10 is the most intense experience imaginable, every minute during the first 20 min.</p></sec><sec id="cts13410-sec-0006"><title>Bioanalysis</title><p>DMT and metabolite levels in plasma were quantified using a previously described liquid chromatography tandem mass spectrometry method.<xref rid="cts13410-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> The method was validated for DMT, DMT N‐oxide, and IAA over ranges of 0.25–200, 15–200, and 500–5000 nM, respectively. Lower limits of quantification (LLOQ) were set at 0.25, 15, and 500 nM for DMT, DMT N‐oxide, and IAA, respectively. IAA concentrations were measured as a change from baseline due to high endogenous levels of IAA. The method was shown to be accurate and precise over these ranges. Samples above the upper limit of quantification were diluted before re‐analysis.</p></sec><sec id="cts13410-sec-0007"><title>Modeling approach</title><p>Data were analyzed using nonlinear mixed‐effects modeling in NONMEM version 7.4.3. (ICON Development Solutions).<xref rid="cts13410-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Pirana (version 3.0.0) and Perl‐speaks‐NONMEM (version 5.2.6)<xref rid="cts13410-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> was used for model automation and diagnostics. R (version 4.1.1) was used for model diagnostics and visualization. Models were fitted using the first‐order conditional estimation with interaction method. Samples below the LLOQ were excluded from analysis (<italic toggle="yes">n</italic> = 3 and <italic toggle="yes">n</italic> = 9 for DMT and IAA, respectively). In addition, one sample was excluded due to measured DMT concentration that was high above the expected range, most likely explained by contamination of the sample.</p><p>The analysis was performed using a sequential approach where a population PK model was first established to describe plasma concentrations of DMT. The model was then extended to include the metabolite IAA. Finally, the PK/PD model was developed using a “Population PK Parameters and Data” approach where population PK parameters are fixed but individual PK parameters are estimated simultaneously with PD parameters.<xref rid="cts13410-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> All DMT fumarate doses were converted and expressed as nanomoles of DMT base. Between‐subject variability (BSV) was described by exponential random effects following a log‐normal distribution with mean zero and variance <italic toggle="yes">ω</italic>
+<sup>2</sup>.</p></sec><sec id="cts13410-sec-0008"><title>Pharmacokinetic model development</title><p>One‐ and two‐compartment models with first‐order elimination from the central compartment were fitted to the DMT observations and assessed. BSV was evaluated on clearance (CL), central volume of distribution, intercompartmental clearance (Q), and peripheral volume of distribution. Once a base model describing the plasma concentrations of DMT had been established, the metabolite IAA was added to the model. IAA was assumed to be a primary metabolite of DMT with a fixed metabolic fraction of 1 where the IAA formation rate equals the elimination rate of DMT. IAA disposition was described using a one‐compartment model with first‐order elimination. BSV was evaluated on apparent IAA clearance (CL[m]) and apparent IAA volume of distribution (V[m]). Residual variability was evaluated separately for DMT and IAA using additive, proportional, or combined error models.</p></sec><sec id="cts13410-sec-0009"><title>Pharmacokinetic/pharmacodynamic model development</title><p>Based on graphical exploration of the data, effect compartment models were evaluated to describe the relationship between DMT concentrations and subjective psychedelic intensity ratings. The effect compartment model assumes that the response is mediated through DMT levels in a compartment corresponding to a theoretical biophase (i.e., the brain in this case). The change in concentration in the effect compartment is described according to:<disp-formula id="cts13410-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mfrac><mml:msub><mml:mrow><mml:mi mathvariant="normal">d</mml:mi><mml:mi>C</mml:mi></mml:mrow><mml:mi>e</mml:mi></mml:msub><mml:mrow><mml:mi mathvariant="normal">d</mml:mi><mml:mi>t</mml:mi></mml:mrow></mml:mfrac><mml:mo linebreak="goodbreak">=</mml:mo><mml:msub><mml:mi>k</mml:mi><mml:mrow><mml:mi>e</mml:mi><mml:mn>0</mml:mn></mml:mrow></mml:msub><mml:mo linebreak="goodbreak">×</mml:mo><mml:mfenced close=")" open="("><mml:mrow><mml:msub><mml:mi>C</mml:mi><mml:mi>p</mml:mi></mml:msub><mml:mo linebreak="goodbreak">−</mml:mo><mml:msub><mml:mi>C</mml:mi><mml:mi>e</mml:mi></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where <italic toggle="yes">k</italic>
+<sub>e0</sub> is the effect compartment equilibrium rate constant, <italic toggle="yes">C</italic>
+<sub>
+<italic toggle="yes">p</italic>
+</sub> is the plasma concentration of DMT, and <italic toggle="yes">C</italic>
+<sub>
+<italic toggle="yes">e</italic>
+</sub> represents the theoretical concentration in the effect compartment.</p><p>The drug effect was assessed using maximum effect (<italic toggle="yes">E</italic>
+<sub>max</sub>) or sigmoid <italic toggle="yes">E</italic>
+<sub>max</sub> models as follows:<disp-formula id="cts13410-disp-0002">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mtext>Response</mml:mtext><mml:mo>=</mml:mo><mml:msub><mml:mi>E</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>E</mml:mi><mml:mi>max</mml:mi></mml:msub><mml:mo>×</mml:mo><mml:msubsup><mml:mi>C</mml:mi><mml:mi>e</mml:mi><mml:mi>γ</mml:mi></mml:msubsup></mml:mrow><mml:mrow><mml:mi>EC</mml:mi><mml:msubsup><mml:mn>50</mml:mn><mml:mi>e</mml:mi><mml:mi>γ</mml:mi></mml:msubsup><mml:mo>+</mml:mo><mml:msubsup><mml:mi>C</mml:mi><mml:mi>e</mml:mi><mml:mi>γ</mml:mi></mml:msubsup></mml:mrow></mml:mfrac></mml:mrow></mml:mrow></mml:math>
+</disp-formula>where <italic toggle="yes">E</italic>
+<sub>0</sub> is the baseline response, <italic toggle="yes">E</italic>
+<sub>max</sub> is the maximum response, EC<sub>50,e</sub> is the concentration of DMT at the effect site required to produce half of the maximum response, and the Hill coefficient <italic toggle="yes">γ</italic> describes the steepness of the relationship.</p><p>BSV was evaluated on <italic toggle="yes">k</italic>
+<sub>e0</sub>, EC<sub>50,e</sub>, and <italic toggle="yes">γ</italic>. The subjective ratings were handled as continuous data but with the addition of a logit transformation to restrict the predicted values between zero and 10. This was expressed for every observation <italic toggle="yes">j</italic> of each individual <italic toggle="yes">i</italic> as:<disp-formula id="cts13410-disp-0003">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mi>y</mml:mi><mml:mo>=</mml:mo><mml:mn>10</mml:mn><mml:mo>×</mml:mo><mml:mfrac><mml:mrow><mml:msup><mml:mi>e</mml:mi><mml:mrow><mml:mi>ln</mml:mi><mml:mfenced close=")" open="("><mml:mfrac><mml:mi>λ</mml:mi><mml:mrow><mml:mn>10</mml:mn><mml:mo>−</mml:mo><mml:mi>λ</mml:mi></mml:mrow></mml:mfrac></mml:mfenced><mml:mo>+</mml:mo><mml:msub><mml:mi>ε</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub></mml:mrow></mml:msup></mml:mrow><mml:mrow><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:msup><mml:mi>e</mml:mi><mml:mrow><mml:mi>ln</mml:mi><mml:mfenced close=")" open="("><mml:mfrac><mml:mi>λ</mml:mi><mml:mrow><mml:mn>10</mml:mn><mml:mo>−</mml:mo><mml:mi>λ</mml:mi></mml:mrow></mml:mfrac></mml:mfenced><mml:mo>+</mml:mo><mml:msub><mml:mi>ε</mml:mi><mml:mi mathvariant="italic">ij</mml:mi></mml:msub></mml:mrow></mml:msup></mml:mrow></mml:mfrac></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p><p>where <italic toggle="yes">λ</italic> is the individual prediction and <italic toggle="yes">ε</italic>
+<sub>
+<italic toggle="yes">ij</italic>
+</sub> is the residual error, additive on the logit scale and following a normal distribution.</p></sec><sec id="cts13410-sec-0010"><title>Model evaluation</title><p>Model discrimination between nested models was based on objective function value (OFV) where a change in OFV of −3.84 was considered a significant model improvement at <italic toggle="yes">p</italic> = 0.05 under the assumption that ΔOFV is approximately chi‐squared distributed. The final model was evaluated by assessing plausibility of parameter estimates, goodness‐of‐fit (GOF) plots, and visual predictive checks (VPCs). Sampling importance resampling (samples/resamples = 5000/1000) was performed to determine precision of the parameter estimates and to calculate 95% confidence intervals.<xref rid="cts13410-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> The covariance output was used as the proposal distribution without an inflation factor. Parameter precision was considered acceptable if %RSE was less than or equal to 30% for fixed effects and less than or equal to 50% for BSV parameters.</p></sec><sec id="cts13410-sec-0011"><title>Simulations</title><p>The final PK/PD model was used to evaluate the predicted effect at different dose levels. For five different intravenous bolus doses (1, 4, 7, 14, and 20 mg), the achieved DMT exposure and effect were simulated in 100 subjects, respectively. Dose levels were set to demonstrate a range of doses that would likely cause non‐existent (1 mg) to significant (20 mg) psychedelic experiences. Simulations were performed in R using the package mrgsolve.</p></sec></sec><sec sec-type="results" id="cts13410-sec-0012"><title>RESULTS</title><p>A total of 93 (19, 29, 6, and 39 for the 7, 14, 18, and 20 mg doses, respectively) and 87 (18, 27, 6, and 36 for the 7, 14, 18, and 20 mg doses, respectively) plasma concentration observations of DMT and IAA, respectively, as well as 273 (84, 63, 21, and 105 for the 7, 14, 18, and 20 mg doses, respectively) subjective intensity ratings, were included in the analysis. The individual concentration‐time curves of DMT and IAA have been previously published elsewhere.<xref rid="cts13410-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> No subjective psychedelic effects or measurable concentrations of DMT were observed after placebo administration. Consequently, observations after placebo administration were not modeled.</p><sec id="cts13410-sec-0013"><title>Population pharmacokinetic model</title><p>No indications of PK nonlinearity were observed in the data. DMT plasma concentrations were well‐described by a two‐compartment PK model with first‐order elimination as a single elimination pathway leading to the formation of IAA. A two‐compartment model led to a significant improvement in model fit compared to a one‐compartment model (ΔOFV = −41.64). In addition, GOF plots indicated a better fit when using two compartments as compared to one. BSV was incorporated on CL. The data did not allow for estimation of more than one BSV parameter. IAA observations were described by a one‐compartment PK model with first‐order elimination. BSV was included on V(m). Proportional residual error models were used for both DMT and IAA. Precisions were below the prespecified criteria of 30 and 50 %RSE for all parameters except Q, for which it was 37%. The VPC illustrates that the predictive performance of the final model is adequate (Figure <xref rid="cts13410-fig-0001" ref-type="fig">1</xref>). Estimated parameters of the final PK model are summarized in Table <xref rid="cts13410-tbl-0001" ref-type="table">1</xref>. GOF plots of the final PK model are demonstrated in Figure <xref rid="cts13410-supitem-0001" ref-type="supplementary-material">S1</xref>.</p><fig position="float" fig-type="FIGURE" id="cts13410-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Visual predictive check (VPC; <italic toggle="yes">n</italic> = 1000) of (a) the final pharmacokinetic (PK) model of N,N‐dimethyltryptamine (DMT) and the metabolite indole 3‐acetic acid (IAA) across all dose levels; (b) the final PK model of DMT stratified by dose level, and (c) the final PK model of IAA stratified by dose level in 13 healthy subjects after intravenous bolus dose. Circles are observations, solid lines are medians of the observations, dashed lines are 5th and 95th percentiles of the observations, the red areas are the 95% confidence intervals of the median of the simulated data, and the blue areas are the 95% confidence intervals of the 5th and 95th percentiles of the simulated data. The dose stratified VPCs are presented with median predictions only, due to the low sample size of each panel. Doses are expressed as DMT fumarate.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="CTS-15-2928-g002.jpg"><?image-name CTS-15-2928-g002.jpg?><?image-size 168889?><?image-md5 b7a682beb3a52c9a9cea96f4ad07cf00?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1440?><?image-original-width 1064?><?image-scaled-height 960?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/b7a682beb3a5/CTS-15-2928-g002.jpg?><?thumb-name CTS-15-2928-g002.gif?><?thumb-size 14788?><?thumb-md5 23508dee975301b2507110e4635c931e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 135?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/23508dee9753/CTS-15-2928-g002.gif?></graphic></fig><table-wrap position="float" id="cts13410-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Final pharmacokinetic and pharmacodynamic parameter estimates</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Parameter</th><th align="left" valign="bottom" rowspan="1" colspan="1">Estimate (95% CI)</th><th align="left" valign="bottom" rowspan="1" colspan="1">%RSE</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">CL, L/min</td><td align="left" valign="top" rowspan="1" colspan="1">26.0 (20.6–33.6)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">15.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Q, L/min</td><td align="left" valign="top" rowspan="1" colspan="1">2.99 (1.87–5.44)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">36.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Vc, L</td><td align="left" valign="top" rowspan="1" colspan="1">221 (181–273)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">12.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Vp, L</td><td align="left" valign="top" rowspan="1" colspan="1">59.0 (48.0–82.7)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">18.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CL(m), L/min</td><td align="left" valign="top" rowspan="1" colspan="1">0.093 (0.076–0.11)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">10.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">V(m), L</td><td align="left" valign="top" rowspan="1" colspan="1">9.55 (8.07–11.1)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">9.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BSV CL, CV%</td><td align="left" valign="top" rowspan="1" colspan="1">47.3 (37.5–65.3)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">41.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BSV V(m), CV%</td><td align="left" valign="top" rowspan="1" colspan="1">29.0 (21.7–41.5)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">45.0</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Residual error DMT, CV%</td><td align="left" valign="top" rowspan="1" colspan="1">50.0 (43.9–58.9)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">19.2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Residual error IAA, CV%</td><td align="left" valign="top" rowspan="1" colspan="1">19.0 (16.8–21.8)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">16.3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">E</italic>
+<sub>max</sub>
+</td><td align="left" valign="top" rowspan="1" colspan="1">10 FIX</td><td align="char" char="." valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">EC<sub>50,e</sub>, nM</td><td align="left" valign="top" rowspan="1" colspan="1">94.7 (75.4–123)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">14.9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">k</italic>
+<sub>e0</sub>, min<sup>−1</sup>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1.38 (1.16–1.94)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">17.5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">γ</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2.87 (2.63–3.02)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BSV EC<sub>50,e</sub>, CV%</td><td align="left" valign="top" rowspan="1" colspan="1">38.6 (29.1–50.4)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">34.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BSV <italic toggle="yes">γ</italic>, CV%</td><td align="left" valign="top" rowspan="1" colspan="1">77.3 (58.1–103)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">36.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Residual error intensity ratings, SD</td><td align="left" valign="top" rowspan="1" colspan="1">0.82 (0.55–0.90)</td><td align="char" char="." valign="top" rowspan="1" colspan="1">7.8</td></tr></tbody></table><table-wrap-foot id="cts13410-ntgp-0001"><fn id="cts13410-note-0001"><p>Abbreviations: BSV, between subject variability; CI, confidence interval; CL, clearance for N,N‐dimethyltryptamine; CL(m), clearance for indole 3‐acetic acid; CV%, coefficient of variation percentage; DMT, N,N‐dimethyltryptamine; EC<sub>50,e</sub>, the concentration in the effect compartment needed to achieve 50% of the maximum response; <italic toggle="yes">E</italic>
+<sub>max</sub>, maximum achieved psychedelic intensity; IAA, indole 3‐acetic acid; <italic toggle="yes">k</italic>
+<sub>e0</sub>, the effect compartment equilibrium rate constant; Q, intercompartmental clearance for N,N‐dimethyltryptamine; Vc, central volume of distribution for N,N‐dimethyltryptamine; V(m), volume of distribution for indole 3‐acetic acid; Vp, peripheral volume of distribution for N,N‐dimethyltryptamine; <italic toggle="yes">γ</italic>, Hill coefficient describing the steepness of the relationship.</p></fn></table-wrap-foot></table-wrap></sec><sec id="cts13410-sec-0014"><title>Population pharmacokinetic/pharmacodynamic model</title><p>A short delay was observed in response as compared to DMT concentrations. The relationship between DMT plasma concentrations and subjective intensity ratings was described by an effect compartment model with a sigmoid <italic toggle="yes">E</italic>
+<sub>max</sub> response, where the rate by which equilibrium between plasma and effect compartment concentration is established is described by <italic toggle="yes">k</italic>
+<sub>e0</sub>, here estimated to 1.38 min<sup>−1</sup>. <italic toggle="yes">E</italic>
+<sub>max</sub> was fixed to a value of 10 because this was the highest allowed rating and because it was considered achievable for all individuals due to the subjective nature of the rating. All subjects had a baseline value of zero.</p><p>BSV was incorporated on EC<sub>50,e</sub> and the Hill factor <italic toggle="yes">γ</italic>. A correlation between the two BSV terms was observed and estimated to 93%. However, this was not included in the final model because it led to ill conditioning of the model (condition number increased from 394 to 2790). The final PK/PD parameters are summarized in Table <xref rid="cts13410-tbl-0001" ref-type="table">1</xref>. A VPC is shown in Figure <xref rid="cts13410-fig-0002" ref-type="fig">2</xref> and illustrates the predictive performance of the final model. A schematic of the final PK/PD model is shown in Figure <xref rid="cts13410-fig-0003" ref-type="fig">3</xref>. GOF plots of the final PK/PD model are demonstrated in Figure <xref rid="cts13410-supitem-0001" ref-type="supplementary-material">S1</xref>.</p><fig position="float" fig-type="FIGURE" id="cts13410-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Visual predictive check (VPC; <italic toggle="yes">n</italic> = 1000) of (a) the final pharmacokinetic/pharmacodynamic (PK/PD) model of the psychedelic intensity produced by N,N‐dimethyltryptamine (DMT) versus time across all dose levels and (b) the final PK/PD model of the psychedelic intensity produced by DMT versus time stratified by dose after intravenous administration in 13 healthy subjects. Circles are observations, the solid line is the median of the observations, dashed lines are 5th and 95th percentiles of the observations, the red areas are the 95% confidence intervals of the median of the simulated data, and the blue areas are the 95% confidence intervals of the 5th and 95th percentiles of the simulated data. The dose stratified VPCs are presented with median predictions only, due to the low sample size of each panel. Doses are expressed as DMT fumarate.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="CTS-15-2928-g004.jpg"><?image-name CTS-15-2928-g004.jpg?><?image-size 168335?><?image-md5 d716a6af596ca66a44b8eac16d4fdd59?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1440?><?image-original-width 1064?><?image-scaled-height 960?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/d716a6af596c/CTS-15-2928-g004.jpg?><?thumb-name CTS-15-2928-g004.gif?><?thumb-size 14896?><?thumb-md5 ddae82acc41a07d0ed0ba9df86085b58?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 135?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/ddae82acc41a/CTS-15-2928-g004.gif?></graphic></fig><fig position="float" fig-type="FIGURE" id="cts13410-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Schematic presentation of the final pharmacokinetic/pharmacodynamic model of N,N‐dimethyltryptamine (DMT), indole 3‐acetic acid (IAA), and the psychedelic intensity produced by DMT. CL, clearance for N,N‐dimethyltryptamine; Vc, central volume of distribution for N,N‐dimethyltryptamine; Q, intercompartmental clearance for N,N‐dimethyltryptamine; Vp, peripheral volume of distribution for N,N‐dimethyltryptamine; CL(m), apparent clearance for indole 3‐acetic acid; V(m), apparent volume of distribution for indole 3‐acetic acid; <italic toggle="yes">k</italic>
+<sub>e0</sub>, the effect compartment equilibrium rate constant.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="CTS-15-2928-g003.jpg"><?image-name CTS-15-2928-g003.jpg?><?image-size 33791?><?image-md5 5b87e09df78b8f854efb2ad0c924ecf0?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 600?><?image-original-width 1064?><?image-scaled-height 400?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/5b87e09df78b/CTS-15-2928-g003.jpg?><?thumb-name CTS-15-2928-g003.gif?><?thumb-size 9006?><?thumb-md5 2be48b77db2a13ad81ad81c3c68830b3?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 141?><?thumb-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/2be48b77db2a/CTS-15-2928-g003.gif?></graphic></fig></sec><sec id="cts13410-sec-0015"><title>Simulations</title><p>The simulated distribution of the maximum achieved effect at each respective dose level is shown in Figure <xref rid="cts13410-fig-0004" ref-type="fig">4</xref>. A median maximum effect of 0, 2, 4, 8, and 9 were achieved at the doses 1, 4, 7, 14, and 20 mg, respectively. The proportion of the population achieving a maximum rating above five increased from zero at the lowest dose to 4, 42, 92, and 100% at each respective dose level.</p><fig position="float" fig-type="FIGURE" id="cts13410-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Distribution of simulated maximum achieved effect at five different intravenously administrated N,N‐dimethyltryptamine (DMT) doses in 100 individuals, respectively. The horizontal line in the middle of the boxes is the median, the boxes indicate the 25th and the 75th percentiles, and whiskers extend between the 5th and the 95th percentiles. Doses are expressed as DMT fumarate.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="CTS-15-2928-g001.jpg"><?image-name CTS-15-2928-g001.jpg?><?image-size 29499?><?image-md5 2516ef40bfca98504adab8b720c4d905?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 796?><?image-original-width 1064?><?image-scaled-height 530?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/2516ef40bfca/CTS-15-2928-g001.jpg?><?thumb-name CTS-15-2928-g001.gif?><?thumb-size 7477?><?thumb-md5 0d86d0b2c215c29eff38ea1d460adafe?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 106?><?thumb-cloudpmc-urn urn:cdn:blobs/3a6f/9747126/0d86d0b2c215/CTS-15-2928-g001.gif?></graphic></fig></sec></sec><sec sec-type="discussion" id="cts13410-sec-0016"><title>DISCUSSION</title><p>DMT is one of several serotonergic psychedelics that have recently gained an increased amount of attention as potential therapeutic tools in treatment of a number of psychiatric disorders. Despite the increasing number of clinical investigations with DMT, very little is known about the PK and PK/PD properties of DMT. In this work the population PK of DMT and its metabolite IAA as well as the PK/PD relationship between DMT concentrations and subjective psychedelic intensity was characterized. To the best of our knowledge, this is the first time the relationship between DMT plasma concentrations and its effects have been characterized using a modeling approach.</p><p>DMT plasma concentrations were best described using a two‐compartment PK model. To be able to estimate any PK parameters of the metabolite, the assumption was made that DMT was completely metabolized into IAA via a first‐order elimination pathway. The estimated PK parameters of DMT and IAA are summarized in Table <xref rid="cts13410-tbl-0001" ref-type="table">1</xref>. Noteworthy is the extremely high clearance obtained for DMT. The obtained plasma clearance of 26 L/min is clearly above the cardiac output of an average healthy individual (~5 L/min). Although blood clearance of DMT might be lower, it seems unlikely that the blood:plasma ratio should be sufficiently high to fully account for this large clearance value. This is also supported by a separate experiment where DMT was added in known amounts to whole blood. Plasma was harvested and the measured concentrations of DMT in plasma corresponded well with the nominal concentrations in whole blood (data not shown). Hence, the results indicate a degradation of DMT that is independent of organ blood flow. Because DMT is primarily metabolized by MAO‐A, this could potentially be explained by the presence of MAO‐A in tissues throughout the body, including the blood vessels.<xref rid="cts13410-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="cts13410-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> However, further research is needed to confirm this and to obtain a better understanding of the elimination of DMT from the human body. In addition, a relatively high BSV in clearance was observed. No full covariate analysis was performed in this work due to the low number of individuals. However, no trends were observed with regards to sex or age (data not shown). Nevertheless, there are several potential factors that could cause variability in clearance between different individuals, including for example body size. In addition, polymorphisms in MAO‐A affecting drug metabolism have been previously reported<xref rid="cts13410-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> and we believe this should be further investigated as a potential source of variability in DMT PK in future studies.</p><p>The assumption was made that DMT is completely metabolized into IAA via a single elimination pathway. The metabolic pattern of DMT has not yet been fully elucidated. Previous studies have identified several other metabolites of DMT after intake of ayahuasca, however, the inclusion of MAO inhibitors might shift the metabolic pathways and it is unclear which metabolites are formed after intravenous injection of DMT. For example, we have previously shown that DMT N‐oxide, a metabolite that has been observed after oral intake of ayahuasca, was not present in plasma samples from the individuals in the present study.<xref rid="cts13410-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Consequently, setting the metabolic fraction to one was deemed to be the most appropriate option with the data available. Although IAA is not believed to be an active metabolite, it was incorporated in the model for descriptive purposes. A complete understanding of DMT metabolism and any potential active metabolites might, however, improve the understanding of both PK and PD aspects in the future.</p><p>In the present analysis, we first established a PK model, whereafter typical parameters were fixated when modeling subjective intensity ratings. The study subjects had been asked to rate their experience on a scale from zero to 10 right before and during the first 20 min after DMT administration. For the purpose of modeling, the observed data was treated as continuous, even though it was actually integer scale. However, to avoid producing predictions outside the boundaries of the scale, a logit transformation was used to restrict the values between zero and 10. The applied transformation only allows predictions to approach the boundaries of the scale asymptotically. Hence, exact values of zero or 10 cannot be predicted. However, for obtaining a basic understanding of the achieved effect at different concentrations, values of 9.99 or 0.001 can be assumed to be equivalent to 10 and zero, respectively. A slight delay in response as compared to DMT concentrations were observed. Because changes in perception are usually coupled to changes in brain signaling, something that occurs rapidly as a response to a stimulus, it was concluded that the most likely explanation would be a delay in distribution to the effect site rather than a delay in developing the response. Consequently, an effect compartment model with a sigmoid <italic toggle="yes">E</italic>
+<sub>max</sub> response was chosen as the final model because it appropriately represents the hypothesized mechanism behind the observed delay. The effect compartment model assumes that drug needs to be distributed from plasma to the effect compartment, and that only the drug in the effect compartment contributes to the observed effects. The value of k<sub>e0</sub> provides information of the effect delay. The estimated value of 1.38 min<sup>−1</sup> can be seen to indicate that it takes ~2 min for DMT concentrations in the brain to equilibrate with blood. The addition of a Hill coefficient, estimated to be approximately three, significantly improved the model fit. The Hill factor describes the sigmoidicity of the relationship between effect and concentration with a higher value indicating a steeper slope. Hence, a Hill factor of three indicates that within 20–80% of maximal response, a small change in concentration results in a large change in response. A BSV of 39 and 77% were estimated for EC<sub>50,e</sub> and gamma, respectively. Because the intensity rating is a subjective effect measure and thus error‐prone, it is not surprising that some variability in EC<sub>50,e</sub> would be observed. Most likely, there will be some inconsistency in the reporting of intensity even within the same individual. In general, there are difficulties in working with subjective response measures in terms of robustness. However, in studies with DMT as well as with other psychedelics, the experience must be taken into consideration as some evidence suggests a correlation between subjective measures assessing the quality of the psychedelic experience and therapeutic outcomes related to improvements in mood and addictive disorders.<xref rid="cts13410-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Consequently, understanding how plasma concentrations of DMT relate to the intensity of this experience is a key factor in setting appropriate dose levels in future clinical studies.</p><p>The EC<sub>50,e</sub> of the psychedelic intensity was estimated at 95 nM in this study. Interestingly, this is similar to in vitro EC<sub>50</sub> values associated with activation of the 5‐HT2A receptor (201–269 nM).<xref rid="cts13410-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> This potentially supports the idea that the psychedelic effects of DMT are mainly mediated through agonism at the 5‐HT2A receptor.</p><p>Although this model may not allow for accurate predictions of how the response varies over time in a diverse population, due to the limited data, we believe it can be useful in understanding what effect and associated variability can be expected at different concentrations and doses. To illustrate this, simulations were performed to predict the maximum achieved psychedelic intensity rating at different dose levels. The median maximum achieved effect rating increased from four to eight between the 7 mg and 14 mg dose, respectively, whereas the corresponding proportion of the population achieving a maximum response above five increased from 42 to 92%. At the highest dose level (20 mg) the median maximum effect was nine and the predicted proportion achieving a maximum effect above five was 100%. For the purpose of illustrating the applicability of the obtained results, an intensity rating of five was set as an arbitrary limit of what would constitute a fully psychedelic experience. Hence, if the psychedelic experience is used as the target outcome, these results indicate that increasing the dose above 14 mg might not provide any substantial increase in benefit as 92% of the population is predicted to already achieve an intensity above five. This is consistent with previous research suggesting the intravenous bolus dose for a psychedelic threshold to be close to 14 mg of DMT fumarate.<xref rid="cts13410-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Further, some research suggests that DMT might be effective in protection and recovery from ischemic injuries<xref rid="cts13410-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="cts13410-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> and, in contrast to when treating psychiatric disorders, this might call for doses where the aim is to keep the response at a “sub‐psychedelic” level, here assumed to correspond to a rating below five. In this case, the results indicate that a dose at or below 7 mg would be needed. However, it is clear from the spread in the maximum achieved effect across the population at the 4 and 7 mg doses that if a “medium” intensity is desirable, individually tailored doses will most likely be necessary.</p><p>Overall, the final model adequately described the PK and psychedelic intensity data. Even though this was a relatively small study, it is a first step toward gaining an increased understanding of the PK/PD characteristics of DMT. We believe that this model can be useful in predicting suitable doses for clinical investigations of DMT based on the desired intensity of the subjective experience (and its potential relationship to desired therapeutic effects). This model may also provide the basis for determining dose parameters suitable for extended administration of DMT, which would be a significant step forward in the clinical development of DMT. However, the large variability observed in the data highlights the need for larger studies with the ability to investigate potential covariates and causes for these observations.</p></sec><sec id="cts13410-sec-0017"><title>AUTHOR CONTRIBUTIONS</title><p>E.E., C.T., R.C.‐H., D.R., and M.A. wrote the manuscript. E.E., C.T., R.C.‐H., and M.A. designed the research. E.E., C.T., R.C.‐H., and M.A. performed the research. E.E., C.T., R.C.‐H., D.R., and M.A. analyzed the data.</p></sec><sec id="cts13410-sec-0018"><title>FUNDING INFORMATION</title><p>The clinical study was funded by the Centre for Psychedelic Research, Imperial College London. E.E. is partly supported by the Sahlgrenska Academy at the University of Gothenburg.</p></sec><sec sec-type="COI-statement" id="cts13410-sec-0019"><title>CONFLICT OF INTEREST</title><p>C.T. provides consultation work for Entheon Biomedical. R.C‐H. is an advisor for Entheon Biomedical and has previously been an advisor for Small Pharma. All other authors declared no competing interests for this work.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="cts13410-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Figure S1
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CTS-15-2928-s001.pdf" position="float" orientation="portrait"><?suppdata-name CTS-15-2928-s001.pdf?><?suppdata-size 368738?><?suppdata-md5 256702cdd5c9e7495bf79779085f1dc5?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:3a6f/9747126/256702cdd5c9/CTS-15-2928-s001.pdf?><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ref-list content-type="cited-references" id="cts13410-bibl-0001"><title>REFERENCES</title><ref id="cts13410-bib-0001"><label>1</label><mixed-citation publication-type="miscellaneous" id="cts13410-cit-0001">
+<collab collab-type="authors">Institute of Health Metrics and Evaluation</collab>
+. <article-title>Global Health Data Exchange (GHDx)</article-title>. February 3.</mixed-citation></ref><ref id="cts13410-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cts13410-cit-0002">
+<string-name name-style="western">
+<surname>Rush</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trivedi</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wisniewski</surname>
+<given-names>SR</given-names>
+</string-name>, et al. <article-title>Acute and longer‐term outcomes in depressed outpatients requiring one or several treatment steps: a STAR*D report</article-title>. <source>Am J Psychiatry</source>. <year>2006</year>;<volume>163</volume>:<fpage>1905</fpage>‐<lpage>1917</lpage>.<pub-id pub-id-type="pmid">17074942</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1176/ajp.2006.163.11.1905</pub-id></mixed-citation></ref><ref id="cts13410-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cts13410-cit-0003">
+<string-name name-style="western">
+<surname>Griffiths</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carducci</surname>
+<given-names>MA</given-names>
+</string-name>, et al. <article-title>Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life‐threatening cancer: a randomized double‐blind trial</article-title>. <source>J Psychopharmacol</source>. <year>2016</year>;<volume>30</volume>:<fpage>1181</fpage>‐<lpage>1197</lpage>.<pub-id pub-id-type="pmid">27909165</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0269881116675513</pub-id><pub-id pub-id-type="pmcid">PMC5367557</pub-id></mixed-citation></ref><ref id="cts13410-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cts13410-cit-0004">
+<string-name name-style="western">
+<surname>Ross</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bossis</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guss</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life‐threatening cancer: a randomized controlled trial</article-title>. <source>J Psychopharmacol</source>. <year>2016</year>;<volume>30</volume>:<fpage>1165</fpage>‐<lpage>1180</lpage>.<pub-id pub-id-type="pmid">27909164</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0269881116675512</pub-id><pub-id pub-id-type="pmcid">PMC5367551</pub-id></mixed-citation></ref><ref id="cts13410-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cts13410-cit-0005">
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>May</surname>
+<given-names>DG</given-names>
+</string-name>, et al. <article-title>Effects of psilocybin‐assisted therapy on major depressive disorder: a randomized clinical trial</article-title>. <source>JAMA Psychiat</source>. <year>2021</year>;<volume>78</volume>:<fpage>481</fpage>‐<lpage>489</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamapsychiatry.2020.3285</pub-id><pub-id pub-id-type="pmcid">PMC7643046</pub-id><pub-id pub-id-type="pmid">33146667</pub-id></mixed-citation></ref><ref id="cts13410-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cts13410-cit-0006">
+<string-name name-style="western">
+<surname>Carhart‐Harris</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bolstridge</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Day</surname>
+<given-names>CMJ</given-names>
+</string-name>, et al. <article-title>Psilocybin with psychological support for treatment‐resistant depression: six‐month follow‐up</article-title>. <source>Psychopharmacology</source>. <year>2018</year>;<volume>235</volume>:<fpage>399</fpage>‐<lpage>408</lpage>.<pub-id pub-id-type="pmid">29119217</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00213-017-4771-x</pub-id><pub-id pub-id-type="pmcid">PMC5813086</pub-id></mixed-citation></ref><ref id="cts13410-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cts13410-cit-0007">
+<string-name name-style="western">
+<surname>Brito‐da‐Costa</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dias‐da‐Silva</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomes</surname>
+<given-names>NGM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dinis‐Oliveira</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madureira‐Carvalho</surname>
+<given-names>Á</given-names>
+</string-name>. <article-title>Toxicokinetics and Toxicodynamics of ayahuasca alkaloids N,N‐dimethyltryptamine (DMT), Harmine, harmaline and tetrahydroharmine: clinical and forensic impact</article-title>. <source>Pharmaceuticals</source>. <year>2020</year>;<volume>13</volume>:<fpage>334</fpage>.<pub-id pub-id-type="pmid">33114119</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ph13110334</pub-id><pub-id pub-id-type="pmcid">PMC7690791</pub-id></mixed-citation></ref><ref id="cts13410-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cts13410-cit-0008">
+<string-name name-style="western">
+<surname>Dobkin de Rios</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Ayahuasca – the healing vine</article-title>. <source>Int J Soc Psychiatry</source>. <year>1971</year>;<volume>17</volume>:<fpage>256</fpage>‐<lpage>269</lpage>.<pub-id pub-id-type="pmid">5145130</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/002076407101700402</pub-id></mixed-citation></ref><ref id="cts13410-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cts13410-cit-0009">
+<string-name name-style="western">
+<surname>Sanches</surname>
+<given-names>RF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Lima Osório</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>dos Santos</surname>
+<given-names>RG</given-names>
+</string-name>, et al. <article-title>Antidepressant effects of a single dose of ayahuasca in patients with recurrent depression: a SPECT study</article-title>. <source>J Clin Psychopharmacol</source>. <year>2016</year>;<volume>36</volume>:<fpage>77</fpage>‐<lpage>81</lpage>.<pub-id pub-id-type="pmid">26650973</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/JCP.0000000000000436</pub-id></mixed-citation></ref><ref id="cts13410-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cts13410-cit-0010">
+<string-name name-style="western">
+<surname>Palhano‐Fontes</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barreto</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onias</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Rapid antidepressant effects of the psychedelic ayahuasca in treatment‐resistant depression: a randomized placebo‐controlled trial</article-title>. <source>Psychol Med</source>. <year>2019</year>;<volume>49</volume>:<fpage>655</fpage>‐<lpage>663</lpage>.<pub-id pub-id-type="pmid">29903051</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0033291718001356</pub-id><pub-id pub-id-type="pmcid">PMC6378413</pub-id></mixed-citation></ref><ref id="cts13410-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cts13410-cit-0011">
+<string-name name-style="western">
+<surname>Cameron</surname>
+<given-names>LP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benson</surname>
+<given-names>CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunlap</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>
+<given-names>DE</given-names>
+</string-name>. <article-title>Effects of N, N‐dimethyltryptamine on rat behaviors relevant to anxiety and depression</article-title>. <source>ACS Chem Neurosci</source>. <year>2018</year>;<volume>9</volume>:<fpage>1582</fpage>‐<lpage>1590</lpage>.<pub-id pub-id-type="pmid">29664276</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acschemneuro.8b00134</pub-id><pub-id pub-id-type="pmcid">PMC7196340</pub-id></mixed-citation></ref><ref id="cts13410-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cts13410-cit-0012">
+<string-name name-style="western">
+<surname>Fontanilla</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johannessen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hajipour</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cozzi</surname>
+<given-names>NV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruoho</surname>
+<given-names>AE</given-names>
+</string-name>. <article-title>The hallucinogen N,N‐dimethyltryptamine (DMT) is an endogenous sigma‐1 receptor regulator</article-title>. <source>Science</source>. <year>2009</year>;<volume>323</volume>:<fpage>934</fpage>‐<lpage>937</lpage>.<pub-id pub-id-type="pmid">19213917</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1166127</pub-id><pub-id pub-id-type="pmcid">PMC2947205</pub-id></mixed-citation></ref><ref id="cts13410-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cts13410-cit-0013">
+<string-name name-style="western">
+<surname>Nichols</surname>
+<given-names>DE</given-names>
+</string-name>. <article-title>Psychedelics</article-title>. <source>Pharmacol Rev</source>. <year>2016</year>;<volume>68</volume>:<fpage>264</fpage>‐<lpage>355</lpage>.<pub-id pub-id-type="pmid">26841800</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/pr.115.011478</pub-id><pub-id pub-id-type="pmcid">PMC4813425</pub-id></mixed-citation></ref><ref id="cts13410-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cts13410-cit-0014">
+<string-name name-style="western">
+<surname>Burchett</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hicks</surname>
+<given-names>TP</given-names>
+</string-name>. <article-title>The mysterious trace amines: protean neuromodulators of synaptic transmission in mammalian brain</article-title>. <source>Prog Neurobiol</source>. <year>2006</year>;<volume>79</volume>:<fpage>223</fpage>‐<lpage>246</lpage>.<pub-id pub-id-type="pmid">16962229</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pneurobio.2006.07.003</pub-id></mixed-citation></ref><ref id="cts13410-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cts13410-cit-0015">
+<string-name name-style="western">
+<surname>Timmermann</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roseman</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schartner</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Neural correlates of the DMT experience assessed with multivariate EEG</article-title>. <source>Sci Rep</source>. <year>2019</year>;<volume>9</volume>:<fpage>16324</fpage>.<pub-id pub-id-type="pmid">31745107</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-019-51974-4</pub-id><pub-id pub-id-type="pmcid">PMC6864083</pub-id></mixed-citation></ref><ref id="cts13410-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cts13410-cit-0016">
+<string-name name-style="western">
+<surname>Riba</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIlhenny</surname>
+<given-names>EH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouso</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barker</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Metabolism and urinary disposition of N,N‐dimethyltryptamine after oral and smoked administration: a comparative study</article-title>. <source>Drug Test Anal</source>. <year>2015</year>;<volume>7</volume>:<fpage>401</fpage>‐<lpage>406</lpage>.<pub-id pub-id-type="pmid">25069786</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/dta.1685</pub-id></mixed-citation></ref><ref id="cts13410-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cts13410-cit-0017">
+<string-name name-style="western">
+<surname>Riba</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIlhenny</surname>
+<given-names>EH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valle</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouso</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barker</surname>
+<given-names>SA</given-names>
+</string-name>. <article-title>Metabolism and disposition of N,N‐dimethyltryptamine and harmala alkaloids after oral administration of ayahuasca</article-title>. <source>Drug Test Anal</source>. <year>2012</year>;<volume>4</volume>:<fpage>610</fpage>‐<lpage>616</lpage>.<pub-id pub-id-type="pmid">22514127</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/dta.1344</pub-id></mixed-citation></ref><ref id="cts13410-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cts13410-cit-0018">
+<string-name name-style="western">
+<surname>Eckernäs</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bendrioua</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cancellerini</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Development and application of a highly sensitive LC‐MS/MS method for simultaneous quantification of N,N‐dimethyltryptamine and two of its metabolites in human plasma</article-title>. <source>J Pharm Biomed Anal</source>. <year>2022</year>;<volume>212</volume>:<elocation-id>114642</elocation-id>.<pub-id pub-id-type="pmid">35149418</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpba.2022.114642</pub-id></mixed-citation></ref><ref id="cts13410-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cts13410-cit-0019">
+<string-name name-style="western">
+<surname>Strassman</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qualls</surname>
+<given-names>CR</given-names>
+</string-name>. <article-title>Dose‐response study of N,N‐dimethyltryptamine in humans. I. Neuroendocrine, autonomic, and cardiovascular effects</article-title>. <source>Arch Gen Psychiatry</source>. <year>1994</year>;<volume>51</volume>:<fpage>85</fpage>‐<lpage>97</lpage>.<pub-id pub-id-type="pmid">8297216</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archpsyc.1994.03950020009001</pub-id></mixed-citation></ref><ref id="cts13410-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cts13410-cit-0020">
+<string-name name-style="western">
+<surname>Gallimore</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strassman</surname>
+<given-names>RJ</given-names>
+</string-name>. <article-title>A model for the application of target‐controlled intravenous infusion for a prolonged immersive DMT psychedelic experience</article-title>. <source>Front Pharmacol</source>. <year>2016</year>;<volume>7</volume>:<fpage>211</fpage>.<pub-id pub-id-type="pmid">27471468</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphar.2016.00211</pub-id><pub-id pub-id-type="pmcid">PMC4944667</pub-id></mixed-citation></ref><ref id="cts13410-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cts13410-cit-0021">
+<string-name name-style="western">
+<surname>Strassman</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qualls</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uhlenhuth</surname>
+<given-names>EH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kellner</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Dose‐response study of N,N‐dimethyltryptamine in humans. II. Subjective effects and preliminary results of a new rating scale</article-title>. <source>Arch Gen Psychiatry</source>. <year>1994</year>;<volume>51</volume>:<fpage>98</fpage>‐<lpage>108</lpage>.<pub-id pub-id-type="pmid">8297217</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archpsyc.1994.03950020022002</pub-id></mixed-citation></ref><ref id="cts13410-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cts13410-cit-0022">
+<string-name name-style="western">
+<surname>Yaden</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffiths</surname>
+<given-names>RR</given-names>
+</string-name>. <article-title>The subjective effects of psychedelics are necessary for their enduring therapeutic effects</article-title>. <source>ACS Pharmacol Transl Sci</source>. <year>2021</year>;<volume>4</volume>:<fpage>568</fpage>‐<lpage>572</lpage>.<pub-id pub-id-type="pmid">33861219</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsptsci.0c00194</pub-id><pub-id pub-id-type="pmcid">PMC8033615</pub-id></mixed-citation></ref><ref id="cts13410-bib-0023"><label>23</label><mixed-citation publication-type="miscellaneous" id="cts13410-cit-0023">
+<string-name name-style="western">
+<surname>Beal</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boeckmann</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheiner</surname>
+<given-names>LB</given-names>
+</string-name>
+<article-title>NONMEM users guide</article-title>; <year>1989</year>.</mixed-citation></ref><ref id="cts13410-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cts13410-cit-0024">
+<string-name name-style="western">
+<surname>Lindbom</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pihlgren</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jonsson</surname>
+<given-names>EN</given-names>
+</string-name>. <article-title>PsN‐toolkit – a collection of computer intensive statistical methods for non‐linear mixed effect modeling using NONMEM</article-title>. <source>Comput Methods Prog Biomed</source>. <year>2005</year>;<volume>79</volume>:<fpage>241</fpage>‐<lpage>257</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cmpb.2005.04.005</pub-id><pub-id pub-id-type="pmid">16023764</pub-id></mixed-citation></ref><ref id="cts13410-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cts13410-cit-0025">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beal</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheiner</surname>
+<given-names>LB</given-names>
+</string-name>. <article-title>Simultaneous vs. sequential analysis for population PK/PD data I: best‐case performance</article-title>. <source>J Pharmacokinet Pharmacodyn</source>. <year>2003</year>;<volume>30</volume>:<fpage>387</fpage>‐<lpage>404</lpage>.<pub-id pub-id-type="pmid">15000421</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1023/b:jopa.0000012998.04442.1f</pub-id></mixed-citation></ref><ref id="cts13410-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cts13410-cit-0026">
+<string-name name-style="western">
+<surname>Dosne</surname>
+<given-names>AG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bergstrand</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harling</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karlsson</surname>
+<given-names>MO</given-names>
+</string-name>. <article-title>Improving the estimation of parameter uncertainty distributions in nonlinear mixed effects models using sampling importance resampling</article-title>. <source>J Pharmacokinet Pharmacodyn</source>. <year>2016</year>;<volume>43</volume>:<fpage>583</fpage>‐<lpage>596</lpage>.<pub-id pub-id-type="pmid">27730482</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10928-016-9487-8</pub-id><pub-id pub-id-type="pmcid">PMC5110709</pub-id></mixed-citation></ref><ref id="cts13410-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cts13410-cit-0027">
+<string-name name-style="western">
+<surname>Ramonet</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodríguez</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saura</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Localization of monoamine oxidase a and B and semicarbazide‐sensitive amine oxidase in human peripheral tissues</article-title>. <source>Inflammopharmacology</source>. <year>2003</year>;<volume>11</volume>:<fpage>111</fpage>‐<lpage>117</lpage>.<pub-id pub-id-type="pmid">15035812</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1163/156856003765764272</pub-id></mixed-citation></ref><ref id="cts13410-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cts13410-cit-0028">
+<string-name name-style="western">
+<surname>Rodríguez</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saura</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Billett</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finch</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahy</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Cellular localization of monoamine oxidase a and B in human tissues outside of the central nervous system</article-title>. <source>Cell Tissue Res</source>. <year>2001</year>;<volume>304</volume>:<fpage>215</fpage>‐<lpage>220</lpage>.<pub-id pub-id-type="pmid">11396715</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s004410100361</pub-id></mixed-citation></ref><ref id="cts13410-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cts13410-cit-0029">
+<string-name name-style="western">
+<surname>Ariffin</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Islahudin</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumolosasi</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makmor‐Bakry</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Effects of MAO‐A and CYP450 on primaquine metabolism in healthy volunteers</article-title>. <source>Parasitol Res</source>. <year>2019</year>;<volume>118</volume>:<fpage>1011</fpage>‐<lpage>1018</lpage>.<pub-id pub-id-type="pmid">30706164</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00436-019-06210-3</pub-id></mixed-citation></ref><ref id="cts13410-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cts13410-cit-0030">
+<string-name name-style="western">
+<surname>Eshleman</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forster</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wolfrum</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Janowsky</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gatch</surname>
+<given-names>MB</given-names>
+</string-name>. <article-title>Behavioral and neurochemical pharmacology of six psychoactive substituted phenethylamines: mouse locomotion, rat drug discrimination and in vitro receptor and transporter binding and function</article-title>. <source>Psychopharmacology</source>. <year>2014</year>;<volume>231</volume>:<fpage>875</fpage>‐<lpage>888</lpage>.<pub-id pub-id-type="pmid">24142203</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00213-013-3303-6</pub-id><pub-id pub-id-type="pmcid">PMC3945162</pub-id></mixed-citation></ref><ref id="cts13410-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cts13410-cit-0031">
+<string-name name-style="western">
+<surname>Nardai</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>László</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szabó</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>N,N‐dimethyltryptamine reduces infarct size and improves functional recovery following transient focal brain ischemia in rats</article-title>. <source>Exp Neurol</source>. <year>2020</year>;<volume>327</volume>:<elocation-id>113245</elocation-id>.<pub-id pub-id-type="pmid">32067950</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.expneurol.2020.113245</pub-id></mixed-citation></ref><ref id="cts13410-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cts13410-cit-0032">
+<string-name name-style="western">
+<surname>Nemes</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pető</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Németh</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>N,N‐dimethyltryptamine prevents renal ischemia‐reperfusion injury in a rat model</article-title>. <source>Transplant Proc</source>. <year>2019</year>;<volume>51</volume>:<fpage>1268</fpage>‐<lpage>1275</lpage>.<pub-id pub-id-type="pmid">31101212</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.transproceed.2019.04.005</pub-id></mixed-citation></ref></ref-list></back></article>
