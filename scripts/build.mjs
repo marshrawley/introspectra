@@ -297,7 +297,7 @@ const STATIONS = [
   { t: "T−24h", phase: "before", id: "last-checks", title: "Last checks", text: "Sleep, food, and a last look at the plan." },
   { t: "The day", phase: "during", id: "the-day", title: "On the day", text: "Staying safe on your own, when it gets hard, when to call, and what a sitter does.", day: true },
   { t: "T+24h", phase: "after", id: "after", title: "After", text: "Rest, write it down, hold off on big decisions." },
-  { t: "T+30d", phase: "after", id: "settling", title: "Settling", text: "What held, what changed, and when to get support." },
+  { t: "T+30d", phase: "after", id: "settling", title: "Settling", text: "What held, six areas of life one at a time, keeping track, and when to get support." },
 ];
 const PHASES = [["before", "Before", "Preparations for departure"], ["during", "During", "On the day"], ["after", "After", "Integration"]];
 const pathSec = Object.fromEntries([...(d.paths?.sections || []), ...(pathsDoc.sections || [])].map((s) => [s.name, s]));
