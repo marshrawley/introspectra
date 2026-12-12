@@ -326,8 +326,32 @@ for (const [file, label, title] of PHASES) {
 <p class="lede">Written for someone doing this on their own, with notes for when someone is with you. Open each step in turn.</p></div>
 ${stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
     return sec(s.id, `${s.t}  ${s.title}`, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this step is being written and has not passed review yet.</p>`, i === 0); }).join("")}
-<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
+<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. For the people around you, see <a href="supporters.html">For family and supporters</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
   write(`${file}.html`, page(`${file}.html`, title, body));
+}
+
+// ---------------------------------------------------------------- scope pages (D7, D13)
+// Pages beside the three paths. Each has its own steps; an item renders only under a step
+// listed here, exactly as path items render only under STATIONS.
+const SCOPE_PAGES = [
+  { file: "supporters", title: "For family and supporters",
+    lede: "For partners, family and friends of someone who is preparing, in the middle of it, or afterwards. Open each part in turn.",
+    stations: [
+      { id: "planning", title: "If they tell you beforehand", text: "Listening, being the person who knows the plan, and whether to sit for them." },
+      { id: "if-it-goes-wrong", title: "If they contact you during it", text: "What to do first, and where to send them." },
+      { id: "afterwards", title: "Afterwards", text: "Listening, patience, practical help, and when it needs more than you." },
+      { id: "yourself", title: "Looking after yourself", text: "Your own limits, and what this page does not cover." },
+    ] },
+];
+for (const sp of SCOPE_PAGES) {
+  const items = (pathSec[sp.file]?.items || []).filter(visible);
+  total += items.filter(published).length;
+  const body = `<div class="intro"><p class="mono dim"><a href="index.html">Atlas</a> · ${esc(sp.title)}</p><h1>${esc(sp.title)}</h1>
+<p class="lede">${esc(sp.lede)}</p></div>
+${sp.stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
+    return sec(s.id, s.title, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this part is being written and has not passed review yet.</p>`, i === 0); }).join("")}
+<section class="band"><p>The person's own steps are in <a href="before.html">Before</a>, <a href="during.html">During</a> and <a href="after.html">After</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
+  write(`${sp.file}.html`, page(`${sp.file}.html`, sp.title, body));
 }
 
 // ---------------------------------------------------------------- Frameworks
@@ -412,7 +436,8 @@ ${atlasGraph()}</div>
 <a class="tile" href="before.html"><strong>Before</strong><span>Preparations for departure</span></a>
 <a class="tile" href="during.html"><strong>During</strong><span>On the day</span></a>
 <a class="tile" href="after.html"><strong>After</strong><span>Integration</span></a>
-<a class="tile" href="help.html"><strong>Help now</strong><span>Who to call, in order</span></a></div></section>
+<a class="tile" href="help.html"><strong>Help now</strong><span>Who to call, in order</span></a>
+<a class="tile" href="supporters.html"><strong>Supporters</strong><span>For family and friends</span></a></div></section>
 <section class="band"><h2>Look up a compound</h2>${built.length ? familyGraph(true) : `<p class="empty">Nothing in the Codex has passed review yet.</p>`}</section>
 <section class="band"><h2>The library behind it</h2><div class="tiles">
 <a class="tile" href="codex.html"><strong>${built.length}</strong><span>compounds in the Codex, ${(d.queue || []).length} more in preparation</span></a>
