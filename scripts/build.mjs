@@ -326,7 +326,7 @@ for (const [file, label, title] of PHASES) {
 <p class="lede">Written for someone doing this on their own, with notes for when someone is with you. Open each step in turn.</p></div>
 ${stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
     return sec(s.id, `${s.t}  ${s.title}`, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this step is being written and has not passed review yet.</p>`, i === 0); }).join("")}
-<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. For the people around you, see <a href="supporters.html">For family and supporters</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
+<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. For the people around you, see <a href="supporters.html">For family and supporters</a>. If you are considering a facilitator, see <a href="vetting-a-facilitator.html">Choosing a facilitator</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
   write(`${file}.html`, page(`${file}.html`, title, body));
 }
 
@@ -342,6 +342,16 @@ const SCOPE_PAGES = [
       { id: "afterwards", title: "Afterwards", text: "Listening, patience, practical help, and when it needs more than you." },
       { id: "yourself", title: "Looking after yourself", text: "Your own limits, and what this page does not cover." },
     ] },
+  { file: "vetting-a-facilitator", title: "Choosing a facilitator",
+    lede: "For anyone considering a therapist, guide, retreat or ceremony. Introspectra does not recommend or refer to providers; this page gives questions to ask and signs to watch for. Open each part in turn.",
+    band: `Your own preparation is in <a href="before.html">Before</a>. If something is going wrong, see <a href="help.html">Help now</a>.`,
+    stations: [
+      { id: "before-you-agree", title: "Before you agree", text: "Why the choice matters, and taking your time over it." },
+      { id: "questions", title: "Questions to ask", text: "Their background, your health, the day itself, touch, and afterwards." },
+      { id: "warning-signs", title: "Warning signs", text: "Pressure, secrecy, special status, and sexual contact." },
+      { id: "if-something-went-wrong", title: "If something went wrong", text: "What to do first, and where to go from here." },
+      { id: "limits", title: "What this page does not cover", text: "Referrals, licensing, the law and amounts." },
+    ] },
 ];
 for (const sp of SCOPE_PAGES) {
   const items = (pathSec[sp.file]?.items || []).filter(visible);
@@ -350,7 +360,7 @@ for (const sp of SCOPE_PAGES) {
 <p class="lede">${esc(sp.lede)}</p></div>
 ${sp.stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
     return sec(s.id, s.title, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this part is being written and has not passed review yet.</p>`, i === 0); }).join("")}
-<section class="band"><p>The person's own steps are in <a href="before.html">Before</a>, <a href="during.html">During</a> and <a href="after.html">After</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
+<section class="band"><p>${sp.band || `The person's own steps are in <a href="before.html">Before</a>, <a href="during.html">During</a> and <a href="after.html">After</a>. If something is going wrong, see <a href="help.html">Help now</a>.`}</p></section>`;
   write(`${sp.file}.html`, page(`${sp.file}.html`, sp.title, body));
 }
 
@@ -437,7 +447,8 @@ ${atlasGraph()}</div>
 <a class="tile" href="during.html"><strong>During</strong><span>On the day</span></a>
 <a class="tile" href="after.html"><strong>After</strong><span>Integration</span></a>
 <a class="tile" href="help.html"><strong>Help now</strong><span>Who to call, in order</span></a>
-<a class="tile" href="supporters.html"><strong>Supporters</strong><span>For family and friends</span></a></div></section>
+<a class="tile" href="supporters.html"><strong>Supporters</strong><span>For family and friends</span></a>
+<a class="tile" href="vetting-a-facilitator.html"><strong>Facilitators</strong><span>Questions to ask, signs to watch for</span></a></div></section>
 <section class="band"><h2>Look up a compound</h2>${built.length ? familyGraph(true) : `<p class="empty">Nothing in the Codex has passed review yet.</p>`}</section>
 <section class="band"><h2>The library behind it</h2><div class="tiles">
 <a class="tile" href="codex.html"><strong>${built.length}</strong><span>compounds in the Codex, ${(d.queue || []).length} more in preparation</span></a>
