@@ -2,10 +2,8 @@
  "recorded": "2026-11-17",
  "why": "Entries seeded before the validator existed. Each is a figure extracted from a paper with no source_quote recorded. Fixing one means re-reading its source, not editing this file. This list may shrink and may never grow.",
  "gaps": [
-  "psilocybin/nature[1] Psilocybe semilanceata: sourced entry has a value but no source_quote",
-  "psilocybin/nature[3] Psilocybe ovoideocystidiata: sourced entry has a value but no source_quote",
   "psilocybin/research[0] Read this before the list: sourced entry has a value but no source url",
   "psilocybin/research[0] Read this before the list: sourced entry has a value but no source_quote"
  ],
- "reconciled": "2026-12-01: 23 gaps removed because their entries now carry a source_quote (unit 2c-3, runs 2026-11-17 and 2026-11-19). Nothing added."
+ "reconciled": "2026-12-01: 23 gaps removed because their entries now carry a source_quote (unit 2c-3, runs 2026-11-17 and 2026-11-19). Nothing added. 2026-12-09: 2 gaps removed (P. semilanceata and P. ovoideocystidiata now quote Table 1 of Gotvaldová et al. 2022). Nothing added."
 }
