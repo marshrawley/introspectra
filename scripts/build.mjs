@@ -177,6 +177,7 @@ const sourceBlock = (it) => {
   if (it.source?.url) bits.push(`<a href="${esc(it.source.url)}">${esc(it.source.label || it.source.url)}</a>`);
   else if (it.source?.label) bits.push(esc(it.source.label));
   if (it.source_quote) bits.push(`From the source: “${esc(it.source_quote)}”`);
+  if (it.retrieved) bits.push(`Checked on the service's own page ${esc(it.retrieved)}`);
   if (published(it)) bits.push(`Reviewed ${esc(it.reviewed_at)}`);
   return bits.length ? `<details class="src"><summary>Source</summary><p>${bits.join("<br>")}</p></details>` : "";
 };
@@ -292,12 +293,12 @@ write("atlas.html", page("codex.html", "Codex", `<div class="intro"><h1>This pag
 
 // ---------------------------------------------------------------- the Atlas: Before / During / After
 const STATIONS = [
-  { t: "T−30d", phase: "before", id: "whether", title: "Whether at all", text: "Your health, your medications, your history, and what you actually have." },
-  { t: "T−7d", phase: "before", id: "arrangements", title: "Arrangements", text: "How much is a dose, who knows your plan, your space, the day after." },
+  { t: "T−30d", phase: "before", id: "whether", title: "Whether at all", text: "Why prepare, whether at all, your intention, your health and medications, and what you actually have." },
+  { t: "T−7d", phase: "before", id: "arrangements", title: "Arrangements", text: "How much is a dose, who knows your plan, a sitter or facilitator, your space, the day after." },
   { t: "T−24h", phase: "before", id: "last-checks", title: "Last checks", text: "Sleep, food, and a last look at the plan." },
-  { t: "The day", phase: "during", id: "the-day", title: "On the day", text: "Staying safe on your own, when it gets hard, when to call.", day: true },
+  { t: "The day", phase: "during", id: "the-day", title: "On the day", text: "Staying safe on your own, when it gets hard, when to call, and what a sitter does.", day: true },
   { t: "T+24h", phase: "after", id: "after", title: "After", text: "Rest, write it down, hold off on big decisions." },
-  { t: "T+30d", phase: "after", id: "settling", title: "Settling", text: "What held, what changed, and when to get support." },
+  { t: "T+30d", phase: "after", id: "settling", title: "Settling", text: "What held, six areas of life one at a time, keeping track, and when to get support." },
 ];
 const PHASES = [["before", "Before", "Preparations for departure"], ["during", "During", "On the day"], ["after", "After", "Integration"]];
 const pathSec = Object.fromEntries([...(d.paths?.sections || []), ...(pathsDoc.sections || [])].map((s) => [s.name, s]));
@@ -326,8 +327,53 @@ for (const [file, label, title] of PHASES) {
 <p class="lede">Written for someone doing this on their own, with notes for when someone is with you. Open each step in turn.</p></div>
 ${stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
     return sec(s.id, `${s.t}  ${s.title}`, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this step is being written and has not passed review yet.</p>`, i === 0); }).join("")}
-<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
+<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. For the people around you, see <a href="supporters.html">For family and supporters</a>. If you are considering a facilitator, see <a href="vetting-a-facilitator.html">Choosing a facilitator</a>. To notice change over time, see <a href="outcome-tracking.html">Keeping track of integration</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
   write(`${file}.html`, page(`${file}.html`, title, body));
+}
+
+// ---------------------------------------------------------------- scope pages (D7, D13)
+// Pages beside the three paths. Each has its own steps; an item renders only under a step
+// listed here, exactly as path items render only under STATIONS.
+const SCOPE_PAGES = [
+  { file: "supporters", title: "For family and supporters",
+    lede: "For partners, family and friends of someone who is preparing, in the middle of it, or afterwards. Open each part in turn.",
+    stations: [
+      { id: "planning", title: "If they tell you beforehand", text: "Listening, being the person who knows the plan, and whether to sit for them." },
+      { id: "if-it-goes-wrong", title: "If they contact you during it", text: "What to do first, and where to send them." },
+      { id: "afterwards", title: "Afterwards", text: "Listening, patience, practical help, and when it needs more than you." },
+      { id: "yourself", title: "Looking after yourself", text: "Your own limits, and what this page does not cover." },
+    ] },
+  { file: "vetting-a-facilitator", title: "Choosing a facilitator",
+    lede: "For anyone considering a therapist, guide, retreat or ceremony. Introspectra does not recommend or refer to providers; this page gives questions to ask and signs to watch for. Open each part in turn.",
+    band: `Your own preparation is in <a href="before.html">Before</a>. If something is going wrong, see <a href="help.html">Help now</a>.`,
+    stations: [
+      { id: "before-you-agree", title: "Before you agree", text: "Why the choice matters, and taking your time over it." },
+      { id: "questions", title: "Questions to ask", text: "Their background, your health, the day itself, touch, and afterwards." },
+      { id: "warning-signs", title: "Warning signs", text: "Pressure, secrecy, special status, and sexual contact." },
+      { id: "if-something-went-wrong", title: "If something went wrong", text: "What to do first, and where to go from here." },
+      { id: "limits", title: "What this page does not cover", text: "Referrals, licensing, the law and amounts." },
+    ] },
+  { file: "outcome-tracking", title: "Keeping track of integration",
+    lede: "Two short questionnaires from published research, for noticing over weeks and months what you are doing to integrate an experience and how integrated you feel. Nothing on this page collects or stores your answers. Open each part in turn.",
+    band: `The six areas of integration are on the <a href="after.html">After</a> path. If something is going wrong, see <a href="help.html">Help now</a>.`,
+    stations: [
+      { id: "what-these-are", title: "What these are", text: "Two questionnaires, what their authors mean by integration, and reuse terms." },
+      { id: "doing", title: "What you have been doing", text: "The Integration Engagement Scale: Reflection and Application." },
+      { id: "feeling", title: "How it feels now", text: "The Experienced Integration Scale: Settled, Harmonized and Improved." },
+      { id: "answering", title: "Answering", text: "The instructions, and how answers are given." },
+      { id: "reading", title: "Reading the result", text: "What a score means, what it does not, and how the scales were tested." },
+      { id: "limits", title: "What this page does not do", text: "Pass marks, diagnosis, and where to turn instead." },
+    ] },
+];
+for (const sp of SCOPE_PAGES) {
+  const items = (pathSec[sp.file]?.items || []).filter(visible);
+  total += items.filter(published).length;
+  const body = `<div class="intro"><p class="mono dim"><a href="index.html">Atlas</a> · ${esc(sp.title)}</p><h1>${esc(sp.title)}</h1>
+<p class="lede">${esc(sp.lede)}</p></div>
+${sp.stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
+    return sec(s.id, s.title, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this part is being written and has not passed review yet.</p>`, i === 0); }).join("")}
+<section class="band"><p>${sp.band || `The person's own steps are in <a href="before.html">Before</a>, <a href="during.html">During</a> and <a href="after.html">After</a>. If something is going wrong, see <a href="help.html">Help now</a>.`}</p></section>`;
+  write(`${sp.file}.html`, page(`${sp.file}.html`, sp.title, body));
 }
 
 // ---------------------------------------------------------------- Frameworks
@@ -374,7 +420,7 @@ write("help.html", page("help.html", "Help now", `<div class="intro"><h1>Help no
 <p class="mono dim"><a href="https://poisonhelp.hrsa.gov/">poisonhelp.hrsa.gov</a> · checked ${HELP_CHECKED}</p></div></details>
 <details class="q"><summary>Having a hard time during or after a psychedelic experience</summary><div>
 <p class="big">Fireside Project: call or text <a href="tel:16234737433">62-FIRESIDE (623-473-7433)</a></p>
-<p>Free, confidential peer support during or after a psychedelic experience, any day from 11 a.m. to 11 p.m. It is peer support, not medical help: for an emergency, call 911.</p>
+<p>Free, confidential peer support during or after a psychedelic experience, any day from 11 a.m. to 11 p.m. Pacific time. It is peer support, not medical help: for an emergency, call 911.</p>
 <p class="mono dim"><a href="https://firesideproject.org/support-line">firesideproject.org/support-line</a> · checked ${HELP_CHECKED}</p></div></details>
 <details class="q"><summary>Thinking about suicide, or in emotional crisis</summary><div>
 <p class="big">Call or text <a href="tel:988">988</a></p>
@@ -384,6 +430,17 @@ ${PREVIEW ? `<details class="q"><summary>I am on my own and it is getting hard</
 <p>Stay where you are. Lie down somewhere comfortable, change or turn off the music, open a window, and breathe slowly. Remind yourself what you took and when: it will wear off. Call or text the Fireside Project on <a href="tel:16234737433">62-FIRESIDE</a>, or call the person who knows your plan. If anything in the first question applies, call 911.</p></div></details>` : ""}
 <details class="q"><summary>It has been days or weeks, and something still is not right</summary><div>
 <p>Unusual fear, memories that are new and distressing, or feeling detached from yourself or the world can need more than time. Talk to a doctor or a licensed therapist, and say what you took and when. If it becomes a crisis, call or text 988.</p></div></details>
+${(() => {
+  // Unit 5f: the sourced directory in data/paths.json (section "help"). Each card was read on the
+  // service's own page on its "retrieved" date. Production shows reviewed cards only.
+  const items = (pathSec.help?.items || []).filter(visible);
+  total += items.filter(published).length;
+  if (!items.length) return "";
+  const groups = [["emergency", "Emergency"], ["poisoning", "Poisoning"], ["psychedelic-support", "During or after a psychedelic experience"],
+    ["suicide-crisis", "Suicide and emotional crisis"], ["treatment-referral", "Finding treatment"]];
+  return `<section style="margin-top:28px"><h2>Directory</h2><p class="dim">Each entry was checked on the service's own site on the date shown under Source.</p>
+${groups.map(([id, t], i) => { const its = items.filter((it) => it.station === id); return its.length ? sec("dir-" + id, t, its.length, "", its.map(entryHtml).join(""), false) : ""; }).join("")}</section>`;
+})()}
 <p class="dim" style="margin-top:28px">These services are in the United States. Introspectra is not a crisis service and does not monitor this page.</p>`));
 
 // ---------------------------------------------------------------- Alliance
@@ -412,7 +469,10 @@ ${atlasGraph()}</div>
 <a class="tile" href="before.html"><strong>Before</strong><span>Preparations for departure</span></a>
 <a class="tile" href="during.html"><strong>During</strong><span>On the day</span></a>
 <a class="tile" href="after.html"><strong>After</strong><span>Integration</span></a>
-<a class="tile" href="help.html"><strong>Help now</strong><span>Who to call, in order</span></a></div></section>
+<a class="tile" href="help.html"><strong>Help now</strong><span>Who to call, in order</span></a>
+<a class="tile" href="supporters.html"><strong>Supporters</strong><span>For family and friends</span></a>
+<a class="tile" href="vetting-a-facilitator.html"><strong>Facilitators</strong><span>Questions to ask, signs to watch for</span></a>
+<a class="tile" href="outcome-tracking.html"><strong>Keeping track</strong><span>Two integration questionnaires</span></a></div></section>
 <section class="band"><h2>Look up a compound</h2>${built.length ? familyGraph(true) : `<p class="empty">Nothing in the Codex has passed review yet.</p>`}</section>
 <section class="band"><h2>The library behind it</h2><div class="tiles">
 <a class="tile" href="codex.html"><strong>${built.length}</strong><span>compounds in the Codex, ${(d.queue || []).length} more in preparation</span></a>
