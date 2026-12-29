@@ -121,9 +121,17 @@ the public site are both built from it.
 **Decided by Marshall, 2026-12-01. Locked; do not build on any other stack without a new decision
 recorded here and in the decisions doc.**
 
-- **Public site:** static HTML built by `scripts/build.mjs` from `data/atlas-data.json`. No client
-  JavaScript. Every page works with JavaScript disabled and stays under 100kb. These are the live
-  site's stated targets, and the build fails if a page breaks them.
+- **Public site:** static HTML built by `scripts/build.mjs` from `data/atlas-data.json`. Every page
+  works with JavaScript disabled and its HTML stays under 100kb. These are the live site's stated
+  targets, and the build fails if a page breaks them.
+- **Progressive enhancement (D18, Marshall 2026-12-28; replaces "no client JavaScript").** One
+  vanilla, dependency-free, deferred script (`static/site.js`, budget 40kb, checked by
+  `scripts/check.mjs`) may enhance pages: the explorable map, the guided flow, animation. No
+  framework, no CDN, no tracking, no external requests; `prefers-reduced-motion` is respected.
+  `help.html` loads no script and never depends on one. The plain-language layer
+  (`data/plain.json`), the guided flow (`data/flow.json`) and the map's organisational threads
+  (`data/links.json`) are draft content under the same review gate; staged molecule records live
+  in `data/staging/` until they move into `data/atlas-data.json`.
 - **Hosting:** Netlify. Repo previews and `main` builds go to the Netlify project
   `introspectra-staging`. Since 2026-12-01 `introspectra-staging` also holds introspectra.org (D15); the old project
   `introspectra` is an archive of the hand-deployed prototype. Changing where the domain points

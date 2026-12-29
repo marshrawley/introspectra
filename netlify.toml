@@ -1,4 +1,5 @@
-# Static build. No framework, no server, no client JavaScript in the output.
+# Static build. No framework, no server. Since D18 (2026-12-28) one deferred enhancement
+# script, site.js, may load; every page works without it and help.html never loads it.
 # Stack decided 2026-12-01: static on Netlify (see CLAUDE.md, Stack). Built by the
 # introspectra-staging project; the live domain is a separate cutover.
 [build]
@@ -14,3 +15,5 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "no-referrer"
     X-Frame-Options = "DENY"
+    # Nothing on the site may load from anywhere else (no CDN, no tracking, no external requests).
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'"

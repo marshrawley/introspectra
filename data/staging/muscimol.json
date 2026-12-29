@@ -1,0 +1,610 @@
+{
+ "id": "muscimol",
+ "name": "Muscimol",
+ "aka": [
+  "5-(aminomethyl)-3(2H)-isoxazolone"
+ ],
+ "status": "unreviewed",
+ "group": "other",
+ "family": "Isoxazole",
+ "sections": {
+  "overview": [
+   {
+    "label": "Molecular formula",
+    "value": "C4H6N2O2",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "ChEBI CHEBI:7035, muscimol (accessed 2026-12-28)",
+     "url": "https://www.ebi.ac.uk/chebi/CHEBI:7035"
+    },
+    "source_quote": "C4H6N2O2",
+    "note": "DrugBank DB12458 prints the same formula. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "SMILES",
+    "value": "NCc1cc(=O)no1",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "ChEBI CHEBI:7035, muscimol (accessed 2026-12-28)",
+     "url": "https://www.ebi.ac.uk/chebi/CHEBI:7035"
+    },
+    "source_quote": "NCc1cc(=O)no1",
+    "note": "DrugBank's public card did not show a SMILES. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "InChIKey",
+    "value": "ZJQHPWUVQPJPQT-UHFFFAOYSA-N",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "ChEBI CHEBI:7035, muscimol (accessed 2026-12-28)",
+     "url": "https://www.ebi.ac.uk/chebi/CHEBI:7035"
+    },
+    "source_quote": "ZJQHPWUVQPJPQT-UHFFFAOYSA-N",
+    "note": "Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical identity",
+    "value": "ChEBI defines muscimol as a member of the isoxazole class: a 1,2-oxazol-3(2H)-one carrying an aminomethyl group at position 5. ChEBI also files it as an alkaloid and a fungal metabolite, isolated from mushrooms of the genus Amanita. Another name on the record is 5-(aminomethyl)-3(2H)-isoxazolone.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "ChEBI CHEBI:7035, muscimol (accessed 2026-12-28)",
+     "url": "https://www.ebi.ac.uk/chebi/CHEBI:7035"
+    },
+    "source_quote": "A member of the class of isoxazoles",
+    "note": "The 'is a' classes (alkaloid, isoxazoles, primary amino compound) and roles (fungal metabolite, GABA agonist) are as reported by the fetch tool. This entry is the source for the molecule's family field ('Isoxazole'). Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical identity · DrugBank",
+    "value": "Recorded in DrugBank as Muscimol, DB12458, an investigational small molecule. DrugBank states it has been used in trials studying epilepsy and Parkinson's disease.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB12458, Muscimol (stored copy, accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB12458"
+    },
+    "source_quote": "Muscimol has been used in trials studying the treatment of Epilepsy and Parkinson's Disease.",
+    "note": "Quote is 14 words. The trial phases and sponsors were behind a sign-in and were not read. Code name on the card: NSC-333569. The page came back as a stored copy with no retrieval date. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Molecular weight",
+    "value": "114.104 g/mol (average); monoisotopic mass 114.04293",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "ChEBI CHEBI:7035, muscimol (accessed 2026-12-28)",
+     "url": "https://www.ebi.ac.uk/chebi/CHEBI:7035"
+    },
+    "source_quote": "114.04293",
+    "note": "DrugBank prints the average weight as 114.1026 g/mol; the two differ in the last digits and both are recorded. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "CAS number",
+    "value": "2763-96-4",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "ChEBI CHEBI:7035, muscimol (accessed 2026-12-28)",
+     "url": "https://www.ebi.ac.uk/chebi/CHEBI:7035"
+    },
+    "source_quote": "2763-96-4",
+    "note": "DrugBank's public card did not show a CAS number. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Structure diagram",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+   },
+   {
+    "label": "How it acts · GABA-A receptor",
+    "value": "Rivera-Illanes et al. describe muscimol as structurally related to GABA, the brain's main calming (inhibitory) messenger, and as an agonist at the GABA-A receptor with high affinity.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Rivera-Illanes et al. 2024, ACS Chemical Neuroscience",
+     "url": "https://doi.org/10.1021/acschemneuro.4c00304"
+    },
+    "source_quote": "acts as a GABA_A_ agonist with great affinity",
+    "note": "The fetched abstract renders the subscript as underscores ('GABA_A_'); the quote keeps them. Narrative review. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "How it acts · which GABA-A receptors",
+    "value": "Working with mouse brain tissue and cultured cells, Benkherouf et al. found that GABA-A receptors containing the delta subunit bind muscimol most tightly (dissociation constant about 1.6 nM in forebrain and about 1 nM in cerebellum) and respond to it at around 1 to 2 nM.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Benkherouf et al. 2019, Journal of Neurochemistry",
+     "url": "https://doi.org/10.1111/jnc.14646"
+    },
+    "source_quote": "δ subunit incorporation leads to a dramatic increase in GABA_A_ R muscimol sensitivity",
+    "note": "Mouse brain homogenates and HEK 293 cells; not human. Measured at 22°C. Full text in PMC (PMC6438731), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "How it acts · sedation and unsteadiness in mice",
+    "value": "In genetically modified mice, Chandra et al. found that muscimol's sedative and motor-impairing effects tracked the amount of high-affinity muscimol binding in the forebrain, pointing to a small population of GABA-A receptors outside synapses.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Chandra et al. 2010, Neuropsychopharmacology",
+     "url": "https://doi.org/10.1038/npp.2009.203"
+    },
+    "source_quote": "a small special population of GABA(A)-Rs, most likely extrasynaptic non-alpha1-containing receptors",
+    "note": "Animal study. Full text in PMC (PMC2823376), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "How it relates to ibotenic acid",
+    "value": "Günther et al. describe the two main active compounds in Amanita muscaria as acting differently: ibotenic acid acts on glutamate receptors (excitatory), while muscimol acts on GABA receptors (inhibitory). They write that ibotenic acid can undergo decarboxylation (losing carbon dioxide) to become muscimol, and that drying and heating may promote this conversion.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Günther et al. 2026, Molecules",
+     "url": "https://doi.org/10.3390/molecules31183232"
+    },
+    "source_quote": "whereas MUS is a potent GABAergic agonist",
+    "note": "Review. The quote is from the abstract; the drying, heating and decarboxylation points are from the full text (PMC13609693), which says 'Drying and heating may promote decarboxylation of ibotenic acid'. Fetched 2026-12-28."
+   },
+   {
+    "label": "Absorption and excretion",
+    "value": "Stříbrný et al. state that ibotenic acid and muscimol are rapidly absorbed from the gut and readily excreted in urine, and they measured both in the urine of four people poisoned with Amanita pantherina.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Stříbrný et al. 2012, International Journal of Legal Medicine",
+     "url": "https://doi.org/10.1007/s00414-011-0599-9"
+    },
+    "source_quote": "rapidly absorbed from the gastrointestinal tract and readily excreted in urine",
+    "note": "A background statement in a forensic methods paper, not a pharmacokinetic study. No human half-life was found (Dose tab). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "narrative review",
+    "value": "Classics in Chemical Neuroscience: Muscimol",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Rivera-Illanes et al. 2024, ACS Chemical Neuroscience",
+     "url": "https://doi.org/10.1021/acschemneuro.4c00304"
+    },
+    "kind": "citation",
+    "domain": "mechanism",
+    "note": "Title only; findings from its abstract are entered as separate cards. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · discovery",
+    "value": "Rivera-Illanes et al. date muscimol's discovery to the early 1960s, and note that radio-labelled muscimol has been used as a research tool to study GABA receptors.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Rivera-Illanes et al. 2024, ACS Chemical Neuroscience",
+     "url": "https://doi.org/10.1021/acschemneuro.4c00304"
+    },
+    "source_quote": "Since its discovery in the early 60s",
+    "note": "The original isolation paper was not found or read this run; a reviewer may want the primary citation. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · the fly agaric and acetylcholine",
+    "value": "Lee et al. recount that four compounds were eventually isolated from the fly agaric: muscarine, muscimol, muscazone and ibotenic acid. They describe how, in 1912, Henry Dale suggested that muscarine or a related substance carried nerve signals; he and Otto Loewi later showed the transmitter was acetylcholine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Lee et al. 2018, Journal of the Royal College of Physicians of Edinburgh",
+     "url": "https://doi.org/10.4997/JRCPE.2018.119"
+    },
+    "source_quote": "four hallucinogens were isolated from the fungus: muscarine, muscimol, muscazone and ibotenic acid",
+    "note": "Historical review. Muscarine is a different compound from muscimol. Quote is 13 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   }
+  ],
+  "nature": [
+   {
+    "label": "Amanita muscaria",
+    "value": "Whole fruiting bodies averaged 343 ppm ibotenic acid and 22 ppm muscimol, measured on fresh (not dried) mushroom, in a study that followed the mushrooms as they matured. Günther et al. report this from Tsunoda et al.; the cap held the highest amounts.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Günther et al. 2026, Molecules",
+     "url": "https://doi.org/10.3390/molecules31183232"
+    },
+    "source_quote": "Mean concentrations for the whole fruiting body were 343 ppm IA and 22 ppm MUS",
+    "kind": "fungus",
+    "note": "Secondary report: the original Tsunoda et al. study was not read. Günther et al. note that several foundational A. muscaria measurements come from three 1993 papers by one research group. Concentrations vary with tissue, maturity, drying and storage. Read from the full text (PMC13609693, via the PubMed full-text tool). Fetched 2026-12-28."
+   },
+   {
+    "label": "Amanita section Amanita · 24 species tested",
+    "value": "Across 84 specimens of 24 species in Amanita section Amanita, ibotenic acid and muscimol were detected in 10 species. Muscimol ranged from 0.0056 to 5.87 g/kg dry weight and ibotenic acid from about 0.61 to 32.1 g/kg dry weight.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Günther et al. 2026, Molecules",
+     "url": "https://doi.org/10.3390/molecules31183232"
+    },
+    "source_quote": "from 0.0056 to 5.87 g/kg dry weight for MUS",
+    "kind": "fungus",
+    "note": "Secondary report of Su et al. (UPLC-MS/MS); the original was not read. The 14 species without detection are negative results, not absences from the corpus; which species they were is not entered here. Read from the full text (PMC13609693, via the PubMed full-text tool). Fetched 2026-12-28."
+   },
+   {
+    "label": "Amanita pantherina",
+    "value": "Moss et al. state that A. pantherina, like A. muscaria, contains ibotenic acid and muscimol. In their poison-centre series, A. pantherina ingestions were more often symptomatic than A. muscaria ingestions (Risk tab). No measured amount is given in the fetched text.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Moss et al. 2019, Clinical Toxicology",
+     "url": "https://doi.org/10.1080/15563650.2018.1497169"
+    },
+    "source_quote": "Amanita muscaria (AM) and A. pantherina (AP) contain ibotenic acid and muscimol",
+    "kind": "fungus",
+    "note": "Background statement, not a measurement. Quote is 12 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Amanita muscaria · commercial extract, negative result",
+    "value": "Dushkov et al. analysed a standardised water-ethanol extract of A. muscaria and reported that it did not contain ibotenic acid or muscimol in any significant quantity. A homemade vodka tincture was also analysed.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Dushkov et al. 2023, Molecules",
+     "url": "https://doi.org/10.3390/molecules28196824"
+    },
+    "source_quote": "does not contain the compounds of interest in any significant quantity",
+    "kind": "fungus",
+    "note": "Shows that a product made from the mushroom may not contain the active compounds. The tincture's figures were not in the abstract. Full text in PMC (PMC10574166), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   }
+  ],
+  "lineage": [
+   {
+    "label": "Eastern Siberia",
+    "value": "Lee et al. write that shamans of Eastern Siberia used the fly agaric as an inebriant and a hallucinogen.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Lee et al. 2018, Journal of the Royal College of Physicians of Edinburgh",
+     "url": "https://doi.org/10.4997/JRCPE.2018.119"
+    },
+    "source_quote": "The shamans of Eastern Siberia used the mushroom as an inebriant and a hallucinogen.",
+    "note": "Quote is 14 words. A historical review, not a primary ethnographic source; the primary ethnography was not read this run. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Slovenia · catching flies",
+    "value": "Lumpert and colleagues interviewed 59 people in two Slovenian regions about traditional ways of preparing the fly agaric to catch flies, such as soaking it in milk or water. They recorded 9 methods; the tradition was present in Gorjanci but not in Karst, and no one reported current use.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Lumpert et al. 2016, Journal of Ethnopharmacology",
+     "url": "https://doi.org/10.1016/j.jep.2016.04.009"
+    },
+    "source_quote": "The tradition of using A. muscaria for catching flies was present in Gorjanci",
+    "note": "59 is the sum of the two interview groups printed (31 in Karst and 28 in Gorjanci). Quote is 13 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Lithuania · named as a medicinal mushroom",
+    "value": "In interviews with 106 mushroom foragers across Lithuania's ethno-regions, Amanita muscaria and Inonotus obliquus were the mushrooms most often named as medicinal.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Motiejūnaitė et al. 2024, Journal of Ethnobiology and Ethnomedicine",
+     "url": "https://doi.org/10.1186/s13002-024-00730-8"
+    },
+    "source_quote": "the most popular being Amanita muscaria and Inonotus obliquus",
+    "note": "How the mushroom was used medicinally is not described in the abstract. Full text in PMC (PMC11409470), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   }
+  ],
+  "research": [
+   {
+    "label": "controlled trial · Huntington's disease, negative result",
+    "value": "In a double-blind study, muscimol taken by mouth by 10 patients with Huntington's disease did not improve movement or thinking. It eased involuntary movements in the most severely affected patient and was linked to dystonia, brain-wave changes and behaviour changes in some.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Shoulson et al. 1978, Annals of Neurology",
+     "url": "https://doi.org/10.1002/ana.410040316"
+    },
+    "source_quote": "muscimol treatment did not result in improvement in these patients' motor or cognitive functions",
+    "domain": "clinical",
+    "note": "A negative result. Dose not given in the abstract. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "small trial · tardive dyskinesia",
+    "value": "In 8 people with tardive dyskinesia not taking antipsychotics, muscimol by mouth consistently reduced involuntary movements, usually without sedation.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Tamminga et al. 1979, Archives of General Psychiatry",
+     "url": "https://doi.org/10.1001/archpsyc.1979.01780050105013"
+    },
+    "source_quote": "involuntary movements were consistently attenuated, usually in the absence of sedation",
+    "domain": "clinical",
+    "note": "Design (blinding, control) not stated in the abstract. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "small study · hormone responses",
+    "value": "In 9 people (4 with Huntington's disease, 5 with chronic schizophrenia), muscimol by mouth raised prolactin in a dose-dependent way within 120 minutes and raised growth hormone modestly.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Tamminga et al. 1978, Journal of Clinical Endocrinology and Metabolism",
+     "url": "https://doi.org/10.1210/jcem-47-6-1348"
+    },
+    "source_quote": "PRL levels rose significantly in a dose-dependent fashion within a 120-min time interval",
+    "domain": "clinical",
+    "note": "9 is the sum of the two groups printed. Doses not given in the abstract. Quote is 13 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "patients · schizophrenia",
+    "value": "Muscimol: GABA agonist therapy in schizophrenia",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Tamminga et al. 1978, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/ajp.135.6.746"
+    },
+    "kind": "citation",
+    "domain": "clinical",
+    "note": "Title only: PubMed has no abstract. Not read. Fetched 2026-12-28."
+   },
+   {
+    "label": "phase 1 · infusion into the brain, epilepsy",
+    "value": "In 3 adults with drug-resistant epilepsy, muscimol was infused directly into the seizure focus for 12 to 24 hours. Seizures decreased in 1 of 3 patients; there was no infusion-related brain injury. The authors state the study did not confirm that the infusion suppressed seizures.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Heiss et al. 2019, Neurosurgery",
+     "url": "https://doi.org/10.1093/neuros/nyy480"
+    },
+    "source_quote": "This study did not confirm that intracerebral muscimol infusion effectively suppressed seizures.",
+    "domain": "clinical",
+    "note": "Neurosurgical delivery, unrelated to eating mushrooms. Full text in PMC (PMC6704347), not read. Quote is 11 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Recent trials of muscimol or Amanita muscaria taken by mouth",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "None found. PubMed searches on 2026-12-28 ('muscimol humans clinical', 'Amanita muscaria use survey', 'Amanita muscaria muscimol ibotenic acid') returned no randomised or open-label trial of oral muscimol or A. muscaria since the 1970s studies above. Hartwig et al. 2025 (next card) state that no clinical studies exist. ClinicalTrials.gov refuses automated fetch and was not checked."
+   },
+   {
+    "label": "self-report · online forum analysis",
+    "value": "Hartwig et al. analysed 998 posts and 9,542 comments on a Reddit forum about Amanita muscaria. Users described more positive than adverse effects, and the adverse effects they reported were mostly minimal and self-limiting. The authors state that no clinical studies exist.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Hartwig et al. 2025, Substance Use & Misuse",
+     "url": "https://doi.org/10.1080/10826084.2025.2476141"
+    },
+    "source_quote": "However, no clinical studies exist thus far.",
+    "domain": "clinical",
+    "note": "Self-report from a self-selected online community; it cannot measure harm rates and is not evidence of safety. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "narrative review",
+    "value": "Amanita muscaria in the evolving novel psychoactive substances landscape - toxicological risks and clinical implications: a narrative review",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ordak et al. 2026, Frontiers in Pharmacology",
+     "url": "https://doi.org/10.3389/fphar.2026.1838212"
+    },
+    "kind": "citation",
+    "domain": "clinical",
+    "note": "Title only. Full text in PMC (PMC13246602), not read. Fetched 2026-12-28."
+   },
+   {
+    "label": "review",
+    "value": "Ibotenic Acid and Muscimol in Amanita muscaria: Chemistry, Sources of Variability, Analytical Determination, and Toxicological Significance",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Günther et al. 2026, Molecules",
+     "url": "https://doi.org/10.3390/molecules31183232"
+    },
+    "kind": "citation",
+    "domain": "clinical",
+    "note": "Title only here; figures from its full text are on the Nature and Overview tabs. Fetched 2026-12-28."
+   }
+  ],
+  "safety": [
+   {
+    "label": "poison-centre series",
+    "value": "Of 34 mushroom ingestions reported to a US regional poison centre over 2002 to 2016, 25 people had symptoms. All but one developed them within 6 hours. Five were intubated (put on a breathing tube). There were no deaths, seizures or low blood pressure. A. pantherina caused symptoms more often than A. muscaria.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Moss et al. 2019, Clinical Toxicology",
+     "url": "https://doi.org/10.1080/15563650.2018.1497169"
+    },
+    "heading": "Toxicity of muscimol and ibotenic acid containing mushrooms reported to a regional poison control center from 2002-2016",
+    "source_quote": "All but one patient developed symptoms within 6 h.",
+    "note": "Retrospective; cases included only if a mycologist identified the mushroom or A. muscaria was clearly described. A 3-year-old who ate A. pantherina needed 3 days in intensive care. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "severe cases, including a death",
+    "value": "Meisel et al. report a 44-year-old man whose heart and breathing stopped about 10 hours after eating 4 to 5 dried A. muscaria caps for their mind-altering effects; he died 9 days later. A 75-year-old man who ate one large cap by mistake was intubated and recovered fully.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Meisel et al. 2022, Wilderness & Environmental Medicine",
+     "url": "https://doi.org/10.1016/j.wem.2022.06.002"
+    },
+    "heading": "Two Cases of Severe Amanita Muscaria Poisoning Including a Fatality",
+    "source_quote": "A muscaria ingestion should not be considered benign as serious outcomes do occur.",
+    "note": "Two case reports; cannot give a rate. Quote is 13 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "FDA · reported harms",
+    "value": "In its 2024 letter, the FDA states that severe neurological symptoms such as convulsions and coma have been reported, that recent adverse event reports describe drowsiness, seizures and hospital admissions, and that a National Poison Data System query found hundreds of calls in one year, including cardiovascular effects, hallucinations, slowed breathing and death.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "FDA letter to industry on Amanita muscaria or its constituents in food, 18 December 2024",
+     "url": "https://www.fda.gov/food/post-market-determinations-use-substance-not-gras/letter-industry-use-amanita-muscaria-or-its-constituents-food"
+    },
+    "source_quote": "severe neurological symptoms, such as convulsions and coma, have been reported",
+    "note": "Quote is 11 words. The letter gives no exact counts in the passages read. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "delayed and prolonged psychosis",
+    "value": "Brvar et al. report a 48-year-old man who ate A. muscaria by mistake, was briefly comatose, woke after 10 hours, then developed paranoid psychosis with hallucinations from 18 hours that lasted 5 days. He had no psychiatric symptoms a year later.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Brvar et al. 2006, Wiener klinische Wochenschrift",
+     "url": "https://doi.org/10.1007/s00508-006-0581-6"
+    },
+    "source_quote": "paranoid psychosis with visual and auditory hallucinations can appear 18 hours after ingestion",
+    "note": "Single case report. Quote is 12 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "cholinergic features in older adults",
+    "value": "Stoeva-Grigorova et al. describe two older spouses poisoned after home preparation of A. muscaria. Both had rapid stomach and gut symptoms, marked central nervous system depression and cholinergic features, needed intensive care and atropine, and recovered fully.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Stoeva-Grigorova et al. 2025, Toxins",
+     "url": "https://doi.org/10.3390/toxins17120570"
+    },
+    "source_quote": "Full recovery was achieved in both patients.",
+    "note": "Two case reports with a literature review. Full text in PMC (PMC12737661), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "recreational cases, Lithuania",
+    "value": "Savickaitė et al. report four men hospitalised in Lithuania in 2023 after intentionally eating A. muscaria, with tremors, breathing failure, dizziness and paranoia. All were discharged in stable condition.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Savickaitė et al. 2025, Acta Medica Lituanica",
+     "url": "https://doi.org/10.15388/Amed.2025.32.1.23"
+    },
+    "source_quote": "All patients were male and required hospitalization, but all were discharged in stable condition.",
+    "note": "Case reports. Quote is 14 words. Full text in PMC (PMC12239171), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "products labelled as Amanita · drug checking",
+    "value": "Correia et al. tested 8 mushroom gummy products bought in Portland, Oregon. The two that claimed to contain A. muscaria extract had no detectable ibotenic acid or muscimol, but contained psilocin and other tryptamines. One product labelled psilocybin-free contained psilocybin.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Correia et al. 2025, Clinical Toxicology",
+     "url": "https://doi.org/10.1080/15563650.2025.2450240"
+    },
+    "source_quote": "Neither ibotenic acid nor muscimol, the active components of Amanita muscaria, were detected",
+    "note": "Small sample from one city; shows that labels on these products may be wrong. Quote is 13 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "products sold online",
+    "value": "LoParco et al. examined 13 high-traffic websites selling A. muscaria products in April 2025. Most sold gummies; some products also contained THCP and delta-9 THC.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "LoParco et al. 2026, Substance Use & Misuse",
+     "url": "https://doi.org/10.1080/10826084.2026.2734264"
+    },
+    "source_quote": "Some A.muscaria products also contained THCP and delta-9 THC.",
+    "note": "Content of listings, not laboratory testing. Quote is 9 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Medication interactions",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+   }
+  ],
+  "dose": [
+   {
+    "label": "Dose amounts outside research",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+   },
+   {
+    "label": "Trial dose · by mouth, tardive dyskinesia",
+    "value": "5 to 9 mg by mouth, in 8 people with tardive dyskinesia who were not taking antipsychotics, in a 1970s clinical study.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Tamminga et al. 1979, Archives of General Psychiatry",
+     "url": "https://doi.org/10.1001/archpsyc.1979.01780050105013"
+    },
+    "source_quote": "At oral dose levels from 5 to 9 mg",
+    "note": "Purified muscimol, not mushroom material. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Half-life and time course in humans",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No human pharmacokinetic study of muscimol was found on 2026-12-28. The poison-centre timing on the Risk tab (symptoms within 6 hours in all but one case) is from poisonings, not a pharmacokinetic study, and is not entered here as an onset time."
+   },
+   {
+    "label": "Mushroom content is not a fixed dose",
+    "value": "Günther et al. write that concentration data give an order-of-magnitude reference but do not define a fixed dose per mushroom, because content varies with species, tissue, maturity and processing.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Günther et al. 2026, Molecules",
+     "url": "https://doi.org/10.3390/molecules31183232"
+    },
+    "source_quote": "they do not define a fixed dose per fruiting body",
+    "note": "Read from the full text (PMC13609693, via the PubMed full-text tool). Fetched 2026-12-28."
+   }
+  ],
+  "legal": [
+   {
+    "label": "United States, federal · Controlled Substances Act",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not confirmed either way. The eCFR part 1308 page was read through the fetch tool (stored copy retrieved 2026-10-26, characters 0 to 200,000 of 235,378): the tool reported no occurrence of 'muscimol', 'ibotenic' or 'Amanita' in that portion, but that report is a model summary, not verbatim text, so absence is not entered as a finding. The rest of the page and 21 U.S.C. 812 were not read. Neither FDA page below mentions controlled-substance status. Question for Sean McAllister: is muscimol or A. muscaria federally scheduled, and under what analogue or other provision might it be treated?"
+   },
+   {
+    "label": "United States, FDA · in food",
+    "value": "On 18 December 2024 the FDA told industry that Amanita muscaria, its extracts, and the constituents muscimol, ibotenic acid and muscarine are unapproved food additives when used in conventional food, do not meet the 'generally recognised as safe' standard, and that food containing them is adulterated. The FDA said it reviewed more than 600 publications. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "FDA letter to industry on Amanita muscaria or its constituents in food, 18 December 2024",
+     "url": "https://www.fda.gov/food/post-market-determinations-use-substance-not-gras/letter-industry-use-amanita-muscaria-or-its-constituents-food"
+    },
+    "source_quote": "are unapproved food additives",
+    "note": "The FDA constituent update of the same date says these are \"not authorized for use as ingredients in conventional food\". The FDA said it was also evaluating these ingredients in dietary supplements. Pages came back as stored copies retrieved 2026-12-16 and 2026-12-20, so later FDA action may be missing. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Approval for clinical use",
+    "value": "Rivera-Illanes et al. state that muscimol is not approved for clinical use. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Rivera-Illanes et al. 2024, ACS Chemical Neuroscience",
+     "url": "https://doi.org/10.1021/acschemneuro.4c00304"
+    },
+    "source_quote": "Although not approved for clinical use",
+    "note": "A 2024 review statement, not an official regulatory source; no FDA drug approval record was searched. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, other states",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12."
+   },
+   {
+    "label": "Rest of the world",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not researched this run. Savickaitė et al. 2025 (Risk tab) describe A. muscaria as largely unregulated across most EU countries; that is a journal statement, not a legal source, and is not entered as a legal value."
+   }
+  ],
+  "practice": [
+   {
+    "label": "What is specific to Muscimol",
+    "value": null,
+    "tier": "practice",
+    "status": "pending",
+    "note": "Practice draft to follow."
+   }
+  ]
+ }
+}

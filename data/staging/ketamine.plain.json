@@ -1,0 +1,126 @@
+{
+ "status": "draft",
+ "one_line": "An anaesthetic drug; one form, esketamine nasal spray, is approved for hard-to-treat depression. Heavy repeated use has been linked to serious bladder damage.",
+ "layers": [
+  {
+   "key": "what-it-is",
+   "title": "What it is",
+   "text": "Ketamine is an anaesthetic drug used for surgery and other procedures. It is a mix of two mirror-image forms, esketamine and arketamine. Researchers describe it as working mainly by blocking the NMDA receptor, one of the brain's receptors for the chemical messenger glutamate.",
+   "refs": [
+    "ketamine/overview[3]",
+    "ketamine/overview[10]",
+    "ketamine/legal[2]"
+   ]
+  },
+  {
+   "key": "how-long",
+   "title": "How long it lasts",
+   "text": "For esketamine nasal spray, the label says blood levels peak 20 to 40 minutes after the last spray, and the half-life is 7 to 12 hours. In one large trial, most side effects faded by 1.5 hours. Patients are watched for at least 2 hours after each dose.",
+   "refs": [
+    "ketamine/dose[8]",
+    "ketamine/dose[9]",
+    "ketamine/safety[7]",
+    "ketamine/dose[12]"
+   ]
+  },
+  {
+   "key": "what-research-says",
+   "title": "What the research says",
+   "text": "Many randomised trials have tested ketamine for depression. In one trial of 73 people, 64% responded at 24 hours with ketamine, against 28% with a comparison drug. Esketamine nasal spray did better than placebo in some trials but missed its main goal in others. A trial in hospital inpatients found no clear benefit over the comparison drug.",
+   "refs": [
+    "ketamine/research[0]",
+    "ketamine/research[9]",
+    "ketamine/research[10]",
+    "ketamine/research[11]",
+    "ketamine/research[5]"
+   ]
+  },
+  {
+   "key": "risks",
+   "title": "What to watch for",
+   "text": "Heavy, repeated use has been linked to serious bladder damage. In the first report, all 9 daily users had severe bladder inflammation. People can become dependent: in a survey of people who said they had ketamine use disorder, 71% reported cravings. Right after a dose, people can feel detached from themselves (dissociation), become very sleepy, or have higher blood pressure.",
+   "refs": [
+    "ketamine/safety[1]",
+    "ketamine/safety[2]",
+    "ketamine/safety[6]",
+    "ketamine/safety[0]",
+    "ketamine/safety[8]"
+   ]
+  },
+  {
+   "key": "law",
+   "title": "The law",
+   "text": "In the United States, ketamine, including esketamine, is a Schedule III controlled substance. Ketamine injection is approved for anaesthesia. Esketamine nasal spray is approved for some kinds of depression in adults and is only given through a restricted programme. This is not legal advice.",
+   "refs": [
+    "ketamine/legal[0]",
+    "ketamine/legal[2]",
+    "ketamine/legal[3]"
+   ]
+  },
+  {
+   "key": "history",
+   "title": "Where it entered the story",
+   "text": "Ketamine was first tested in people under the code name CI-581, by researchers who proposed calling it a \"dissociative anesthetic\". It was first approved in the United States in 1970. In 2000, a small trial was the first placebo-controlled test of it for depression.",
+   "refs": [
+    "ketamine/overview[18]",
+    "ketamine/overview[19]",
+    "ketamine/overview[20]"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "question": "Does it help with depression?",
+   "answer": "Many trials found people improved faster with ketamine or esketamine than with comparison treatments, often within 24 hours. Some trials found no clear benefit. A Cochrane review rated the evidence as moderate-certainty for esketamine and very low-certainty for ketamine.",
+   "strength": "strong",
+   "basis": "a Cochrane review of 64 trials (5,299 people), plus the depression trials listed on the Research tab",
+   "refs": [
+    "ketamine/research[17]",
+    "ketamine/research[0]",
+    "ketamine/research[3]",
+    "ketamine/research[5]",
+    "ketamine/research[9]",
+    "ketamine/research[10]",
+    "ketamine/research[13]",
+    "ketamine/research[14]"
+   ]
+  },
+  {
+   "question": "Does it help with suicidal thoughts?",
+   "answer": "In one trial of adults with depression and serious suicidal thoughts, 55% responded to ketamine within a day, against 30% with a comparison drug.",
+   "strength": "moderate",
+   "basis": "one randomised trial, 80 people",
+   "refs": [
+    "ketamine/research[2]"
+   ]
+  },
+  {
+   "question": "Does it help with PTSD?",
+   "answer": "In one small trial, 67% of people given six ketamine infusions responded, against 20% given a comparison drug.",
+   "strength": "moderate",
+   "basis": "one randomised trial, 30 people",
+   "refs": [
+    "ketamine/research[8]"
+   ]
+  },
+  {
+   "question": "Does it help with bipolar depression?",
+   "answer": "In one trial, four ketamine infusions added to usual treatment lowered depression scores more than a comparison drug, and no one developed mania.",
+   "strength": "moderate",
+   "basis": "one randomised trial, 68 people",
+   "refs": [
+    "ketamine/research[7]"
+   ]
+  },
+  {
+   "question": "Is arketamine (R-ketamine) a better option?",
+   "answer": "A small pilot trial found arketamine was no better than placebo for depression. A review of 20 studies found mixed results for depression but fewer dissociative effects than other forms.",
+   "strength": "early",
+   "basis": "one pilot trial of 10 people, and a review of 20 studies with 410 people",
+   "refs": [
+    "ketamine/research[15]",
+    "ketamine/research[16]"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+  "status": "draft",
+  "one_line": "LSD is a lab-made drug that changes how people see, feel and think for many hours. Researchers are testing it for anxiety.",
+  "layers": [
+    {
+      "key": "what-it-is",
+      "title": "What it is",
+      "text": "LSD was first made in a lab, starting from ergot. Studies in healthy people found that blocking one brain receptor, called 5-HT2A, stopped its effects. That is how researchers think it works.",
+      "refs": [
+        "lsd/nature[0]",
+        "lsd/overview[8]",
+        "lsd/overview[9]"
+      ]
+    },
+    {
+      "key": "how-long",
+      "title": "How long it lasts",
+      "text": "In research studies, blood levels peaked about 1.4 to 1.5 hours after a dose by mouth. The effects lasted about 6.7 hours at the lowest dose tested and about 11 hours at the highest. People whose bodies lack a working CYP2D6 enzyme had longer effects.",
+      "refs": [
+        "lsd/dose[5]",
+        "lsd/dose[9]",
+        "lsd/overview[12]"
+      ]
+    },
+    {
+      "key": "what-research-says",
+      "title": "What the research says",
+      "text": "In a trial of 198 adults with anxiety, the two higher doses lowered anxiety more than a placebo did. A smaller trial in 42 patients found the same direction. A trial for ADHD found no benefit over placebo. A depression trial had mixed results.",
+      "refs": [
+        "lsd/research[0]",
+        "lsd/research[1]",
+        "lsd/research[5]",
+        "lsd/research[4]"
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "What to watch for",
+      "text": "In studies, LSD raised heart rate and body temperature, more at higher doses. Nausea and changes in vision were common. A rare problem called HPPD can leave lasting visual changes; it was reported mostly after use outside research. Some deaths blamed on LSD were linked by reviewers to huge overdoses, police restraint, or a different drug sold as LSD.",
+      "refs": [
+        "lsd/safety[0]",
+        "lsd/safety[1]",
+        "lsd/safety[3]",
+        "lsd/safety[4]"
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The law",
+      "text": "In the United States, LSD is a Schedule I drug under federal law. Federal law here means the federal statute and the DEA list. State law and other countries are not covered yet. This is not legal advice.",
+      "refs": [
+        "lsd/legal[0]",
+        "lsd/legal[1]"
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Where it entered the story",
+      "text": "Albert Hofmann, a chemist at Sandoz, first made LSD in 1938. Its effects were found by accident in 1943. Clinical research stopped around 1970 and came back decades later.",
+      "refs": [
+        "lsd/overview[13]",
+        "lsd/overview[14]",
+        "lsd/overview[15]",
+        "lsd/overview[16]"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "question": "Does it help with anxiety?",
+      "answer": "Two randomised trials found that LSD lowered anxiety more than a placebo. One had 198 adults with generalised anxiety; the other had 42 patients. Larger trials are planned.",
+      "strength": "moderate",
+      "basis": "two randomised trials in patients (198 and 42 people) plus a pilot of 12",
+      "refs": [
+        "lsd/research[0]",
+        "lsd/research[1]",
+        "lsd/research[3]"
+      ]
+    },
+    {
+      "question": "Does it help with depression?",
+      "answer": "One trial of 61 patients compared a higher dose with a very low dose. Doctors' ratings improved more with the higher dose, but the result was not clear once starting scores were taken into account.",
+      "strength": "early",
+      "basis": "one randomised trial, 61 people, mixed result",
+      "refs": [
+        "lsd/research[4]"
+      ]
+    },
+    {
+      "question": "Do small repeated doses help ADHD?",
+      "answer": "A trial in 53 adults found small doses twice a week worked no better than a placebo.",
+      "strength": "moderate",
+      "basis": "one randomised trial, 53 people, negative result",
+      "refs": [
+        "lsd/research[5]"
+      ]
+    },
+    {
+      "question": "Did it help with alcohol problems?",
+      "answer": "A review that pooled six older trials with 536 people found less alcohol misuse after a single dose. Those trials are decades old.",
+      "strength": "strong",
+      "basis": "meta-analysis of six older randomised trials, 536 people",
+      "refs": [
+        "lsd/research[6]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+ "id": "ibogaine",
+ "name": "Ibogaine",
+ "aka": [
+  "12-methoxyibogamine",
+  "the main alkaloid of Tabernanthe iboga root bark"
+ ],
+ "status": "unreviewed",
+ "group": "other",
+ "family": "Iboga alkaloid",
+ "sections": {
+  "overview": [
+   {
+    "label": "Molecular formula",
+    "value": "C20H26N2O",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "TabernaDB compound card 21, Ibogaine (University of Freiburg; accessed 2026-12-28)",
+     "url": "https://drug-discovery.vm.uni-freiburg.de/tabernadb/compound_card/comp_id=21"
+    },
+    "source_quote": "C20H26N2O",
+    "note": "Read with the fetch tool from TabernaDB, a University of Freiburg database of Tabernaemontana and related alkaloids. DrugBank was searched twice on 2026-12-28 and no ibogaine record was returned, so the identifiers on this tab are TabernaDB's, not DrugBank's; a reviewer should confirm them against a second database. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "SMILES",
+    "value": "CC[C@H]1C[C@@H]2C[C@@H]3[C@H]1N(C2)CCC4=C3NC5=C4C=C(C=C5)OC",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "TabernaDB compound card 21, Ibogaine (University of Freiburg; accessed 2026-12-28)",
+     "url": "https://drug-discovery.vm.uni-freiburg.de/tabernadb/compound_card/comp_id=21"
+    },
+    "source_quote": "CC[C@H]1C[C@@H]2C[C@@H]3[C@H]1N(C2)CCC4=C3NC5=C4C=C(C=C5)OC",
+    "note": "Labelled 'Canonical SMILES' on the card although it carries stereochemistry. Not checked against the InChIKey with a toolkit in this session. Read with the fetch tool from TabernaDB, a University of Freiburg database of Tabernaemontana and related alkaloids. DrugBank was searched twice on 2026-12-28 and no ibogaine record was returned, so the identifiers on this tab are TabernaDB's, not DrugBank's; a reviewer should confirm them against a second database. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "InChIKey",
+    "value": "HSIBGVUMFOSJPD-CFDPKNGZSA-N",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "TabernaDB compound card 21, Ibogaine (University of Freiburg; accessed 2026-12-28)",
+     "url": "https://drug-discovery.vm.uni-freiburg.de/tabernadb/compound_card/comp_id=21"
+    },
+    "source_quote": "HSIBGVUMFOSJPD-CFDPKNGZSA-N",
+    "note": "Read with the fetch tool from TabernaDB, a University of Freiburg database of Tabernaemontana and related alkaloids. DrugBank was searched twice on 2026-12-28 and no ibogaine record was returned, so the identifiers on this tab are TabernaDB's, not DrugBank's; a reviewer should confirm them against a second database. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "Molecular weight",
+    "value": "310.441",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "TabernaDB compound card 21, Ibogaine (University of Freiburg; accessed 2026-12-28)",
+     "url": "https://drug-discovery.vm.uni-freiburg.de/tabernadb/compound_card/comp_id=21"
+    },
+    "source_quote": "310.441",
+    "note": "Units not printed beside the figure in the text read. Read with the fetch tool from TabernaDB, a University of Freiburg database of Tabernaemontana and related alkaloids. DrugBank was searched twice on 2026-12-28 and no ibogaine record was returned, so the identifiers on this tab are TabernaDB's, not DrugBank's; a reviewer should confirm them against a second database. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "CAS number",
+    "value": "83-74-9",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "TabernaDB compound card 21, Ibogaine (University of Freiburg; accessed 2026-12-28)",
+     "url": "https://drug-discovery.vm.uni-freiburg.de/tabernadb/compound_card/comp_id=21"
+    },
+    "source_quote": "83-74-9",
+    "note": "Read with the fetch tool from TabernaDB, a University of Freiburg database of Tabernaemontana and related alkaloids. DrugBank was searched twice on 2026-12-28 and no ibogaine record was returned, so the identifiers on this tab are TabernaDB's, not DrugBank's; a reviewer should confirm them against a second database. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical name in the DEA regulation",
+    "value": "21 CFR 1308.11 gives ibogaine's chemical name as 7-Ethyl-6,6β,7,8,9,10,12,13-octahydro-2-methoxy-6,9-methano-5H-pyrido [1′, 2′:1,2] azepino [5,4-b] indole.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+    },
+    "source_quote": "7-Ethyl-6,6β,7,8,9,10,12,13-octahydro-2-methoxy-6,9-methano-5H-pyrido [1′, 2′:1,2] azepino [5,4-b] indole",
+    "note": "Read with the fetch tool from the eCFR part page (stored copy retrieved 2026-10-26; title 21 up to date as of 10/22/2026). Primes and the beta character are reproduced as the tool returned them. Fetched 2026-12-28."
+   },
+   {
+    "label": "Structure diagram",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+   },
+   {
+    "label": "Metabolism",
+    "value": "Litjens and Brunt' review states that ibogaine is broken down mainly by the liver enzyme CYP2D6 into its main metabolite, noribogaine, and that noribogaine stays in the body at clinically relevant levels for days, long after ibogaine itself has been cleared.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Litjens & Brunt 2016, Clinical Toxicology",
+     "url": "https://doi.org/10.3109/15563650.2016.1138226"
+    },
+    "source_quote": "Noribogaine is present in clinically relevant concentrations for days",
+    "note": "Narrative review. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Clearance depends on CYP2D6 genotype",
+    "value": "In 14 patients with opioid use disorder given ibogaine, Knuijver and colleagues found its pharmacokinetics highly variable and strongly tied to CYP2D6 genotype. Modelled clearance was 0.82 L/h for a person with no CYP2D6 activity (activity score 0) and rose by 30.7 L/h for each point of activity score. QTc prolongation and cerebellar effects tracked ibogaine levels rather than noribogaine levels.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Knuijver et al. 2024, Journal of Psychopharmacology",
+     "url": "https://doi.org/10.1177/02698811241237873"
+    },
+    "source_quote": "This increased with 30.7 L/h for every point of AS.",
+    "note": "Patients, n = 14, single dose; population pharmacokinetic model. Open access in PMC (PMC11102648); only the abstract was read. The authors suggest future studies explore lower doses or doses individualised by CYP2D6 genotype. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Mechanism of action",
+    "value": "Litjens and Brunt' review reports that ibogaine and noribogaine act on many neurotransmitter systems at once: they show micromolar affinity for NMDA, kappa- and mu-opioid receptors and sigma-2 sites, and interact with acetylcholine, serotonin and dopamine systems.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Litjens & Brunt 2016, Clinical Toxicology",
+     "url": "https://doi.org/10.3109/15563650.2016.1138226"
+    },
+    "source_quote": "They show micromolar affinity for N-methyl-D-aspartate (NMDA), κ- and μ-opioid receptors",
+    "note": "Narrative review summarising mostly preclinical work. Binding affinity says nothing about dose. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Mechanism · no single target",
+    "value": "Ona and colleagues reviewed the targets of ibogaine and noribogaine and conclude that no single key target explains the reported anti-addictive effects; they describe its action as a complex modulation of several receptor systems at once.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ona et al. 2023, Journal of Psychopharmacology",
+     "url": "https://doi.org/10.1177/02698811231200882"
+    },
+    "source_quote": "complex modulation of multiple receptor systems",
+    "note": "Narrative mechanistic review, literature to July 2022. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Heart channel blockade (hERG)",
+    "value": "In human cells expressing the hERG potassium channel, which the heart needs to reset after each beat, Alper and colleagues measured half-maximal blockade (IC50) at 3.53 to 4.09 µM for ibogaine (extracted or semisynthetic), 2.86 µM for noribogaine and 2.25 µM for voacangine, against more than 50 µM for the analogue 18-methoxycoronaridine. The authors link noribogaine's long half-life to reports of QT prolongation and arrhythmia days after ibogaine is taken.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Alper et al. 2016, Cardiovascular Toxicology",
+     "url": "https://doi.org/10.1007/s12012-015-9311-5"
+    },
+    "source_quote": "noribogaine (2.86 ± 0.68 µM)",
+    "note": "In vitro, whole-cell patch clamp in HEK 293 cells. The exact figures with their errors: ibogaine semisynthetic 4.09 ± 0.69 µM, extracted 3.53 ± 0.16 µM, noribogaine 2.86 ± 0.68 µM, voacangine 2.25 ± 0.34 µM. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "History · isolation and structure",
+    "value": "Iyer and colleagues' review states that ibogaine was first isolated in 1901, that its structure was worked out by Bartlett, Dickel and Taylor in 1958, and that its absolute stereochemistry was assigned by X-ray crystallography in 1960.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Iyer et al. 2021, Natural Product Reports",
+     "url": "https://doi.org/10.1039/d0np00033g"
+    },
+    "source_quote": "Ibogaine was first isolated in 1901,[1] and its structure was deduced by Bartlett",
+    "note": "Read from the PMC full text (PMC7882011). Sources disagree on the structure date: Hughes et al. 2024 (European Journal of Organic Chemistry, PMC12393092, also read) states the absolute structure 'was not determined until 1956 by Bartlett, Dickel, and Taylor'. Both are secondary reviews; the 1958 date is entered here and the conflict is left for the reviewer. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · the 1960s addiction reports",
+    "value": "Rodríguez-Cano and colleagues date the first claim of anti-addictive effects to Howard S. Lotsof in 1962. Iyer and colleagues note that this early information was based entirely on anecdotal reports from heroin users.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Rodríguez-Cano et al. 2023, Drug and Alcohol Review",
+     "url": "https://doi.org/10.1111/dar.13587"
+    },
+    "source_quote": "Since the discovery of its anti-addictive properties by Howard S. Lotsof in 1962",
+    "note": "The year comes from the Rodríguez-Cano abstract; Hughes et al. 2024 (full text) say 'the early 1960s'. The anecdotal-basis point is from Iyer et al. 2021 full text: 'this initial information was based entirely on anecdotal reports from heroin users'. 'Discovery' is the authors' word. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · sale in France",
+    "value": "Wasko and colleagues write that ibogaine was isolated and sold as an antidepressant in France for decades before its adverse effects led to its removal from the market.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Wasko et al. 2018, ACS Chemical Neuroscience",
+     "url": "https://doi.org/10.1021/acschemneuro.8b00294"
+    },
+    "source_quote": "sold as an antidepressant in France for decades",
+    "note": "No product name, dose or dates are given in the abstract, and none are entered. The publisher (pubs.acs.org) refuses automated fetch, so the full text was not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first laboratory synthesis",
+    "value": "Hughes and colleagues credit the Büchi laboratory with the first total synthesis of an iboga alkaloid, ibogamine, in 1965, and report that more than twenty total syntheses of classical iboga alkaloids have followed.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Hughes et al. 2024, European Journal of Organic Chemistry",
+     "url": "https://doi.org/10.1002/ejoc.202400432"
+    },
+    "source_quote": "The Büchi lab completed the first total synthesis of an iboga alkaloid, ibogamine, in 1965",
+    "note": "Read from the PMC full text (PMC12393092). Ibogamine is a close relative, not ibogaine itself. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · a short synthesis from pyridine",
+    "value": "In 2025 Iyer and colleagues reported a gram-scale, seven-step synthesis of ibogaine from pyridine, which also produced related alkaloids and four new analogues for testing.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Iyer et al. 2025, Nature Chemistry",
+     "url": "https://doi.org/10.1038/s41557-024-01714-7"
+    },
+    "source_quote": "a gram-scale, seven-step synthesis of ibogaine from pyridine",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · the ibogaine medical subculture",
+    "value": "Alper and colleagues studied ibogaine use outside the Bwiti religion and estimated that 3414 people had taken it by February 2006, four times as many as five years earlier. Of these, 68% took it for a substance use disorder and 53% specifically for opioid withdrawal. They grouped providers into medical, lay provider, activist/self-help and religious/spiritual settings.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Alper et al. 2008, Journal of Ethnopharmacology",
+     "url": "https://doi.org/10.1016/j.jep.2007.08.034"
+    },
+    "source_quote": "An estimated 3414 individuals had taken ibogaine as of February 2006",
+    "note": "Ethnographic interviews plus grey literature; the count is an estimate. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "narrative review",
+    "value": "IUPHAR - invited review - Ibogaine - A legacy within the current renaissance of psychedelic therapy",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mash 2023, Pharmacological Research",
+     "url": "https://doi.org/10.1016/j.phrs.2022.106620"
+    },
+    "kind": "citation",
+    "note": "Title only. The abstract states that ibogaine has been 'granted regulatory approval for human testing in a Phase 1/2a clinical trial'; no trial results were found in this session. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   }
+  ],
+  "nature": [
+   {
+    "label": "Tabernanthe iboga",
+    "value": "Ibogaine 1.93% by weight in powdered root bark, measured by liquid chromatography-mass spectrometry against an ibogaine standard. Bark supplied by the Institute of Pharmacopoeia and Traditional Medicine (IPHAMETRA), Libreville, Gabon. The authors estimate total alkaloids at 7.8%, with ibogaine 24.6% of the alkaloid peak area.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Bading-Taika et al. 2018, Journal of Food Bioactives",
+     "url": "https://doi.org/10.31665/JFB.2018.3154"
+    },
+    "source_quote": "The powdered root bark of iboga contained 1.93% ibogaine (w/w).",
+    "note": "Read from the PMC full text (PMC6301038), Results 3.1. Appears to be a single batch of bark; the number of plants is not stated in the text read. The authors cite other figures (5 to 6% total indole alkaloids from older work, and 7.2% ibogaine from Mazoyer et al. 2013); those are second-hand and not entered. One measurement from one source: not a typical content. Fetched 2026-12-28.",
+    "kind": "plant"
+   },
+   {
+    "label": "Tabernaemontana alba and T. arborea",
+    "value": "Ibogaine was measured by gas chromatography in most whole-plant samples of these two Mexican species, wild and greenhouse-grown, with the highest concentrations in stem and root bark. None was found in callus cultures.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Krengel et al. 2016, Chemistry & Biodiversity",
+     "url": "https://doi.org/10.1002/cbdv.201600146"
+    },
+    "source_quote": "Ibogaine and voacangine were present in most samples taken from the whole plants",
+    "note": "The abstract gives no amounts, so none are entered; the full text was not retrieved. The negative result in callus (tissue culture) is a finding. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "kind": "plant"
+   },
+   {
+    "label": "Where research-grade ibogaine came from in one trial",
+    "value": "In the Stanford veterans study, ibogaine hydrochloride (98+% pure) was made in South Africa from voacangine, an alkaloid sourced from Voacanga africana trees, rather than extracted from iboga.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Cherian et al. 2024, Nature Medicine",
+     "url": "https://doi.org/10.1038/s41591-023-02705-w"
+    },
+    "source_quote": "synthesized in South Africa by Cape Analytical Service Laboratories from voacangine",
+    "note": "Read from the PMC full text (PMC10878970), Methods. This describes semi-synthesis, not ibogaine occurring in Voacanga africana; no ibogaine content of that tree is entered. Fetched 2026-12-28."
+   },
+   {
+    "label": "biosynthesis",
+    "value": "Cytochrome P450 and O-methyltransferase catalyze the final steps in the biosynthesis of the anti-addictive alkaloid ibogaine from Tabernanthe iboga",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Farrow et al. 2018, Journal of Biological Chemistry",
+     "url": "https://doi.org/10.1074/jbc.RA118.004060"
+    },
+    "kind": "citation",
+    "note": "Title only; how the plant makes ibogaine. Fetched 2026-12-28."
+   },
+   {
+    "label": "Other plants that contain it",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "A species is entered only when a paper measured ibogaine in it. TabernaDB lists further Tabernaemontana species with reported iboga alkaloids, but genus membership is not evidence of content and those papers were not read. Searched PubMed 2026-12-28 for measured ibogaine content in iboga root bark ('iboga root bark ibogaine content quantification', no results) and by web search."
+   }
+  ],
+  "lineage": [
+   {
+    "label": "Bwiti initiation among the Fang",
+    "value": "Writing on the Bwiti of the Fang, Binet described initiation as requiring the newcomer to eat enough iboga bark and root to have visions. According to the same text, the initiating priest and the candidate's sponsor then question the initiate about what was seen.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Binet, Diogenes (year not printed on the copy read)",
+     "url": "https://doi.org/10.1177/039219217402208603"
+    },
+    "source_quote": "the neophyte must eat enough of the bark and the roots of the plant",
+    "note": "Read with the fetch tool from the Cambridge Core PDF; only the first sentence came back verbatim, and the questioning by priest and sponsor is from the tool's paraphrase of the same page, so a reviewer should check it against the PDF. The DOI suggests 1974; that is an inference and no year is entered. Ethnographic description, not a clinical finding. Fetched 2026-12-28."
+   },
+   {
+    "label": "Bwiti use of iboga, as summarised by chemists",
+    "value": "Hughes and colleagues open their chemistry review by stating that people practising traditional Bwiti rituals in Central and Western Africa have consumed Tabernanthe iboga for centuries, and that during the ritual those who eat the root bark are believed to be bound to their ancestors.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Hughes et al. 2024, European Journal of Organic Chemistry",
+     "url": "https://doi.org/10.1002/ejoc.202400432"
+    },
+    "source_quote": "people who practice traditional Bwiti rituals have consumed Tabernanthe iboga (iboga) for centuries",
+    "note": "Read from the PMC full text (PMC12393092), Introduction. A secondary statement in a chemistry review, not ethnographic fieldwork; kept here because it attributes the belief to practitioners. Fetched 2026-12-28."
+   },
+   {
+    "label": "Other traditional uses in Gabon",
+    "value": "Bading-Taika and colleagues report that in Gabon the root bark is used against fatigue and as a stimulant, that traditional healers in Estuaire province use it for diabetes, and that Indigenous people take root bark preparations during religious rituals.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Bading-Taika et al. 2018, Journal of Food Bioactives",
+     "url": "https://doi.org/10.31665/JFB.2018.3154"
+    },
+    "source_quote": "ingest preparations of the root bark of this plant during religious rituals",
+    "note": "Read from the PMC full text (PMC6301038), Introduction, which cites earlier ethnobotanical work (Goutarel et al. 1993; Souza et al.) not read here. Fetched 2026-12-28."
+   },
+   {
+    "label": "Ethnographic sources still to read",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Fernandez's book-length ethnography of Bwiti (Princeton University Press) was returned by a web search but not read. Searched PubMed 2026-12-28 ('Bwiti iboga ethnography OR initiation Gabon'): no ethnographic paper found."
+   }
+  ],
+  "research": [
+   {
+    "label": "randomised, placebo-controlled · noribogaine in opioid-dependent patients",
+    "value": "Glue and colleagues gave single doses of noribogaine (ibogaine's metabolite, not ibogaine) or placebo to 27 patients on methadone who had been switched to morphine. Noribogaine was well tolerated; the most common side effects were changes in light perception, headache and nausea. QTc rose with concentration, by about 16, 28 and 42 ms on average at 60, 120 and 180 mg. Opioid withdrawal ratings showed a trend toward improvement that was not statistically significant.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Glue et al. 2016, Clinical Pharmacology in Drug Development",
+     "url": "https://doi.org/10.1002/cpdd.254"
+    },
+    "source_quote": "There was a concentration-dependent increase in QTcI (0.17 ms/ng/mL)",
+    "note": "Randomised, double-blind, placebo-controlled single ascending-dose safety study; 6 patients per dose level, 3 on placebo per level. The authors say the design may have confounded the withdrawal measures. Noribogaine results do not transfer directly to ibogaine. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "open-label · opioid use disorder, university hospital",
+    "value": "Knuijver and colleagues gave one dose of ibogaine to 14 patients with opioid use disorder in a Dutch university psychiatry department and monitored them for at least 24 hours. Withdrawal and psychological effects were mostly manageable, and 11 of 14 did not go back to morphine within 24 hours. The heart and balance findings from this study are on the Risk tab.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Knuijver et al. 2022, Addiction",
+     "url": "https://doi.org/10.1111/add.15448"
+    },
+    "source_quote": "11/14 did not return to morphine within 24 hours",
+    "note": "Descriptive open-label observational study, no control group; patients were on opioid maintenance and had not reached abstinence with standard care. Open access in PMC (PMC9292417); only the abstract was read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "observational · opioid use disorder, 12-month follow-up",
+    "value": "Brown and Alper followed 30 people with opioid dependence treated with ibogaine. Withdrawal scores fell from 31.0 before treatment to 14.0 about three days after. At one month, 15 (50%) reported no opioid use in the past 30 days. Drug use scores stayed better than baseline at every point to 12 months, though the gain was largest at one month.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Brown & Alper 2018, American Journal of Drug and Alcohol Abuse",
+     "url": "https://doi.org/10.1080/00952990.2017.1320802"
+    },
+    "source_quote": "15 subjects (50%) reported no opioid use during the previous 30 days",
+    "note": "Prospective observational study, no control group; participants had failed other treatments. Treatment setting not stated in the abstract. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "observational · opioid dependence, New Zealand",
+    "value": "Noller and colleagues followed 14 people treated with ibogaine for opioid dependence in New Zealand for 12 months. Among the 8 who completed every interview, drug-use scores and depression scores fell significantly from baseline. One patient enrolled in the study died during treatment.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Noller et al. 2018, American Journal of Drug and Alcohol Abuse",
+     "url": "https://doi.org/10.1080/00952990.2017.1310218"
+    },
+    "source_quote": "One patient enrolled in the study died during treatment.",
+    "note": "Observational, no control group, two treatment providers. The death is reported in the abstract without cause. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "open-label · opioid detoxification, 50 participants",
+    "value": "Malcolm and colleagues measured withdrawal and craving in 50 people with opioid use disorder during a week-long ibogaine detoxification programme. At 48 hours after ibogaine, 78% showed no objective signs of opioid withdrawal, 79% reported minimal craving, and 68% reported only mild withdrawal symptoms.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Malcolm et al. 2018, Journal of Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2018.1447175"
+    },
+    "source_quote": "78% of patients did not exhibit objective clinical signs of opioid withdrawal",
+    "note": "No control group; outcomes stop at 48 hours. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "open-label case series · opioid and cocaine detoxification",
+    "value": "Mash and colleagues reviewed an open-label inpatient series of 191 people detoxifying from opioids or cocaine under medical monitoring. They report no significant adverse events in the dose range used, and that ibogaine reduced withdrawal symptoms and craving.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mash et al. 2018, Frontiers in Pharmacology",
+     "url": "https://doi.org/10.3389/fphar.2018.00529"
+    },
+    "source_quote": "open label case series (N = 191)",
+    "note": "Retrospective review of a case series; the abstract gives no outcome figures. Open access in PMC (PMC5996271), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "case series · non-medical settings",
+    "value": "Alper and colleagues summarised 33 opioid detoxifications done with ibogaine in non-medical settings. Withdrawal signs resolved without further drug seeking within 24 hours in 25 people. One person died, possibly involving secret heroin use.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Alper et al. 1999, American Journal on Addictions",
+     "url": "https://doi.org/10.1080/105504999305848"
+    },
+    "source_quote": "observed within 24 hours in 25 patients",
+    "note": "Open-label, non-medical settings. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "prospective observational · veterans with brain injury",
+    "value": "Cherian and colleagues followed 30 male Special Operations veterans with mostly mild traumatic brain injury who chose magnesium-plus-ibogaine treatment at a clinic in Mexico. Disability scores improved right after treatment and at one month, and PTSD, depression and anxiety scores were lower at one month. The authors report no unexpected or serious adverse events and say controlled trials are needed to confirm these open-label findings.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Cherian et al. 2024, Nature Medicine",
+     "url": "https://doi.org/10.1038/s41591-023-02705-w"
+    },
+    "source_quote": "MISTIC resulted in significant improvements in functioning both immediately",
+    "note": "Read from the PMC full text (PMC10878970). No control group; participants also received complementary therapies at the clinic, which the authors say may have contributed. Effect sizes at one month as printed: functioning d = 2.20, PTSD d = 2.54, depression d = 2.80, anxiety d = 2.13. Side effects and safety measures are on the Risk tab; the dose is on the Dose tab. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "secondary analysis · same veterans cohort",
+    "value": "Mystical experiences during magnesium-Ibogaine are associated with improvements in PTSD symptoms in veterans",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Brown et al. 2026, Journal of Affective Disorders",
+     "url": "https://doi.org/10.1016/j.jad.2025.120722"
+    },
+    "kind": "citation",
+    "note": "Same 30 veterans as Cherian et al. 2024; an association, not a controlled comparison. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "open-label · ibogaine then 5-MeO-DMT, veterans",
+    "value": "Davis and colleagues collected online self-report surveys from 86 male Special Operations veterans treated in a Mexican programme with ibogaine followed by 5-MeO-DMT. PTSD, depression, anxiety, insomnia and post-concussive symptom scores were lower at one month than at baseline (effect sizes d = .265 to .414).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Davis et al. 2023, American Journal of Drug and Alcohol Abuse",
+     "url": "https://doi.org/10.1080/00952990.2023.2220874"
+    },
+    "source_quote": "There were significant and large improvements in self-reported PTSD symptoms",
+    "note": "Two substances were given, so the results cannot be attributed to ibogaine alone. Self-report, no control group. The authors call these changes 'large'; the printed d values (.265 to .414) are small to moderate by common conventions, so the reviewer may wish to check the full text. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "healthy volunteers · noribogaine safety and pharmacokinetics",
+    "value": "Ascending-dose study of noribogaine in healthy volunteers: pharmacokinetics, pharmacodynamics, safety, and tolerability",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Glue et al. 2015, Journal of Clinical Pharmacology",
+     "url": "https://doi.org/10.1002/jcph.404"
+    },
+    "kind": "citation",
+    "note": "Randomised, double-blind, placebo-controlled, 36 healthy men. Timing figures are on the Dose tab. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "healthy volunteers · ibogaine and CYP2D6",
+    "value": "Glue and colleagues gave a single small oral dose of ibogaine to 21 healthy people to see how the liver enzyme CYP2D6 shapes its blood levels. The dose was safe and well tolerated in all of them. Timing figures and the authors' genotyping suggestion are on the Dose tab.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Glue et al. 2015, Journal of Clinical Pharmacology",
+     "url": "https://doi.org/10.1002/jcph.471"
+    },
+    "source_quote": "Single 20 mg ibogaine doses were safe and well tolerated in all subjects.",
+    "note": "Healthy volunteers; the dose was far below treatment doses. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "systematic review · all clinical data to 2020",
+    "value": "Köck and colleagues found 24 studies covering 705 people given ibogaine or noribogaine, including two randomised double-blind controlled trials and 17 open-label studies or case series. They conclude the data suggest reduced withdrawal and craving, but note severe medical complications and deaths, two of them within the included studies, and call for rigorous trials in medical settings.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Köck et al. 2022, Journal of Substance Abuse Treatment",
+     "url": "https://doi.org/10.1016/j.jsat.2021.108717"
+    },
+    "source_quote": "24 studies, which included 705 individuals receiving ibogaine or noribogaine",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "systematic review and meta-analysis of side effects",
+    "value": "Mosca and colleagues reviewed 31 articles and found some evidence of benefit in substance use disorders, but describe ibogaine's heart toxicity and deaths as worrying. Their meta-analysis of side effects found a significant risk of headache after ibogaine or noribogaine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mosca et al. 2023, Current Neuropharmacology",
+     "url": "https://doi.org/10.2174/1570159X21666221017085612"
+    },
+    "source_quote": "showing a significant risk of developing headaches after ibogaine/noribogaine treatment",
+    "note": "Registered on PROSPERO (CRD42021287034). Only two studies entered the meta-analysis. Open access in PMC (PMC10556383), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "review · no controlled proof yet for opioid use disorder",
+    "value": "Kervadec and colleagues reviewed 24 studies and 38 case reports from 1990 to February 2025. They found that no double-blind randomised trial has yet shown ibogaine or noribogaine to treat opioid use disorder, that most positive data come from uncontrolled studies with high risk of bias, and that current evidence is insufficient to support clinical use.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Kervadec et al. 2026, Journal of Clinical Psychopharmacology",
+     "url": "https://doi.org/10.1097/JCP.0000000000002197"
+    },
+    "source_quote": "No double-blind RCT to date has demonstrated that ibogaine or noribogaine can effectively treat",
+    "note": "Read side by side with the open-label entries above, which report benefit. The abstract also states one small randomised trial reported effects for cocaine use disorder; that trial was not identified in this session. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "review · quantitative appraisal and design standards",
+    "value": "Michelsen and colleagues appraised the human evidence to August 2026. The most consistent signal is a rapid drop in opioid withdrawal and craving, but they find durable abstinence and any mortality benefit unproven, describe the heart risk as real, and note a completed phase 1/2a ibogaine study and a 55-person repeated-dose noribogaine study that showed heart rhythm changes above 20 mg/day.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Michelsen et al. 2026, European Journal of Clinical Pharmacology",
+     "url": "https://doi.org/10.1007/s00228-026-04241-1"
+    },
+    "source_quote": "Durable abstinence and mortality benefit remain unproven.",
+    "note": "Structured narrative review; no meta-analysis because of overlapping cohorts. Open access in PMC (PMC13840443), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "systematic review · psychedelics for opioid use disorder",
+    "value": "Weleff and colleagues found few completed studies of psychedelics for opioid use disorder, most of them on ibogaine or ketamine, with weak designs focused on withdrawal and few blinded or placebo-controlled trials. Most studies had a high risk of bias.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Weleff et al. 2025, Psychiatry Research",
+     "url": "https://doi.org/10.1016/j.psychres.2025.116446"
+    },
+    "source_quote": "Most studies were found to have a high risk of bias",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "animal studies · systematic review and meta-analysis",
+    "value": "Belgers and colleagues pooled 27 animal studies. Ibogaine reduced drug self-administration, mostly in the first 24 hours, but had no effect on conditioned place preference. It caused motor impairment in the first 24 hours and brain cell loss that was still seen weeks later.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Belgers et al. 2016, Translational Psychiatry",
+     "url": "https://doi.org/10.1038/tp.2016.71"
+    },
+    "source_quote": "Ibogaine had no effect on drug-induced conditioned place preference.",
+    "note": "Animal data, not human. The negative result on place preference is a finding. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "preclinical"
+   },
+   {
+    "label": "qualitative interviews · underground use",
+    "value": "Underground ibogaine use for the treatment of substance use disorders: A qualitative analysis of subjective experiences",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Rodríguez-Cano et al. 2023, Drug and Alcohol Review",
+     "url": "https://doi.org/10.1111/dar.13587"
+    },
+    "kind": "citation",
+    "note": "13 participants; self-report interviews. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "Registered trials and unpublished results",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "ClinicalTrials.gov refuses automated fetch and was not tried. Mash 2023 and Michelsen et al. 2026 mention a phase 1/2a ibogaine study; no published results were found by PubMed search on 2026-12-28 ('ibogaine AND (trial OR patients OR veterans)', 167 records, first 25 title-screened; 'ibogaine[Title] AND (opioid OR detoxification OR fatalities OR noribogaine)', 154 records, first 40 title-screened).",
+    "domain": "clinical"
+   }
+  ],
+  "safety": [
+   {
+    "label": "Why medical supervision is the condition, not an option",
+    "value": "Brunt reviews case reports showing that QTc prolongation and potentially fatal ventricular arrhythmias such as torsades de pointes have occurred at therapeutic doses and in people with no known heart condition. He writes that future ibogaine treatment should take place only under controlled medical supervision, with CYP2D6 genotyping and rigorous heart monitoring.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Brunt 2026, Addiction",
+     "url": "https://doi.org/10.1111/add.70319"
+    },
+    "source_quote": "should be conducted exclusively under controlled medical supervision, with CYP2D6 genotyping",
+    "note": "Read from the PMC full text (PMC13155281); both points appear in the abstract. Narrative review. Fetched 2026-12-28.",
+    "heading": "Rare but relevant: Ibogaine and cardiovascular complications"
+   },
+   {
+    "label": "QT prolongation measured in patients",
+    "value": "In 14 patients with opioid use disorder given one dose of ibogaine in hospital, the heart's QTc interval lengthened by 95 ms on average at its peak (range 29 to 146 ms). Half reached a QTc over 500 ms, and in 6 of 14 it stayed above 450 ms for more than 24 hours. Heart rate slowed. No torsades de pointes occurred. The authors call the QTc change clinically relevant but reversible.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Knuijver et al. 2022, Addiction",
+     "url": "https://doi.org/10.1111/add.15448"
+    },
+    "source_quote": "Fifty percent of subjects reached a QTc of over 500ms during the observation period.",
+    "note": "Open-label observational, continuous monitoring in a university hospital. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "heading": "Safety of ibogaine administration in detoxification of opioid-dependent individuals"
+   },
+   {
+    "label": "Deaths reported 1990 to 2008",
+    "value": "Alper and colleagues reviewed every known death outside West Central Africa linked in time to ibogaine from 1990 to 2008: 19 people (15 men, 4 women, aged 24 to 54) died between 1.5 and 76 hours after taking it. In 12 of the 14 cases with adequate post-mortem data, pre-existing medical conditions (mainly heart disease) and/or other drugs explained or contributed to the death. Other apparent risk factors were seizures during alcohol or benzodiazepine withdrawal and uninformed use of plant forms of ibogaine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Alper et al. 2012, Journal of Forensic Sciences",
+     "url": "https://doi.org/10.1111/j.1556-4029.2011.02008.x"
+    },
+    "source_quote": "Nineteen individuals (15 men, four women between 24 and 54 years old)",
+    "note": "Systematic review of autopsy, toxicology and investigative reports. Counts end in 2008. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Deaths and arrhythmias without known heart disease",
+    "value": "Litjens and Brunt count 27 deaths reported after ibogaine. Pre-existing heart conditions were implicated where post-mortem data existed, but the review also presents 8 case reports suggesting ibogaine caused ventricular arrhythmias and QT prolongation in people with no heart condition or family history. They state that noribogaine appears at least as harmful to the heart as ibogaine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Litjens & Brunt 2016, Clinical Toxicology",
+     "url": "https://doi.org/10.3109/15563650.2016.1138226"
+    },
+    "source_quote": "Twenty-seven fatalities have been reported following the ingestion of ibogaine",
+    "note": "Narrative review; the count overlaps with the 19 deaths in Alper et al. 2012 and runs later. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Case · arrhythmias lasting days",
+    "value": "Henstra and colleagues describe a patient who took ibogaine bought online: peak ibogaine level 1.45 mg/L, QTc up to 647 ms, and several arrhythmias including torsades de pointes. QTc prolongation lasted until 12 days after ingestion, after ibogaine itself had fallen to low levels, which the authors attribute to noribogaine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Henstra et al. 2017, Clinical Toxicology",
+     "url": "https://doi.org/10.1080/15563650.2017.1287372"
+    },
+    "source_quote": "QTc-prolongation remained present until 12 days after ingestion",
+    "note": "Single case report. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Case · cardiac arrest after a very large dose",
+    "value": "Steinberg and colleagues report a 61-year-old man who took 65 to 70 mg/kg of ibogaine and developed severe QT prolongation and ventricular flutter at 270 beats per minute, needing defibrillation. His QT interval took 7 days to return to normal.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Steinberg & Deyell 2018, Journal of Arrhythmia",
+     "url": "https://doi.org/10.1002/joa3.12061"
+    },
+    "source_quote": "it took 7 days for the patient's QT interval to normalize",
+    "note": "Single case report; the authors call this the highest survived dose reported to date. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Case · death during self-treated heroin withdrawal",
+    "value": "Meisner and colleagues report a 40-year-old man who used ibogaine for heroin withdrawal and had a cardiac arrest that led to brain swelling and brain death.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Meisner et al. 2016, Therapeutic Advances in Psychopharmacology",
+     "url": "https://doi.org/10.1177/2045125315626073"
+    },
+    "source_quote": "suffered acute cardiac arrest leading to cerebral edema and brain death",
+    "note": "Single case report with literature review. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Case · seizure-like episodes and torsades de pointes",
+    "value": "Grogan and colleagues report a 34-year-old woman who had four to five seizure-like episodes, at one point stopping breathing, after taking 2 g of ibogaine powder bought from an internet supplier. In the emergency department she had QTc prolongation and several episodes of torsades de pointes.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Grogan et al. 2019, Journal of Emergency Medicine",
+     "url": "https://doi.org/10.1016/j.jemermed.2019.06.052"
+    },
+    "source_quote": "presented with reported seizures 1 day after ingestion of 2 g ibogaine powder",
+    "note": "Single case report; ibogaine confirmed in the packaging. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Severe loss of balance and coordination",
+    "value": "In the Dutch hospital study, every patient had severe temporary ataxia and could not walk without support.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Knuijver et al. 2022, Addiction",
+     "url": "https://doi.org/10.1111/add.15448"
+    },
+    "source_quote": "Severe transient ataxia with inability to walk without support was seen in all patients.",
+    "note": "n = 14. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Brain cell damage in animals",
+    "value": "Litjens and Brunt report that ibogaine caused neurodegeneration in rats, probably through over-stimulation of cerebellar Purkinje cells, and that no signs of it were found below 25 mg/kg given into the abdomen. Belgers and colleagues' animal meta-analysis also found brain cell loss weeks after dosing.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Litjens & Brunt 2016, Clinical Toxicology",
+     "url": "https://doi.org/10.3109/15563650.2016.1138226"
+    },
+    "source_quote": "Neurodegeneration was shown in rats",
+    "note": "Animal data; the rat threshold does not translate to a human dose. The Belgers point is from Belgers et al. 2016 (Translational Psychiatry, abstract): 'cerebral cell loss even weeks after administration'. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Side effects under a monitored protocol",
+    "value": "In the Stanford veterans study, during the acute effects 40% of participants were treated for headache, 23% for nausea, 10% for anxiety, 7% for high blood pressure and 3% for insomnia. There was no slowed or racing heart rate, no clinically meaningful QT prolongation on monitoring, and no unstable blood pressure. The protocol excluded anyone with a history of heart, liver or kidney problems, required a screening ECG, gave intravenous magnesium sulfate before and after dosing, and used continuous 5-lead ECG.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Cherian et al. 2024, Nature Medicine",
+     "url": "https://doi.org/10.1038/s41591-023-02705-w"
+    },
+    "source_quote": "12 participants (40%) were treated for headache",
+    "note": "Read from the PMC full text (PMC10878970). Thirty screened men, no control group. The authors' view is that magnesium may mitigate the arrhythmia concern; this was not tested against a no-magnesium group. Fetched 2026-12-28."
+   },
+   {
+    "label": "Stopping proven opioid treatment",
+    "value": "Terasaki and colleagues warn that some advocates present ibogaine as a replacement for methadone or buprenorphine, and that coming off these medications in favour of an unproven therapy could raise the risk of opioid overdose for some people.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Terasaki et al. 2026, Journal of Addiction Medicine",
+     "url": "https://doi.org/10.1097/ADM.0000000000001645"
+    },
+    "source_quote": "could result in an increased risk of opioid overdose for some",
+    "note": "Commentary, not a study. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Medication interactions",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+   }
+  ],
+  "dose": [
+   {
+    "label": "Dose amounts outside research",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+   },
+   {
+    "label": "Trial dose · single dose in opioid use disorder, hospital",
+    "value": "One dose of ibogaine hydrochloride, 10 mg/kg by mouth, given to 14 patients with opioid use disorder after they were switched to morphine sulphate, in a university medical center in the Netherlands, with monitoring for at least 24 hours. This dose produced the QTc changes and ataxia on the Risk tab.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Knuijver et al. 2022, Addiction",
+     "url": "https://doi.org/10.1111/add.15448"
+    },
+    "source_quote": "a single dose of ibogaine-HCl 10 mg/kg was administered",
+    "note": "Record of what a study did, not dosing guidance. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · veterans study, monitored clinic",
+    "value": "Participants received 12.1 ± 1.2 mg/kg of oral ibogaine on average: a test dose of 2 to 3 mg/kg, then further doses within 2 hours up to a total below 14 mg/kg, depending on response. One participant got a 4 mg/kg booster 12 hours later. Each received 1 g of intravenous magnesium sulfate 1 to 2 hours before dosing. Setting: a clinic in Mexico; 30 male veterans.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Cherian et al. 2024, Nature Medicine",
+     "url": "https://doi.org/10.1038/s41591-023-02705-w"
+    },
+    "source_quote": "an intravenous infusion of 1 g of magnesium sulfate",
+    "note": "Read from the PMC full text (PMC10878970), Results and Methods. Record of what a study did, not dosing guidance. Fetched 2026-12-28."
+   },
+   {
+    "label": "Observed dose · opioid detoxification",
+    "value": "Thirty people with opioid dependence received a mean total of 1,540 ± 920 mg of ibogaine hydrochloride.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Brown & Alper 2018, American Journal of Drug and Alcohol Abuse",
+     "url": "https://doi.org/10.1080/00952990.2017.1320802"
+    },
+    "source_quote": "received a mean total dose of 1,540 ± 920 mg ibogaine HCl",
+    "note": "Observational; the dose was set by the treatment provider, not by a trial protocol, and the abstract does not give it per kg. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Timing · ibogaine and noribogaine in healthy volunteers",
+    "value": "After a single 20 mg oral dose of ibogaine in 21 healthy people, ibogaine was quickly converted to noribogaine, which peaked at a median of 4 hours. In participants with reduced CYP2D6 activity, ibogaine peaked at 1.5 hours, stayed detectable for 72 hours, had an elimination half-life of 10.2 hours, and total exposure to ibogaine plus noribogaine was about twice as high. The authors suggest genotyping before treatment and at least halving the intended dose in CYP2D6 poor metabolizers.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Glue et al. 2015, Journal of Clinical Pharmacology",
+     "url": "https://doi.org/10.1002/jcph.471"
+    },
+    "source_quote": "Median peak noribogaine concentrations occurred at 4 hours.",
+    "note": "The reduced-CYP2D6 group was created by pretreatment with another medication; that interaction aspect is held for the reviewing pharmacologist (backlog unit 4) and is not stated here as an interaction claim. 20 mg is far below treatment doses. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Half-life · noribogaine in healthy volunteers",
+    "value": "Single oral noribogaine doses of 3 to 60 mg in 36 healthy men peaked 2 to 3 hours after dosing and were slowly eliminated, with mean half-lives of 28 to 49 hours across dose groups.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Glue et al. 2015, Journal of Clinical Pharmacology",
+     "url": "https://doi.org/10.1002/jcph.404"
+    },
+    "source_quote": "mean half-life estimates of 28-49 hours across dose groups",
+    "note": "Noribogaine given directly, not formed from ibogaine. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Half-life · noribogaine in opioid-dependent patients",
+    "value": "Single noribogaine doses of 60, 120 or 180 mg in 27 patients on opioid substitution were slowly eliminated, with mean half-lives of 24 to 30 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Glue et al. 2016, Clinical Pharmacology in Drug Development",
+     "url": "https://doi.org/10.1002/cpdd.254"
+    },
+    "source_quote": "mean t_1/2_ range, 24-30 hours",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "How long heart effects can last",
+    "value": "In the Dutch hospital study, QTc stayed above 450 ms for more than 24 hours in 6 of 14 patients. In single case reports, QT prolongation lasted 7 days and 12 days after very large or unmeasured doses.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Knuijver et al. 2022, Addiction",
+     "url": "https://doi.org/10.1111/add.15448"
+    },
+    "source_quote": "In six out 14 subjects prolongation above 450ms lasted beyond 24 hours",
+    "note": "The 7-day and 12-day figures come from Steinberg & Deyell 2018 and Henstra et al. 2017 (see Risk tab). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Onset and duration of subjective effects",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No fetched text gave a measured onset or duration of the subjective effects of ibogaine in people. Glue et al. 2015 give blood-level timing, entered above. Tried 2026-12-28: PubMed abstracts above and the full text of Cherian et al. 2024, which describes monitoring windows (12 to 16 hours of ECG) rather than effect duration."
+   }
+  ],
+  "legal": [
+   {
+    "label": "United States, federal · statute",
+    "value": "Ibogaine is listed in Schedule I of the federal Controlled Substances Act, at 21 U.S.C. 812, Schedule I, paragraph (c) (hallucinogenic substances), item (8). Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 U.S.C. 812, United States Code Online (Office of the Law Revision Counsel)",
+     "url": "https://uscode.house.gov/us/usc/t21/s812/"
+    },
+    "source_quote": "(8) Ibogaine.",
+    "note": "Read with the fetch tool from a stored copy of the page retrieved 2026-12-27, which states it is current through Public Law 119-162 (December 17, 2026), except for Public Law 119-155. Neighbouring items as returned: (7) 4-methyl-2,5-dimethoxyamphetamine, (9) Lysergic acid diethylamide. Fetched 2026-12-28.",
+    "heading": "Schedule I under the Controlled Substances Act"
+   },
+   {
+    "label": "United States, federal · regulation",
+    "value": "The DEA regulation listing Schedule I substances, 21 CFR 1308.11, places ibogaine at paragraph (d)(21), controlled substance code 7260, and gives Tabernanthe iboga as one of its other names. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+    },
+    "source_quote": "(21) Ibogaine",
+    "note": "Read with the fetch tool from the eCFR part page (stored copy retrieved 2026-10-26; title 21 up to date as of 10/22/2026). For Sean McAllister: (1) what it means for possession of the plant that 'Tabernanthe iboga' appears among the trade and other names; (2) noribogaine is not named anywhere in Part 1308 as read by the fetch tool, nor in 21 U.S.C. 812 - whether it is treated as controlled (for example as an isomer, salt or analogue) is open. The fetch tool's reading of long pages has been wrong before; a reviewer should confirm against the verbatim text. Fetched 2026-12-28.",
+    "heading": "DEA schedule listing and code number"
+   },
+   {
+    "label": "United States, other states",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12. Not tried this session: the Colorado Division of Professions and Occupations natural medicine page could not be fetched (permission request timed out on 2026-12-28)."
+   },
+   {
+    "label": "Rest of the world",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not yet sourced from any statute or regulator. Leads only, not legal records: Noller et al. 2018 describe ibogaine's legal status in New Zealand as enabling legal treatment, and Cherian et al. 2024 describe Mexico as a place 'where ibogaine use is not restricted'. Both are research papers, dated, and not evidence of current law."
+   }
+  ],
+  "practice": [
+   {
+    "label": "What is specific to Ibogaine",
+    "value": null,
+    "tier": "practice",
+    "status": "pending",
+    "note": "Practice draft to follow. Standing editorial decision: ibogaine gets no preparation page; any practice content is limited to why cardiac screening and medical supervision are required and how to evaluate a clinic."
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "status": "draft",
+ "one_line": "MDMA is a lab-made drug tested alongside talk therapy for PTSD. The FDA has not approved it, and it carries real risks.",
+ "layers": [
+  {
+   "key": "what-it-is",
+   "title": "What it is",
+   "text": "MDMA is a man-made drug, first made at a German drug company in 1912. Researchers describe it as releasing the brain chemicals serotonin, dopamine and noradrenaline. People in studies report feeling closer to others and more empathy, along with a faster heartbeat and higher blood pressure.",
+   "refs": [
+    "mdma/overview[12]",
+    "mdma/overview[8]"
+   ]
+  },
+  {
+   "key": "where-it-comes-from",
+   "title": "Where it comes from",
+   "text": "MDMA is made in labs; no natural source was found. Street pills are often not what the seller claims. At US events from 2010 to 2015, only 60% of 529 tested samples contained MDMA.",
+   "refs": [
+    "mdma/nature[0]",
+    "mdma/safety[10]"
+   ]
+  },
+  {
+   "key": "how-long",
+   "title": "How long it lasts",
+   "text": "In healthy volunteers, effects lasted about 4.6 hours after one dose, and about 5.6 hours when a second, smaller dose was added. Blood levels were treated as peaking at about 180 minutes. The body clears half of the drug in about 5.1 to 11 hours, depending on its form.",
+   "refs": [
+    "mdma/dose[6]",
+    "mdma/dose[8]",
+    "mdma/dose[9]"
+   ]
+  },
+  {
+   "key": "what-research-says",
+   "title": "What research says",
+   "text": "Two large trials in people with PTSD found symptoms dropped more with MDMA plus therapy than with a placebo plus the same therapy. But in 2024 an FDA advisory panel voted 9 to 2 that the data did not show it works, and the FDA did not approve it. The FDA questioned how side effects were recorded, whether people could tell which pill they got, and whether the benefit lasts. Two earlier research papers were retracted over rule-breaking at one study site.",
+   "refs": [
+    "mdma/research[0]",
+    "mdma/research[1]",
+    "mdma/research[2]",
+    "mdma/research[3]",
+    "mdma/research[5]"
+   ]
+  },
+  {
+   "key": "risks",
+   "title": "What to watch for",
+   "text": "Overheating is the main serious danger reported in recreational use, and there is no specific antidote. Low blood sodium is another: in one study, 31% of healthy volunteers developed it after a single dose. Heart rate and blood pressure go up. Whether MDMA damages brain cells in people is still debated.",
+   "refs": [
+    "mdma/safety[1]",
+    "mdma/safety[2]",
+    "mdma/safety[4]",
+    "mdma/safety[6]",
+    "mdma/safety[7]"
+   ]
+  },
+  {
+   "key": "law",
+   "title": "The law",
+   "text": "In the United States, MDMA is a Schedule I controlled substance under federal rules. It was put under federal control in 1985. This is not legal advice.",
+   "refs": [
+    "mdma/legal[0]",
+    "mdma/legal[2]"
+   ]
+  },
+  {
+   "key": "history",
+   "title": "Where it entered the story",
+   "text": "MDMA was first made in 1912 by chemists working on a different product. The chemist Alexander Shulgin tried it in 1976 and in 1977 gave it to a therapist who used it in therapy. It spread as a street drug and was put under federal control in 1985.",
+   "refs": [
+    "mdma/overview[12]",
+    "mdma/overview[16]",
+    "mdma/overview[17]"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "question": "Does it help with PTSD?",
+   "answer": "Several trials found bigger symptom drops with MDMA plus therapy than with placebo plus therapy. Reviewers rate how sure we can be as low, partly because people could often tell whether they got MDMA. The FDA did not approve it in 2024.",
+   "strength": "moderate",
+   "basis": "6 randomised trials, 286 people in total, all sponsored by one organisation",
+   "refs": [
+    "mdma/research[6]",
+    "mdma/research[0]",
+    "mdma/research[1]",
+    "mdma/research[3]"
+   ]
+  },
+  {
+   "question": "Does it help with other problems, like social anxiety in autism, drinking, or depression?",
+   "answer": "Small early studies reported improvements. Most had no comparison group, and none was large.",
+   "strength": "early",
+   "basis": "One small randomised pilot with 12 people and two open-label studies with 14 and 12 people",
+   "refs": [
+    "mdma/research[13]",
+    "mdma/research[14]",
+    "mdma/research[15]"
+   ]
+  }
+ ]
+}

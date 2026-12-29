@@ -1,0 +1,105 @@
+{
+ "status": "draft",
+ "one_line": "A compound in fly agaric mushrooms. Researchers describe it as acting on the brain's main calming signal. Human research is scarce, and poisonings occur.",
+ "layers": [
+  {
+   "key": "what-it-is",
+   "title": "What it is",
+   "text": "Muscimol is a small chemical in the isoxazole family. Reviews describe it as switching on GABA-A receptors, which damp down brain activity. Its partner chemical in the mushroom, ibotenic acid, works on glutamate receptors instead, and drying or heating may help turn it into muscimol.",
+   "refs": [
+    "muscimol/overview[3]",
+    "muscimol/overview[8]",
+    "muscimol/overview[11]"
+   ]
+  },
+  {
+   "key": "where-it-comes-from",
+   "title": "Where it comes from",
+   "text": "It is found in some Amanita mushrooms, mainly the fly agaric (Amanita muscaria) and Amanita pantherina. One study found 22 ppm muscimol and 343 ppm ibotenic acid in fresh fly agaric. Of 24 related species tested, only 10 contained these chemicals. Some products sold as fly agaric extract contained none of them.",
+   "refs": [
+    "muscimol/nature[0]",
+    "muscimol/nature[1]",
+    "muscimol/nature[2]",
+    "muscimol/nature[3]",
+    "muscimol/safety[6]"
+   ]
+  },
+  {
+   "key": "how-long",
+   "title": "How long it lasts",
+   "text": "We found no study measuring how long muscimol stays in the body. In poison-centre cases, all but one person had symptoms within 6 hours. In one case, psychosis began 18 hours after eating the mushroom and lasted 5 days.",
+   "refs": [
+    "muscimol/dose[2]",
+    "muscimol/safety[0]",
+    "muscimol/safety[3]"
+   ]
+  },
+  {
+   "key": "what-research-says",
+   "title": "What the research says",
+   "text": "Muscimol was tested in a few small studies in the 1970s. It did not help movement or thinking in 10 people with Huntington's disease. In 8 people with tardive dyskinesia, it reduced involuntary movements. In 3 people with epilepsy, it was infused into the brain, and the authors could not confirm it stopped seizures. We found no recent trial of muscimol or fly agaric taken by mouth.",
+   "refs": [
+    "muscimol/research[0]",
+    "muscimol/research[1]",
+    "muscimol/research[4]",
+    "muscimol/research[5]",
+    "muscimol/dose[1]"
+   ]
+  },
+  {
+   "key": "risks",
+   "title": "What to watch for",
+   "text": "The FDA reports convulsions, coma, seizures, slowed breathing and deaths in reports linked to fly agaric. In one US poison-centre series, 5 of 34 people needed a breathing tube and no one died. In another report, a man who ate 4 to 5 dried caps died 9 days later. Products may not contain what their labels say.",
+   "refs": [
+    "muscimol/safety[2]",
+    "muscimol/safety[0]",
+    "muscimol/safety[1]",
+    "muscimol/safety[6]"
+   ]
+  },
+  {
+   "key": "law",
+   "title": "The law",
+   "text": "In 2024 the FDA said fly agaric, muscimol and ibotenic acid are not allowed as ingredients in ordinary food. Muscimol is not approved for clinical use. We have not confirmed whether it is a federally controlled substance. This is not legal advice.",
+   "refs": [
+    "muscimol/legal[1]",
+    "muscimol/legal[2]",
+    "muscimol/legal[0]"
+   ]
+  },
+  {
+   "key": "history",
+   "title": "Where it entered the story",
+   "text": "Reviews date muscimol's discovery to the early 1960s. Researchers isolated it from the fly agaric along with ibotenic acid and other compounds. A review reports that shamans in Eastern Siberia used the mushroom as an inebriant.",
+   "refs": [
+    "muscimol/overview[14]",
+    "muscimol/overview[15]",
+    "muscimol/lineage[0]"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "question": "Does it help any medical condition?",
+   "answer": "A few small studies from the 1970s gave mixed results: no benefit in Huntington's disease, and fewer involuntary movements in tardive dyskinesia. A tiny study that infused it into the brain for epilepsy did not confirm a benefit.",
+   "strength": "early",
+   "basis": "small studies of 10, 8 and 3 people",
+   "refs": [
+    "muscimol/research[0]",
+    "muscimol/research[1]",
+    "muscimol/research[4]",
+    "muscimol/dose[1]"
+   ]
+  },
+  {
+   "question": "Does fly agaric help mood or sleep, as some products claim?",
+   "answer": "We found no clinical trial. A study of online forum posts found users described more positive than negative effects, but that is self-report and cannot show that it is safe or that it works.",
+   "strength": "none",
+   "basis": "no human trial found; one analysis of 998 forum posts (self-report)",
+   "refs": [
+    "muscimol/research[5]",
+    "muscimol/research[6]"
+   ]
+  }
+ ]
+}

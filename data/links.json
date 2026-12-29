@@ -1,0 +1,27 @@
+{
+  "note": "Curated nodes and threads for the map (explore.html). Each thread names its basis: \"group\" or \"family\" for organisational threads, or a ref to the entry that supports it. A thread whose entry is not shown in a build is not drawn in that build. Chemistry, organism and comparison threads are derived from the entries themselves by scripts/lib/model.mjs and are not listed here.",
+  "nodes": [
+    { "id": "ayahuasca", "kind": "preparation", "label": "Ayahuasca", "basis": "dmt/nature[9]" },
+    { "id": "o-psychotria-viridis", "kind": "organism", "label": "Psychotria viridis", "basis": "dmt/nature[9]" },
+    { "id": "o-banisteriopsis-caapi", "kind": "organism", "label": "Banisteriopsis caapi", "basis": "dmt/nature[9]" }
+  ],
+  "links": [
+    { "a": "ayahuasca", "b": "dmt", "type": "combination", "basis": "dmt/nature[9]", "note": "Ayahuasca is described as a brew in which harmala alkaloids change how much DMT reaches the body" },
+    { "a": "ayahuasca", "b": "o-psychotria-viridis", "type": "combination", "basis": "dmt/nature[9]", "note": "Named as one of the two plants in the brew" },
+    { "a": "ayahuasca", "b": "o-banisteriopsis-caapi", "type": "combination", "basis": "dmt/nature[9]", "note": "Named as one of the two plants in the brew" },
+    { "a": "ayahuasca", "b": "f-set-and-setting", "type": "framework", "basis": "frameworks/Set and setting[10]", "note": "Hartogsohn's description of a ceremonial setting" },
+    { "a": "psilocybin", "b": "f-set-and-setting", "type": "framework", "basis": "frameworks/Set and setting[8]", "note": "What participants in a psilocybin trial said mattered" },
+    { "a": "psilocybin", "b": "f-mystical-type-experience", "type": "framework", "basis": "frameworks/Mystical-type experience[0]", "note": "The questionnaire was analysed in people rating sessions after psilocybin" },
+    { "a": "mescaline", "b": "f-set-and-setting", "type": "framework", "basis": "frameworks/Set and setting[2]", "note": "Mescaline researchers of the 1920s among the precursors Hartogsohn names" },
+    { "a": "f-set-and-setting", "b": "p-before", "type": "path", "basis": "frameworks/Set and setting[0]", "note": "Set: expectation, intention, preparation" },
+    { "a": "f-set-and-setting", "b": "p-during", "type": "path", "basis": "frameworks/Set and setting[0]", "note": "Setting: the room, the people present, the music" },
+    { "a": "f-integration", "b": "p-after", "type": "path", "basis": "frameworks/Integration[0]", "note": "The six areas used on the After path" },
+    { "a": "f-grofs-cartography-of-the-psyche", "b": "p-after", "type": "path", "basis": "frameworks/Grof's cartography of the psyche[8]", "note": "Spiritual emergency: when a crisis calls for support" },
+    { "a": "psilocybin", "b": "p-before", "type": "practice", "basis": "psilocybin/practice[0]", "note": "Preparation, the session and integration are one process" },
+    { "a": "psilocybin", "b": "p-after", "type": "practice", "basis": "psilocybin/practice[3]", "note": "Measuring whether integration is happening" },
+    { "a": "dmt", "b": "p-before", "type": "practice", "basis": "dmt/practice[0]", "note": "Preparation, the session and integration are one process" },
+    { "a": "dmt", "b": "p-after", "type": "practice", "basis": "dmt/practice[3]", "note": "Measuring whether integration is happening" },
+    { "a": "mescaline", "b": "p-before", "type": "practice", "basis": "mescaline/practice[0]", "note": "Preparation, the session and integration are one process" },
+    { "a": "mescaline", "b": "p-after", "type": "practice", "basis": "mescaline/practice[3]", "note": "Measuring whether integration is happening" }
+  ]
+}

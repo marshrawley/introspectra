@@ -1,0 +1,726 @@
+{
+  "id": "2c-b",
+  "name": "2C-B",
+  "aka": [
+    "4-bromo-2,5-dimethoxyphenethylamine",
+    "Nexus"
+  ],
+  "status": "unreviewed",
+  "group": "phenethylamines",
+  "family": "Phenethylamine",
+  "sections": {
+    "overview": [
+      {
+        "label": "Molecular formula",
+        "value": "C10H14BrNO2",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "C10H14BrNO2",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\")."
+      },
+      {
+        "label": "SMILES",
+        "value": "COC1=CC(Br)=C(OC)C=C1CCN",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "COC1=CC(Br)=C(OC)C=C1CCN",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\")."
+      },
+      {
+        "label": "InChIKey",
+        "value": "YMHOBZXQZVXHBM-UHFFFAOYSA-N",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "YMHOBZXQZVXHBM-UHFFFAOYSA-N",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\")."
+      },
+      {
+        "label": "Chemical identity",
+        "value": "Recorded in DrugBank as 4-Bromo-2,5-dimethoxyphenethylamine, accession DB01537, small molecule, in the groups Illicit and Investigational. Synonym on the card: 2C-B. The identifiers on this tab are DrugBank's.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "4-Bromo-2,5-dimethoxyphenethylamine",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\"). No IUPAC name or monoisotopic weight was shown."
+      },
+      {
+        "label": "Molecular weight",
+        "value": "260.128 g/mol (average)",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "260.128 g/mol",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\"). Monoisotopic weight not shown."
+      },
+      {
+        "label": "CAS number",
+        "value": "66142-81-2",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "66142-81-2",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\"). The DEA's 2C-B profile (January 2026) gives the same number."
+      },
+      {
+        "label": "Identifiers in other databases",
+        "value": "PubChem 98527 · ChEBI 189669 · ChEMBL CHEMBL292821 · UNII V77772N32H",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB01537, 4-Bromo-2,5-dimethoxyphenethylamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB01537"
+        },
+        "source_quote": "PubChem: 98527",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card showed limited data to an anonymous reader (\"Log in or create an account for full access to this data.\"). DrugBank's cross-references; none was confirmed at the target database. No KEGG identifier was shown."
+      },
+      {
+        "label": "Structure diagram",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+      },
+      {
+        "label": "Chemical family",
+        "value": "Caudevilla-Gálligo et al. describe 2C-B as a psychoactive analogue of mescaline. The DEA groups it in the 2C family of phenethylamines.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Caudevilla-Gálligo et al. 2012, J Psychopharmacol",
+          "url": "https://doi.org/10.1177/0269881111431752"
+        },
+        "source_quote": "is a psychoactive analogue of mescaline",
+        "note": "From the PubMed abstract only (PMID 22234927); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "Mechanism · main receptor action in people",
+        "value": "Arikci et al. state that 2C-B acts mainly as an agonist at the serotonin 5-HT2A receptor, as psilocybin does, and that in laboratory tests it also interacts with the serotonin transporter, as MDMA does, but only with low potency.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "2C-B also interacts with serotonin transporters in vitro",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Introduction; the authors cite earlier work for this statement."
+      },
+      {
+        "label": "Receptor binding profile · 2C drug panel",
+        "value": "In human cells expressing human receptors, 2C-B, ten other 2C drugs and mescaline all interacted potently with the serotonin 5-HT2A, 5-HT2B and 5-HT2C receptors and with the rat trace amine receptor TAAR1; most Ki and EC50 values were below 1 µM.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Rickli et al. 2015, Neuropharmacology",
+          "url": "https://doi.org/10.1016/j.neuropharm.2015.08.034"
+        },
+        "source_quote": "All of the compounds potently interacted with serotonergic 5-HT2A, 5-HT2B, 5-HT2C receptors",
+        "note": "From the PubMed abstract only (PMID 26318099); full text not retrieved. Fetched 2026-12-28. The abstract gives no value for 2C-B by itself; its individual Ki and EC50 figures are in the paper's tables, not read."
+      },
+      {
+        "label": "Receptor findings that disagree",
+        "value": "In frog eggs (Xenopus oocytes) carrying rat receptors, 2C-B blocked serotonin's action at the 5-HT2A receptor rather than activating it, and did not block 5-HT2C. The authors suggest its effects may not depend only on 5-HT2A activation. This sits beside the human-cell findings above, which describe agonism.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Villalobos et al. 2004, Br J Pharmacol",
+          "url": "https://doi.org/10.1038/sj.bjp.0705722"
+        },
+        "source_quote": "blocked the 5-HT(2A) but not the 5-HT(2C) receptor-mediated responses",
+        "note": "From the PubMed abstract only (PMID 15006903); full text not retrieved. Fetched 2026-12-28. Entered side by side with the agonist findings; the difference may reflect the test system (rat receptors in oocytes)."
+      },
+      {
+        "label": "Early binding study",
+        "value": "In rat brain tissue, 2C-B (called alpha-desMe DOB in the paper) bound 5-HT2 receptors labelled with [3H]DOB with Ki = 1 nM, close to DOB itself (Ki = 0.79 nM), and unlike DOB also bound 5-HT1A, 5-HT1B and 5-HT1C receptors. In rats trained to recognise DOM or DOB, 2C-B substituted for them, with marked disruption of behaviour.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Glennon et al. 1988, Pharmacol Biochem Behav",
+          "url": "https://doi.org/10.1016/0091-3057(88)90071-8"
+        },
+        "source_quote": "alpha-DesMe DOB (Ki = 1 nM), like DOB itself (Ki = 0.79 nM)",
+        "note": "From the PubMed abstract only (PMID 3211969); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "Blood vessels and adrenergic receptors",
+        "value": "In isolated rat aorta, 2C-B made the vessel contract, less strongly than noradrenaline or serotonin. The authors conclude it acts as a partial agonist at both alpha-1 adrenergic and 5-HT2 receptors.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Lobos et al. 1992, Gen Pharmacol",
+          "url": "https://doi.org/10.1016/0306-3623(92)90301-y"
+        },
+        "source_quote": "2C-B behaves as a partial agonist toward both alpha 1-adrenergic and 5-HT2 serotonergic receptors",
+        "note": "From the PubMed abstract only (PMID 1362550); full text not retrieved. Fetched 2026-12-28. Animal tissue, not a human finding."
+      },
+      {
+        "label": "Metabolism",
+        "value": "In laboratory enzyme tests, MAO-A, MAO-B, cytosolic enzymes and CYP2D6 were the key enzymes breaking down 2C-B; CYP2D6 handled a minor pathway. Its two measured breakdown products in human plasma (BDMPAA and B-2-HMPAA) did not activate the human 5-HT2A receptor, which the authors read as meaning they do not add to the psychedelic effect.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Thomann et al. 2025, Drug Metab Dispos",
+          "url": "https://doi.org/10.1016/j.dmd.2025.100086"
+        },
+        "source_quote": "MAO-A, MAO-B, cytosolic enzymes, and CYP2D6 were identified as key enzymes",
+        "note": "From the PubMed abstract only (PMID 40408905); full text not retrieved. Fetched 2026-12-28. Plasma samples came from participants given 30 mg of 2C-B in a clinical study. Enzyme pathways only; no interaction claim is made here."
+      },
+      {
+        "label": "Metabolism across species",
+        "value": "In liver cells from six species including humans, 2C-B was broken down mainly by oxidative deamination, with demethylation as a further step. One metabolite (B-2-HMPE) formed in human, monkey and rabbit cells but not in dog, rat or mouse cells. Toxic effects on the cells differed little between species but differed widely between liver cells from three human donors.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Carmo et al. 2005, Toxicology",
+          "url": "https://doi.org/10.1016/j.tox.2004.07.004"
+        },
+        "source_quote": "large inter-individual differences in susceptibility of hepatocytes from three human donors were observed",
+        "note": "From the PubMed abstract only (PMID 15590110); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "Distribution in the body (rats)",
+        "value": "In rats given 2C-B under the skin, the estimated half-life was 1.1 hours and the volume of distribution 16 L/kg. It entered the brain without significant delay; the brain-to-serum ratio peaked at 13.9 and stayed above 6.5 for the 6 hours observed. The lungs retained the drug and released it gradually.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Rohanová et al. 2008, Toxicol Lett",
+          "url": "https://doi.org/10.1016/j.toxlet.2008.01.017"
+        },
+        "source_quote": "2C-B brain to serum ratio attained a maximum value of 13.9",
+        "note": "From the PubMed abstract only (PMID 18339493); full text not retrieved. Fetched 2026-12-28. Animal data. Human half-life is on the dose tab."
+      },
+      {
+        "label": "History · first synthesis",
+        "value": "Arikci et al. state that 2C-B was first synthesized by A. Shulgin in 1974.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "first synthesized by A. Shulgin in 1974",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Introduction; the authors cite their reference 7 for this date, which was not read. Shulgin's own published self-experiments are not used as a source for any value in this record."
+      },
+      {
+        "label": "History · first reports as a street drug",
+        "value": "In 1985 Ragan et al. described the identification of 2C-B as a street drug, with its NMR, UV and mass spectra. The DEA states that its laboratory system first identified 2C-B in an exhibit submitted by law enforcement in 1986.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ragan et al. 1985, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/jat/9.2.91"
+        },
+        "source_quote": "The identification of 4-bromo-2,5-dimethoxyphenethylamine as a street drug is described",
+        "note": "From the PubMed abstract only (PMID 3990254); full text not retrieved. Fetched 2026-12-28. The 1986 DEA statement is from DEA Drug & Chemical Evaluation Section, 2C-B drug profile, January 2026 (https://deadiversion.usdoj.gov/drug_chem_info/bromo_dmp.pdf), quoted as \"first identified 2C-B in an exhibit submitted by law enforcement in 1986\"; read through WebFetch."
+      },
+      {
+        "label": "History · found in tablets sold as Ecstasy",
+        "value": "Giroud et al. identified 2C-B in two sets of tablets bought on the Swiss black market as Ecstasy, and needed both mass spectrometry and NMR to identify it with certainty.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Giroud et al. 1998, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/jat/22.5.345"
+        },
+        "source_quote": "recently discovered in Ecstasy tablets sold on the Swiss black market",
+        "note": "From the PubMed abstract only (PMID 9737327); full text not retrieved. Fetched 2026-12-28. Quote is from the paper's title. The tablet contents in mg are in the abstract and are not entered, since this tab carries no dose amounts."
+      },
+      {
+        "label": "History · international control",
+        "value": "Papaseit et al. state that 2C-B and its salts and isomers were added to Schedule II of the UN 1971 Convention on Psychotropic Substances by the UN Commission on Narcotic Drugs in 2001.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2018, Front Pharmacol",
+          "url": "https://doi.org/10.3389/fphar.2018.00206"
+        },
+        "source_quote": "were added to Schedule II of the 1971 Convention on Psychotropic Substances",
+        "note": "Read from the PMC full text (PMC5859368). Fetched 2026-12-28. A secondary statement in a research paper, not the treaty record; it is history here, not a current legal status. For Sean McAllister: confirm against the UNODC schedule before it is used on the legal tab."
+      },
+      {
+        "label": "History · drug market in Spain",
+        "value": "Among drug samples analysed in Spain, the share containing 2C-B doubled between 2006 and 2009, moved from powder to tablets, and was rarely falsified.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Caudevilla-Gálligo et al. 2012, J Psychopharmacol",
+          "url": "https://doi.org/10.1177/0269881111431752"
+        },
+        "source_quote": "The percentage of samples containing 2C-B doubled between 2006 and 2009",
+        "note": "From the PubMed abstract only (PMID 22234927); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "History · United States seizure reports",
+        "value": "The DEA reports that 2C-B reports to the National Forensic Laboratory Information System (NFLIS-Drug) peaked at 201 in 2019, fell to 28 in 2022 and rose to 76 in 2024. It describes 2C-B as sharing a user population with Ecstasy and other club drugs.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DEA Drug & Chemical Evaluation Section, 2C-B drug profile, January 2026",
+          "url": "https://deadiversion.usdoj.gov/drug_chem_info/bromo_dmp.pdf"
+        },
+        "source_quote": "Reports of 2C-B to NFLIS-Drug peaked at 201 in 2019",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned."
+      }
+    ],
+    "nature": [
+      {
+        "label": "Natural occurrence",
+        "value": "The DEA describes 2C-B as a synthetic substance. No fetched source reports it occurring in a plant, fungus or animal.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DEA Drug & Chemical Evaluation Section, 2C-B drug profile, January 2026",
+          "url": "https://deadiversion.usdoj.gov/drug_chem_info/bromo_dmp.pdf"
+        },
+        "source_quote": "is a synthetic,",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned. The second sentence records the search result, not a source claim: PubMed title search for 2C-B (41 records) returned no natural-product report."
+      }
+    ],
+    "lineage": [],
+    "research": [
+      {
+        "label": "Trials in patients",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "None found. Searched PubMed 2026-12-28: '2C-B[Title] OR 4-bromo-2,5-dimethoxyphenethylamine[Title]' (41 records, all titles screened). The controlled human studies found were all in healthy volunteers; none tested 2C-B as a treatment. ClinicalTrials.gov was not searched (refuses automated fetch). Arikci et al. 2026 state that 2C-B \"may also have therapeutic potential\"; no patient trial is cited for it."
+      },
+      {
+        "label": "randomised controlled, healthy participants",
+        "value": "In 24 healthy adults (12 women, 12 men), 2C-B at 10, 20 and 30 mg was compared with MDMA 125 mg, psilocybin 25 mg and placebo, double-blind. 2C-B effects rose with dose; 30 mg matched MDMA on \"any drug effects\" and was below psilocybin. Only psilocybin raised \"bad drug effects\" and \"anxiety\". 30 mg 2C-B raised emotional empathy as MDMA did; only MDMA raised oxytocin. No severe adverse events were observed.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "Only psilocybin induced \"bad drug effects\" and \"anxiety\" compared with placebo.",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Registered NCT05523401. Healthy participants only; the authors note effects may differ in patients or recreational settings. Not a treatment trial.",
+        "heading": "2C-B compared with MDMA and psilocybin at three doses",
+        "domain": "clinical"
+      },
+      {
+        "label": "randomised controlled, healthy participants",
+        "value": "In 22 healthy, psychedelic-experienced volunteers, 2C-B 20 mg was compared with psilocybin 15 mg and placebo, double-blind. 2C-B produced psychedelic-type changes in consciousness; dysphoria, impairment, hearing changes and ego dissolution were largest with psilocybin. Both slowed psychomotor speed and impaired spatial memory equally. Neither produced empathy effects on the Multifaceted Empathy Test. Effects of 2C-B were shorter and largely resolved within 6 hours.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Mallaroni et al. 2023, Clin Pharmacol Ther",
+          "url": "https://doi.org/10.1002/cpt.2958"
+        },
+        "source_quote": "Neither compound produced empathogenic effects on the Multifaceted Empathy Test.",
+        "note": "From the PubMed abstract only (PMID 37253161); full text not retrieved. Fetched 2026-12-28. Disagreement entered side by side: Arikci et al. 2026 found increased emotional empathy at 30 mg but not at 20 mg; this study tested 20 mg. Not a treatment trial.",
+        "heading": "2C-B compared with psilocybin",
+        "domain": "clinical"
+      },
+      {
+        "label": "randomised controlled, healthy participants",
+        "value": "In 20 healthy participants, both psilocybin and 2C-B taken while viewing pictures made people more likely the next day to feel they had seen pictures they had not (familiarity-based false alarms), especially emotional pictures. The authors suggest a memory effect shared across psychedelics.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Doss et al. 2024, Biol Psychiatry Cogn Neurosci Neuroimaging",
+          "url": "https://doi.org/10.1016/j.bpsc.2024.06.008"
+        },
+        "source_quote": "both drugs at encoding selectively increased familiarity-based false alarms",
+        "note": "From the PubMed abstract only (PMID 38942147); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Effects on memory",
+        "domain": "clinical"
+      },
+      {
+        "label": "randomised controlled, healthy participants",
+        "value": "Using 7-tesla resting-state brain scans in 22 healthy volunteers, 2C-B 20 mg and psilocybin 15 mg both reduced connectivity within brain networks and raised connectivity between them, and produced similar increases in brain signal complexity. The patterns differed in ways the authors link to 2C-B's receptor and transporter profile.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Mallaroni et al. 2026, Mol Psychiatry",
+          "url": "https://doi.org/10.1038/s41380-026-03447-0"
+        },
+        "source_quote": "produced similar increases in brain complexity",
+        "note": "From the PubMed abstract only (PMID 41634136); full text not retrieved. Fetched 2026-12-28. Full text is in PMC (PMC13190263) and was not read.",
+        "heading": "Brain imaging",
+        "domain": "clinical"
+      },
+      {
+        "label": "observational, open-label",
+        "value": "Sixteen healthy, experienced drug users took 2C-B by mouth at a dose they chose (10, 15 or 20 mg). Blood pressure and heart rate rose; ratings of euphoria and changed perception rose; five described mild hallucinations. 2C-B in saliva peaked at 1 hour. The authors note the design had no placebo or blinding.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2018, Front Pharmacol",
+          "url": "https://doi.org/10.3389/fphar.2018.00206"
+        },
+        "source_quote": "Mild hallucinating effects were described in five subjects.",
+        "note": "Read from the PMC full text (PMC5859368). Fetched 2026-12-28.",
+        "heading": "Effects in a natural setting",
+        "domain": "clinical"
+      },
+      {
+        "label": "observational, open-label",
+        "value": "Twenty recreational 2C-B users (12 women) took 20 mg. Positive effects predominated and anger fell, but reactivity to negative images rose and recognition of happy faces fell. Others could hear more emotion in their speech. Mild effects on heart and blood pressure were seen.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "González et al. 2015, Biomed Res Int",
+          "url": "https://doi.org/10.1155/2015/643878"
+        },
+        "source_quote": "decrease the ability to recognize expressions of happiness",
+        "note": "From the PubMed abstract only (PMID 26543863); full text not retrieved. Fetched 2026-12-28. Disagreement entered side by side: in the placebo-controlled study by Arikci et al. 2026, 2C-B did not significantly change emotion recognition.",
+        "heading": "Effects on emotion",
+        "domain": "clinical"
+      },
+      {
+        "label": "survey and drug analysis, self-report",
+        "value": "In Spain, users reported taking 2C-B by mouth. They described changes in perception like those after ayahuasca and salvia, which are absent after amphetamine and MDMA. Pleasure and sociability did not differ from MDMA, and impairment was lower than for the psychedelics compared.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Caudevilla-Gálligo et al. 2012, J Psychopharmacol",
+          "url": "https://doi.org/10.1177/0269881111431752"
+        },
+        "source_quote": "Pleasure and sociability effects did not differ from those after MDMA",
+        "note": "From the PubMed abstract only (PMID 22234927); full text not retrieved. Fetched 2026-12-28. Self-report compared with earlier collected data, not a controlled trial.",
+        "domain": "clinical"
+      },
+      {
+        "label": "narrative review",
+        "value": "Reviewing 2C-B, 4-FA and benzofurans, the authors found clinical effects comparable to amphetamine and MDMA, and that information on health risks rests on a small number of case reports complicated by mislabelled drugs, other drugs taken at the same time and analytical problems.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nugteren-van Lonkhuyzen et al. 2015, Drug Alcohol Depend",
+          "url": "https://doi.org/10.1016/j.drugalcdep.2015.10.011"
+        },
+        "source_quote": "limited to a number of case reports that are complicated by confounders",
+        "note": "From the PubMed abstract only (PMID 26530501); full text not retrieved. Fetched 2026-12-28.",
+        "domain": "clinical"
+      },
+      {
+        "label": "review",
+        "value": "4-Bromo-2,5-dimethoxyphenethylamine (2C-B): a review of the public domain literature.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Cole et al. 2002, Sci Justice",
+          "url": "https://doi.org/10.1016/S1355-0306(02)71832-7"
+        },
+        "note": "Title only; PubMed has no abstract (PMID 12632938). Fetched 2026-12-28.",
+        "domain": "clinical",
+        "kind": "citation"
+      }
+    ],
+    "safety": [
+      {
+        "label": "prospective cohort, poisons centre",
+        "value": "Of 59 patients reported to the Dutch Poisons Information Centre for 2C-B exposure (2016 to 2018), 32 were followed up. Poisoning was moderate in most, whether the reported dose was low to moderate or high. Common symptoms were dilated pupils, agitation or aggression, hallucinations, confusion, anxiety, high blood pressure and fast heart rate. No severe cases were seen; the course usually lasted up to 24 hours. 2C-B was confirmed by lab test in only 5 patients.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nugteren-van Lonkhuyzen et al. 2020, Ann Emerg Med",
+          "url": "https://doi.org/10.1016/j.annemergmed.2020.04.022"
+        },
+        "source_quote": "No severe cases were observed.",
+        "note": "From the PubMed abstract only (PMID 32507489); full text not retrieved. Fetched 2026-12-28. Doses were self-reported and mostly unconfirmed; the dose figures in the abstract are not entered.",
+        "heading": "What poisonings look like"
+      },
+      {
+        "label": "case report",
+        "value": "A 43-year-old woman developed severe headaches within 48 hours of taking liquid 2C-B, then progressive brain dysfunction and weakness of all four limbs that did not improve over months. Imaging showed widespread blood-vessel abnormalities and strokes in border zones of the brain. The authors call it an idiosyncratic and devastating reaction.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ambrose et al. 2010, Neurologist",
+          "url": "https://doi.org/10.1097/NRL.0b013e3181a3cb53"
+        },
+        "source_quote": "This case demonstrates an idiosyncratic and devastating neurologic response to 2C-B",
+        "note": "From the PubMed abstract only (PMID 20445431); full text not retrieved. Fetched 2026-12-28. A single case; it cannot show how often this happens.",
+        "heading": "Stroke-like brain injury (one case)"
+      },
+      {
+        "label": "case report",
+        "value": "Persistent psychosis after ingestion of a single tablet of '2C-B'.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Huang and Bai 2011, Prog Neuropsychopharmacol Biol Psychiatry",
+          "url": "https://doi.org/10.1016/j.pnpbp.2010.10.018"
+        },
+        "note": "Title only; PubMed has no abstract (PMID 21036198). Whether the tablet's contents were confirmed is not known from the title. Fetched 2026-12-28.",
+        "kind": "citation"
+      },
+      {
+        "label": "case letter",
+        "value": "Acquired synaesthesia following 2C-B use.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Yanakieva et al. 2019, Psychopharmacology (Berl)",
+          "url": "https://doi.org/10.1007/s00213-019-05242-y"
+        },
+        "note": "Title only; PubMed has no abstract (PMID 31025060). Fetched 2026-12-28.",
+        "kind": "citation"
+      },
+      {
+        "label": "controlled trial safety measures",
+        "value": "In the 24-participant controlled study, 2C-B raised blood pressure only mildly, less than MDMA or psilocybin; only 30 mg raised heart rate. 20 and 30 mg raised body temperature. None of the drugs changed the QT interval on the ECG. No severe adverse events were observed. These are healthy, screened volunteers in a clinic.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "None of the drugs had an effect on QT-time.",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28.",
+        "heading": "Heart and temperature under controlled conditions"
+      },
+      {
+        "label": "drug market",
+        "value": "The DEA states that 2C-B has been misrepresented by distributors and sold as other hallucinogens, such as MDMA and LSD.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DEA Drug & Chemical Evaluation Section, 2C-B drug profile, January 2026",
+          "url": "https://deadiversion.usdoj.gov/drug_chem_info/bromo_dmp.pdf"
+        },
+        "source_quote": "sold as other hallucinogens, such as MDMA and LSD",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned.",
+        "heading": "What is sold as 2C-B, and what 2C-B is sold as"
+      },
+      {
+        "label": "case report",
+        "value": "A 19-year-old man came to an emergency department with severe hallucinations, dilated pupils, fast heart rate, agitation and confusion after taking a substance sold as 2C-B. Testing found 2C-P, a more potent 2C drug, with an estimated elimination half-life of 19 hours.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Stoller et al. 2017, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/jat/bkw108"
+        },
+        "source_quote": "following the use of a substance sold as 2C-B",
+        "note": "From the PubMed abstract only (PMID 28130544); full text not retrieved. Fetched 2026-12-28. The 19-hour figure is for 2C-P in this one patient, not for 2C-B.",
+        "heading": "What is sold as 2C-B, and what 2C-B is sold as"
+      },
+      {
+        "label": "forensic analysis",
+        "value": "A pink heart-shaped tablet seized by police contained 4-bromo-2,5-dimethoxyphenethyl tosylate, which the authors identify as a likely intermediate chemical from 2C-B synthesis rather than 2C-B itself.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Casati et al. 2026, Chem Res Toxicol",
+          "url": "https://doi.org/10.1021/acs.chemrestox.6c00170"
+        },
+        "source_quote": "a putative synthetic intermediate in the synthesis of 2C-B",
+        "note": "From the PubMed abstract only (PMID 42915732); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "What is sold as 2C-B, and what 2C-B is sold as"
+      },
+      {
+        "label": "observational, poisons centre",
+        "value": "Of 4,289 new psychoactive substance poisonings reported to the Dutch Poisons Information Center from 2012 to 2025, the substances reported most often included 3-MMC, bromazolam, 4-FA, 2C-B and 4-MMC (each 5 to 22% of the total). Phenethylamines were the leading category from 2013 to 2018.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nugteren-van Lonkhuyzen et al. 2026, Addiction",
+          "url": "https://doi.org/10.1111/add.70511"
+        },
+        "source_quote": "were reported most frequently (5-22% of 4289 NPS poisonings)",
+        "note": "From the PubMed abstract only (PMID 42411193); full text not retrieved. Fetched 2026-12-28. Self-reported exposures, not analytically confirmed; reporting is voluntary. The abstract does not give 2C-B's own share.",
+        "heading": "How often 2C-B appears in poisonings"
+      },
+      {
+        "label": "animal study",
+        "value": "Marmoset monkeys self-administered 2C-B by mouth, while mice did not show reward-related behaviour. The authors link the difference to how 2C-B binds the dopamine transporter in each species, and report it inhibited human dopamine transporter uptake more than mouse.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Zhang et al. 2026, Biomed Pharmacother",
+          "url": "https://doi.org/10.1016/j.biopha.2026.119773"
+        },
+        "source_quote": "was self-administered orally in freely moving marmoset",
+        "note": "From the PubMed abstract only (PMID 42526258); full text not retrieved. Fetched 2026-12-28. Animal evidence about dependence potential; no human dependence study was found.",
+        "heading": "Dependence potential"
+      },
+      {
+        "label": "Medication interactions",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+      }
+    ],
+    "dose": [
+      {
+        "label": "Dose amounts outside research",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+      },
+      {
+        "label": "Trial dose · three doses compared with MDMA and psilocybin",
+        "value": "Oral 2C-B at 10, 20 and 30 mg, with MDMA 125 mg, psilocybin 25 mg and placebo, in 24 healthy adults, each tested on separate days at least 10 days apart, in a study approved by the Ethics Committee of Northwest Switzerland. The authors call 10 mg low, 20 mg medium and 30 mg high.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "We compared acute effects of 2C-B (10, 20, and 30 mg), 125 mg MDMA",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Doses in a research setting, not guidance."
+      },
+      {
+        "label": "Trial dose · compared with psilocybin",
+        "value": "2C-B 20 mg, psilocybin 15 mg and placebo in 22 healthy, psychedelic-experienced volunteers, double-blind.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Mallaroni et al. 2023, Clin Pharmacol Ther",
+          "url": "https://doi.org/10.1002/cpt.2958"
+        },
+        "source_quote": "2C-B (20 mg) in comparison to psilocybin (15 mg) and placebo",
+        "note": "From the PubMed abstract only (PMID 37253161); full text not retrieved. Fetched 2026-12-28. Route not stated in the abstract. Doses in a research setting, not guidance."
+      },
+      {
+        "label": "Observational dose · self-chosen",
+        "value": "Sixteen experienced users chose and took 10, 15 or 20 mg by mouth; in a separate study 20 users took 20 mg. Neither study had a placebo.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2018, Front Pharmacol",
+          "url": "https://doi.org/10.3389/fphar.2018.00206"
+        },
+        "source_quote": "self-administered an oral dose of 2C-B (10, 15, or 20 mg)",
+        "note": "Read from the PMC full text (PMC5859368). Fetched 2026-12-28. The second study is González et al. 2015 (https://doi.org/10.1155/2015/643878): \"self-administered a 20 mg dose of 2C-B\"."
+      },
+      {
+        "label": "Onset",
+        "value": "Mean time to onset of \"any drug effect\": 0.8 hours at 10 mg, 0.6 hours at 20 mg and 0.5 hours at 30 mg.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "Time to onset (h)\t0.8 ± 0.5^a^ (0.3–2.3)",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Table 1, 24 participants (20 at 10 mg); onset defined as 10% of each person's maximum."
+      },
+      {
+        "label": "Time to peak effect",
+        "value": "Mean time to the strongest effect: 2.1 hours at 10 mg, 2.0 hours at 20 mg and 2.3 hours at 30 mg. Peak blood levels came at 1.8, 1.9 and 2.1 hours (geometric means).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "Time to maximal effect (h)\t2.1 ± 0.8^a^ (0.5–3.0)",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Tables 1 and 2."
+      },
+      {
+        "label": "Duration of effects",
+        "value": "Mean duration of subjective effects was 3.1 hours at 10 mg, 4.6 hours at 20 mg and 4.9 hours at 30 mg, compared with 4.8 hours for MDMA and 6.1 hours for psilocybin in the same study. A separate study at 20 mg reported effects largely resolving within 6 hours.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "Effect duration (h)\t3.1 ± 1.5^a^ (0.7–6.3)",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. Table 1. The 6-hour statement is from Mallaroni et al. 2023 (https://doi.org/10.1002/cpt.2958), abstract: \"largely resolving within 6 hours\"."
+      },
+      {
+        "label": "Half-life",
+        "value": "In blood plasma, 2C-B's elimination half-life was about 1.3 hours at all three doses, and its pharmacokinetics were dose-proportional. A saliva-based estimate from an observational study was 2.48 hours, with wide variation (± 3.20 hours).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2026, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-026-02428-9"
+        },
+        "source_quote": "with a plasma elimination half-life of ~1.3 h",
+        "note": "Read from the PMC full text (PMC13291353). Fetched 2026-12-28. The saliva figure is from Papaseit et al. 2018 (PMC5859368): \"2C-B elimination half-life (t_1/2_) in oral fluid was 2.48 ± 3.20 h\". Saliva and plasma figures are not directly comparable."
+      }
+    ],
+    "legal": [
+      {
+        "label": "United States, federal · regulation",
+        "value": "The DEA regulation listing Schedule I substances, 21 CFR 1308.11, places 4-bromo-2,5-dimethoxyphenethylamine at paragraph (d)(3), hallucinogenic substances, controlled substance code 7392, with \"2C-B, Nexus\" among its trade or other names. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+        },
+        "source_quote": "(3) 4-Bromo-2,5-dimethoxyphenethylamine",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned.",
+        "heading": "Schedule I under the DEA regulation"
+      },
+      {
+        "label": "United States, federal · statute",
+        "value": "2C-B is not named in the statute's own Schedule I list as read on 2026-12-28. 21 U.S.C. 812, Schedule I(c), names nine other 2C drugs at items (20) to (28), added in 2012 by Pub. L. 112-144; its Schedule I status rests on DEA rulemaking. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 U.S.C. 812, United States Code Online (Office of the Law Revision Counsel)",
+          "url": "https://uscode.house.gov/us/usc/t21/s812/"
+        },
+        "source_quote": "Pub. L. 112-144, § 1152(b), added schedule I(c)(18) to (28).",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned. The absence of 2C-B was checked by asking the fetch tool for it by name and by its systematic name; for Sean McAllister: confirm that the statute does not list it and whether that matters in practice.",
+        "heading": "Not named in the statute itself"
+      },
+      {
+        "label": "United States, federal · rulemaking",
+        "value": "The DEA placed 2C-B in Schedule I temporarily on January 6, 1994, and permanently by a final rule effective June 2, 1995, finding that it has a high potential for abuse and no currently accepted medical use in treatment in the United States. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DEA final rule, 60 Federal Register, June 2, 1995",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1995-06-02/html/95-13454.htm"
+        },
+        "source_quote": "temporarily placed into Schedule I of the CSA on January 6, 1994",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned. The DEA's January 2026 profile states \"2C-B has no approved medical use in the United States\"."
+      },
+      {
+        "label": "United States, other states",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Backlog unit 12."
+      },
+      {
+        "label": "Rest of the world",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Country rows from primary legal sources only. Papaseit et al. 2018 state that 2C-B was added to Schedule II of the UN 1971 Convention in 2001 (recorded under overview as history); for Sean McAllister: confirm against UNODC before entering a treaty row."
+      }
+    ],
+    "practice": [
+      {
+        "label": "What is specific to 2C-B",
+        "value": null,
+        "tier": "practice",
+        "status": "pending",
+        "note": "Practice draft to follow."
+      }
+    ]
+  }
+}

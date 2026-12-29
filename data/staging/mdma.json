@@ -1,0 +1,884 @@
+{
+ "id": "mdma",
+ "name": "MDMA",
+ "aka": [
+  "3,4-Methylenedioxymethamphetamine",
+  "Midomafetamine",
+  "Ecstasy",
+  "Molly"
+ ],
+ "status": "unreviewed",
+ "group": "empathogens",
+ "family": "Substituted amphetamine (phenethylamine family)",
+ "sections": {
+  "overview": [
+   {
+    "label": "Molecular formula",
+    "value": "C11H15NO2",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "C11H15NO2",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28."
+   },
+   {
+    "label": "SMILES",
+    "value": "CNC(C)CC1=CC2=C(OCO2)C=C1",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "CNC(C)CC1=CC2=C(OCO2)C=C1",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28. No RDKit consistency check was run (RDKit not installed in this session)."
+   },
+   {
+    "label": "InChIKey",
+    "value": "SHXWCVYOXRDMCX-UHFFFAOYSA-N",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "SHXWCVYOXRDMCX-UHFFFAOYSA-N",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical identity",
+    "value": "Recorded in DrugBank as Midomafetamine, accession DB01454, small molecule. Other names on the card: 3,4-Methylenedioxymethamphetamine, Ecstasy, MDMA and Methylenedioxymethamphetamine. The identifiers on this tab are DrugBank's.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "Midomafetamine",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28. The card did not show IUPAC name, groups or monoisotopic weight in the fetched copy, so those are not entered. PubChem refuses automated fetch."
+   },
+   {
+    "label": "Molecular weight",
+    "value": "193.2423 g/mol (average)",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "193.2423",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28."
+   },
+   {
+    "label": "CAS number",
+    "value": "42542-10-9",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "42542-10-9",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28."
+   },
+   {
+    "label": "Identifiers in other databases",
+    "value": "PubChem 1615 · ChEBI 1391 · ChEMBL CHEMBL43048 · KEGG C07577 · UNII KE1SEN21RM (the hydrochloride salt has its own UNII, KNB4E1K0AV)",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01454, Midomafetamine (accessed 2026-12-28)",
+     "url": "https://www.drugbank.ca/r/DB01454"
+    },
+    "source_quote": "KE1SEN21RM",
+    "note": "Read from www.drugbank.ca/r/DB01454 (a stored copy, retrieval date not shown); go.drugbank.com/DB01454 and the show_drug page both failed with a client error. Fetched 2026-12-28."
+   },
+   {
+    "label": "Structure diagram",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+   },
+   {
+    "label": "Mechanism of action",
+    "value": "De la Torre et al. describe MDMA as a releaser and/or reuptake inhibitor of serotonin, dopamine and noradrenaline, acting through the membrane transporters for these neurotransmitters and through vesicular storage. They list its most frequent effects as euphoria, feeling close to others, increased empathy and sociability, mild perceptual changes, and raised blood pressure, heart rate and pupil size, but not hallucinations.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "de la Torre et al. 2004, Ther Drug Monit",
+     "url": "https://doi.org/10.1097/00007691-200404000-00009"
+    },
+    "source_quote": "MDMA is a potent releaser and/or reuptake inhibitor of presynaptic serotonin",
+    "note": "From the PubMed abstract only; full text not read. PMID 15228154. Narrative review of human pharmacology. Fetched 2026-12-28."
+   },
+   {
+    "label": "Metabolism",
+    "value": "De la Torre et al. describe two main metabolic routes in humans: O-demethylenation followed by COMT methylation and/or conjugation, and N-dealkylation, deamination and oxidation. The enzyme CYP2D6 partly controls the first route, and MDMA itself inhibits CYP2D6 through a mechanism-based process, so that after two consecutive doses all subjects, whatever their genotype, behave as poor metabolisers. The authors conclude that CYP2D6 genetics therefore has limited impact on acute toxicity.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "de la Torre et al. 2004, Ther Drug Monit",
+     "url": "https://doi.org/10.1097/00007691-200404000-00009"
+    },
+    "source_quote": "a mechanism-based inhibition of the enzyme operates",
+    "note": "From the PubMed abstract only; full text not read. PMID 15228154. Any consequence of CYP2D6 inhibition for other drugs is an interaction question and is held for the reviewing pharmacologist (see safety, Medication interactions). Fetched 2026-12-28."
+   },
+   {
+    "label": "Metabolism · enzymes",
+    "value": "In human urine and liver microsome work, Maurer et al. report that N-demethylation (the step that turns MDMA into MDA) was mainly catalysed by CYP1A2, and that in humans MDMA could also be demethylenated by CYP1A2 as well as by CYP2D6.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Maurer et al. 2000, Toxicol Lett",
+     "url": "https://doi.org/10.1016/s0378-4274(99)00207-6"
+    },
+    "source_quote": "N-demethylation was mainly catalyzed by CYP1A2",
+    "note": "From the PubMed abstract only; full text not read. PMID 10720722. The paper pools human and rat material; the abstract does not separate every finding by species. Fetched 2026-12-28."
+   },
+   {
+    "label": "Metabolites measured in blood",
+    "value": "In 50 healthy adults given MDMA orally in a controlled study, MDMA and its metabolites HMMA, MDA and HMA were measured in blood and plasma for 3 hours. MDA, which has its own Atlas entry, is one of these metabolites. The ratio of MDA to MDMA in blood rose over the 3 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Hartman et al. 2014, Anal Bioanal Chem",
+     "url": "https://doi.org/10.1007/s00216-013-7468-y"
+    },
+    "source_quote": "metabolites 4-hydroxy-3-methoxymethamphetamine (HMMA), 3,4-methylenedioxyamphetamine (MDA), and 4-hydroxy-3-methoxyamphetamine (HMA)",
+    "note": "From the PubMed abstract only; full text not read. PMID 24232751 (PMC4492916). DOI from the PubMed record. The authors also report sex- and race-associated differences in metabolite levels at the lower dose. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first synthesis",
+    "value": "Freudenmann et al. reconstructed the story from Merck's archive in Darmstadt. MDMA was first made at Merck in 1912, as an unimportant precursor in a new route to haemostatic (bleeding-stopping) substances, and was called \"Methylsafrylamin\". They found no sign of a plan to develop an appetite suppressant, and say that this common story may come from uncritical copying.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Freudenmann et al. 2006, Addiction",
+     "url": "https://doi.org/10.1111/j.1360-0443.2006.01511.x"
+    },
+    "source_quote": "MDMA was, in fact, first synthesized at Merck in 1912",
+    "note": "From the PubMed abstract only; full text not read. PMID 16911722. Fetched 2026-12-28.",
+    "heading": "Merck, 1912: a precursor, not an appetite suppressant"
+   },
+   {
+    "label": "History · the chemist and the patent",
+    "value": "Benzenhöfer and Passie name the chemist who first made MDMA as Anton Köllisch of Merck, who produced it as a by-product while working towards hydrastinine. Merck filed the patent for the preparation method in 1912; it was issued in 1914, with no drug testing at that time. They report that the often-repeated credit to Fritz Haber is not supported by his thesis or articles.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Benzenhöfer and Passie 2006, Nervenarzt",
+     "url": "https://doi.org/10.1007/s00115-005-2001-y"
+    },
+    "source_quote": "The man who first synthesized MDMA was the chemist Dr. Anton Köllisch",
+    "note": "From the PubMed abstract only; full text not read. PMID 16397805. The article is in German; the English abstract was read. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · early animal testing",
+    "value": "According to Freudenmann et al., Merck studied MDMA's pharmacological effects in 1927 and 1959, but not in humans. Bernschneider-Reif et al., working from the same archive, add that the 1927 tests were halted for economic reasons.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Freudenmann et al. 2006, Addiction",
+     "url": "https://doi.org/10.1111/j.1360-0443.2006.01511.x"
+    },
+    "source_quote": "In 1927 and 1959, the pharmacological effects of MDMA were studied at Merck",
+    "note": "From the PubMed abstract only; full text not read. PMID 16911722. The 'halted for economic reasons' detail is from Bernschneider-Reif et al. 2006, Pharmazie 61(11):966-72 (PMID 17152992, abstract), which says: \"These tests were halted for economic reasons.\" Fetched 2026-12-28."
+   },
+   {
+    "label": "History · US military testing",
+    "value": "Passie and Benzenhöfer describe US Army work in the 1950s on mescaline derivatives as possible truth drugs. In secret animal studies in 1953 and 1954, several compounds including MDA and MDMA were considered for further testing in humans. Whether any was used operationally, they write, remains unclear.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Passie and Benzenhöfer 2018, Drug Test Anal",
+     "url": "https://doi.org/10.1002/dta.2292"
+    },
+    "source_quote": "The secret animal studies run in 1953/1954 revealed that some of the",
+    "note": "From the PubMed abstract only; full text not read. PMID 28851034. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · Shulgin and the first therapists",
+    "value": "Benzenhöfer and Passie report from Shulgin's own notebook that he synthesised MDMA in 1965 without trying it, re-made it and tried it in September 1976, and in 1977 gave it to psychotherapist Leo Zeff, who used it as an adjunct to psychotherapy and introduced it to other therapists. In 1978 Shulgin and David Nichols published the first paper on MDMA's effects in humans. The authors conclude Shulgin was not the first to make MDMA.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Benzenhöfer and Passie 2010, Addiction",
+     "url": "https://doi.org/10.1111/j.1360-0443.2010.02948.x"
+    },
+    "source_quote": "In 1977 he gave MDMA to Leo Zeff PhD, who used it",
+    "note": "From the PubMed abstract only; full text not read. PMID 20653618. The 1978 Shulgin and Nichols paper itself was not read this run. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · street use and scheduling",
+    "value": "Passie and Benzenhöfer report that MDMA first appeared as a street drug at the end of the 1960s, with the first forensic detection in Chicago in 1970. They suggest underground chemists made it as a legal alternative to MDA, which was scheduled in 1970. Use spread across the US in the early 1980s, and MDMA was scheduled under the Controlled Substances Act in 1985. In Canada it was first detected in 1974 and scheduled in 1976.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Passie and Benzenhöfer 2016, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2015.1128580"
+    },
+    "source_quote": "The first forensic detection of MDMA \"on the street\" was reported in 1970 in Chicago.",
+    "note": "From the PubMed abstract only; full text not read. PMID 26940772. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · breakthrough designation",
+    "value": "Wolfgang et al. report that the FDA designated MDMA-assisted therapy as a Breakthrough Therapy for PTSD in 2017, and that after rejecting the first New Drug Application in 2024 the FDA is requiring an additional phase 3 trial.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Wolfgang et al. 2025, Am J Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.20230681"
+    },
+    "source_quote": "designated MDMA-Assisted Therapy (MDMA-AT) as a Breakthrough Therapy for posttraumatic stress disorder (PTSD) in 2017",
+    "note": "From the PubMed abstract only; full text not read. PMID 39741438. A review, not an FDA document; the FDA's own 2017 designation notice was not read. Fetched 2026-12-28."
+   }
+  ],
+  "nature": [
+   {
+    "label": "Occurrence in nature",
+    "value": "Described in a history-of-pharmacy paper as a synthetic drug. No measured natural source was found in the literature read this run.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Bernschneider-Reif et al. 2006, Pharmazie",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17152992/"
+    },
+    "source_quote": "is a synthetic drug with psychedelic and stimulant effects",
+    "note": "From the PubMed abstract only; full text not read. PMID 17152992; no DOI in the PubMed record. No phytochemistry search was run for MDMA itself. Fetched 2026-12-28."
+   }
+  ],
+  "lineage": [],
+  "research": [
+   {
+    "label": "randomized controlled · phase 3",
+    "value": "MAPP1. 90 people with severe PTSD, after stopping psychiatric medication, were randomised 1:1 to manualised therapy with MDMA or with placebo, plus three preparation and nine integration sessions. Two months after the last session, the mean fall in CAPS-5 score among completers was 24.4 points with MDMA and 13.9 with placebo (effect size d = 0.91). The authors report no adverse events of abuse potential, suicidality or QT prolongation.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mitchell et al. 2021, Nat Med",
+     "url": "https://doi.org/10.1038/s41591-021-01336-3"
+    },
+    "source_quote": "The mean change in CAPS-5 scores in participants completing treatment was -24.4",
+    "note": "From the PubMed abstract only; full text not read. PMID 33972795 (PMC8205851). Sponsored by MAPS. See the FDA review cards below for concerns raised about this programme. Fetched 2026-12-28.",
+    "heading": "MDMA-assisted therapy for severe PTSD: a randomized, double-blind, placebo-controlled phase 3 study",
+    "domain": "clinical"
+   },
+   {
+    "label": "randomized controlled · phase 3",
+    "value": "MAPP2. 104 people with moderate (28) or severe (76) PTSD were randomised to MDMA-assisted therapy (53) or placebo with the same therapy (51). Least-squares mean fall in CAPS-5 score was 23.7 with MDMA and 14.8 with placebo (d = 0.7). Severe treatment-emergent adverse events occurred in 5 people (9.4%) on MDMA and 2 (3.9%) on placebo; the authors report no deaths or serious adverse events.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mitchell et al. 2023, Nat Med",
+     "url": "https://doi.org/10.1038/s41591-023-02565-4"
+    },
+    "source_quote": "mean change in CAPS-5 score (95% confidence interval (CI)) was -23.7",
+    "note": "From the PubMed abstract only; full text not read. PMID 37709999 (PMC10579091). The abstract reports 28 of 104 participants as Hispanic/Latino and 35 of 104 as other than White. Fetched 2026-12-28.",
+    "heading": "MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial",
+    "domain": "clinical"
+   },
+   {
+    "label": "regulatory review · FDA advisory committee",
+    "value": "On June 4, 2024, the FDA's Psychopharmacologic Drugs Advisory Committee discussed new drug application 215455 for midomafetamine (MDMA) capsules from Lykos Therapeutics for PTSD. On whether the data show the drug is effective, the vote was 2 yes and 9 no. On whether the benefits, with FDA's proposed risk management programme (REMS), outweigh the risks, the vote was 1 yes and 10 no.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "FDA, Final Summary Minutes, Psychopharmacologic Drugs Advisory Committee, June 4, 2024",
+     "url": "https://fda.gov/media/180463/download"
+    },
+    "source_quote": "Yes: 2 No: 9 Abstain: 0",
+    "note": "Read through the fetch tool from the FDA minutes (a stored copy retrieved 2026-12-03; minutes approved July 26, 2024); the tool returned short verbatim extracts, not the full document. The second vote reads \"Yes: 1 No: 10 Abstain: 0\". Meeting date and application number confirmed against the Federal Register notice FR Doc 2024-10053 (govinfo.gov). An advisory vote is advice to FDA, not FDA's decision. Fetched 2026-12-28.",
+    "heading": "FDA advisory committee vote, June 2024",
+    "domain": "clinical"
+   },
+   {
+    "label": "regulatory review · FDA complete response letter",
+    "value": "FDA's letter on the application, signed August 8, 2024, did not approve it. The letter's three numbered deficiencies: (1) the MAPP2 training defined adverse events so that \"positive\" or \"favorable\" effects were not reported, giving FDA substantial concerns about the reliability of the safety data; (2) a lasting effect beyond the 18-week end of study was not shown; (3) participants with prior MDMA experience were enrolled, which FDA links to functional unblinding and possible expectation bias. FDA also asked that all abuse-related adverse events be captured, and called the in vitro hERG (heart rhythm) assessment inadequate, recommending a dedicated Holter-based ECG study.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "FDA complete response letter, NDA 215455, August 8, 2024",
+     "url": "https://psychedelicalpha.com/wp-content/uploads/2025/09/CRL_NDA215455_20240808.pdf"
+    },
+    "source_quote": "substantial concerns about the reliability of the safety data",
+    "note": "Read through the fetch tool from a copy of the letter hosted by Psychedelic Alpha (stored copy retrieved 2026-12-28); the tool returned short verbatim extracts. The official openFDA bulk download (download.open.fda.gov/unapproved_CRLs.zip) could not be reached from this session (network refusal). For Marshall: replace the URL with the official FDA copy before review. Further quotes: \"do not provide evidence of a durable treatment effect\"; \"raises the possibility of expectation bias\"; \"leading to functional unblinding\". Fetched 2026-12-28.",
+    "heading": "FDA declines approval, August 2024",
+    "domain": "clinical"
+   },
+   {
+    "label": "narrative review",
+    "value": "Wolfgang et al. state that the FDA is requiring an additional phase 3 trial after rejecting the first application in 2024. They report that after three MDMA sessions with psychotherapy, 67% to 71% of people no longer met PTSD criteria, against 32% to 48% with placebo-assisted therapy, and caution that conclusions from studies of recreational use are limited by many confounds and cannot simply be carried over to clinical use.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Wolfgang et al. 2025, Am J Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.20230681"
+    },
+    "source_quote": "requiring an additional phase 3 trial after rejecting the initial New Drug Application in 2024",
+    "note": "From the PubMed abstract only; full text not read. PMID 39741438. The remission figures quoted are the review's own summary of the trials. Fetched 2026-12-28.",
+    "heading": "MDMA and MDMA-Assisted Therapy",
+    "domain": "clinical"
+   },
+   {
+    "label": "retraction",
+    "value": "In 2024 the journal Psychopharmacology retracted two pooled analyses of the six phase 2 trials (the 2019 analysis used to design the phase 3 trials, and the 2020 long-term follow-up analysis). The editors cite protocol violations amounting to unethical conduct at the MP4 study site, which the authors knew of at submission but did not disclose or remove from the analysis, and a competing interest not fully declared: MAPS funded the trials and supplied the MDMA, and its subsidiary organised them. Several authors stated they disagree with the retraction.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Retraction Note, Psychopharmacology 2024;241:2405",
+     "url": "https://doi.org/10.1007/s00213-024-06666-x"
+    },
+    "source_quote": "protocol violations amounting to unethical conduct at the MP4 study site",
+    "note": "Read from the PMC full text of both retraction notes (PMC11513733 for Mithoefer et al. 2019, Psychopharmacology 236:2735-2745; PMC11513715, DOI 10.1007/s00213-024-06665-y, for Jerome et al. 2020, 237:2485-2497); the wording is the same. A third related paper (Feduccia et al. 2021, PMID 33221932) is also flagged as retracted in PubMed; its notice was not read. Fetched 2026-12-28.",
+    "heading": "Two phase 2 pooled analyses retracted",
+    "domain": "clinical"
+   },
+   {
+    "label": "systematic review and meta-analysis",
+    "value": "A living systematic review found 6 randomised trials (286 participants), all sponsored by MAPS. MDMA-assisted therapy reduced PTSD symptoms more than control (Hedges' g = -0.71), with higher response (risk ratio 1.35) and remission (risk ratio 2.25). The authors rated overall certainty as low (GRADE) and note that standard bias tools miss expectancy, functional unblinding, study-conduct problems and safety.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Sevchik et al. 2026, Neuropsychopharmacology",
+     "url": "https://doi.org/10.1038/s41386-026-02575-z"
+    },
+    "source_quote": "The current findings were assigned an overall low certainty rating using the GRADE approach.",
+    "note": "From the PubMed abstract only; full text not read. PMID 42860436 (PMC13809173). Fetched 2026-12-28.",
+    "heading": "A living systematic review of MDMA-assisted therapy for PTSD",
+    "domain": "clinical"
+   },
+   {
+    "label": "systematic review and meta-analysis",
+    "value": "Across 30 double-blind randomised trials of MDMA or serotonergic psychedelics (1,480 participants), MDMA reduced PTSD symptoms against any control (11 comparisons, SMD -0.85, GRADE low). The authors found moderate-certainty evidence only for MDMA on PTSD symptoms against placebo. 83.3% of included trials were rated at high risk of bias. They call for trials that account for expectancy and functional unblinding.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Højlund et al. 2025, Eur Neuropsychopharmacol",
+     "url": "https://doi.org/10.1016/j.euroneuro.2025.09.011"
+    },
+    "source_quote": "Moderate certainty in evidence was only found for MDMA on PTSD symptoms",
+    "note": "From the PubMed abstract only; full text not read. PMID 41205366. Search to 8 July 2025. The 83.3% high-risk-of-bias figure is for all 30 trials, not MDMA trials alone. Fetched 2026-12-28.",
+    "heading": "Psychedelics and MDMA for mental disorders: a living meta-analysis",
+    "domain": "clinical"
+   },
+   {
+    "label": "systematic review",
+    "value": "Seven randomised trials with 280 adults with PTSD (160 given MDMA, 120 placebo); two retracted articles were excluded. In five of the six trials analysed for efficacy, PTSD symptoms improved significantly more with MDMA. After treatment, 41.7% to 85.7% of MDMA participants no longer met PTSD criteria, against 25.0% to 33.3% with placebo. The authors call for further research with strict ethical oversight.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Brett and Bynum 2025, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2025.2577308"
+    },
+    "source_quote": "In total, seven RCTs were identified, including 280 adult participants with PTSD",
+    "note": "From the PubMed abstract only; full text not read. PMID 41190692. The abstract says the FDA \"voted against\" the therapy; the vote it refers to was the advisory committee's (see the card above). Fetched 2026-12-28.",
+    "heading": "MDMA-Assisted Psychotherapy for PTSD: a systematic review",
+    "domain": "clinical"
+   },
+   {
+    "label": "critique",
+    "value": "Paris et al. argue that psychedelic trials, including MDMA trials, mainly show proof-of-concept efficacy under controlled conditions rather than readiness for wide use. They point to small samples, short follow-up, functional unblinding and inconsistent safety reporting, and ask for stronger evidence on durability, safety monitoring and real-world use.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Paris et al. 2026, Front Psychiatry",
+     "url": "https://doi.org/10.3389/fpsyt.2026.1922928"
+    },
+    "source_quote": "Many studies involve small samples, short follow-up periods, functional unblinding, and heterogeneous safety reporting",
+    "note": "From the PubMed abstract only; full text not read. PMID 42898320 (PMC13677833). A perspective article, not a systematic review. Fetched 2026-12-28.",
+    "heading": "Caution before canonisation",
+    "domain": "clinical"
+   },
+   {
+    "label": "narrative review · healthy volunteers",
+    "value": "Reviewing placebo-controlled single-dose studies in healthy volunteers, Ramaekers et al. report that single doses enhanced mood, empathy, trust and prosocial feelings; during the effects, memory encoding was impaired and motor coordination and cognitive flexibility fell modestly, while inhibitory control was largely preserved. They write that these strong subjective effects complicate trials by compromising blinding and inflating expectancy.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ramaekers et al. 2026, Mol Psychiatry",
+     "url": "https://doi.org/10.1038/s41380-026-03602-7"
+    },
+    "source_quote": "complicates trial design by compromising blinding and inflating expectancy",
+    "note": "From the PubMed abstract only; full text not read. PMID 41951837 (PMC13364663). Fetched 2026-12-28.",
+    "heading": "Subjective and neurocognitive profiling of clinical doses of MDMA in healthy volunteers",
+    "domain": "clinical"
+   },
+   {
+    "label": "randomized controlled · phase 2",
+    "value": "26 veterans and first responders with chronic PTSD were randomised to 30 mg (active control), 75 mg or 125 mg MDMA with psychotherapy over two sessions. One month after the second session, CAPS-IV scores fell by a mean of 58.3 points (75 mg) and 44.3 (125 mg), against 11.4 with 30 mg. At 12 months, after all groups had full-dose sessions, the mean CAPS-IV score was 38.8 against 87.1 at baseline.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mithoefer et al. 2018, Lancet Psychiatry",
+     "url": "https://doi.org/10.1016/S2215-0366(18)30135-4"
+    },
+    "source_quote": "mean change CAPS-IV total scores of -58·3 [SD 9·8] and -44·3 [28·7]",
+    "note": "From the PubMed abstract only; full text not read. PMID 29728331. Funded by MAPS. The 12-month comparison is with baseline, not with a control group. Fetched 2026-12-28.",
+    "heading": "MDMA-assisted psychotherapy for PTSD in veterans, firefighters and police officers",
+    "domain": "clinical"
+   },
+   {
+    "label": "long-term follow-up",
+    "value": "All 19 people given MDMA-assisted treatment in the first completed PTSD trial took part in follow-up 17 to 74 months later; 16 completed all measures. Their mean CAPS score at follow-up (23.7) did not differ from that at study exit (24.6). Two of these subjects relapsed. No control group was followed.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mithoefer et al. 2013, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881112456611"
+    },
+    "source_quote": "two of these subjects did relapse",
+    "note": "From the PubMed abstract only; full text not read. PMID 23172889 (PMC3573678). DOI from the PubMed record. Uncontrolled; the FDA letter above judged durability beyond 18 weeks not shown for the phase 3 programme. Fetched 2026-12-28.",
+    "heading": "Durability after MDMA-assisted psychotherapy: a long-term follow-up",
+    "domain": "clinical"
+   },
+   {
+    "label": "randomized controlled · pilot",
+    "value": "12 autistic adults with marked to very severe social anxiety were randomised to MDMA (8) or placebo (4) in two sessions. Social anxiety scores (LSAS) improved significantly more with MDMA at one month after the second session (d = 1.4) and at 6 months (d = 1.1). The confidence intervals for both effect sizes crossed zero.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Danforth et al. 2018, Psychopharmacology",
+     "url": "https://doi.org/10.1007/s00213-018-5010-9"
+    },
+    "source_quote": "placebo-subtracted Cohen's d effect size was very large (d = 1.4",
+    "note": "From the PubMed abstract only; full text not read. PMID 30196397 (PMC6208958). Pilot study. CI for d = 1.4 was -0.074 to 2.874; for d = 1.1, -0.307 to 2.527. Fetched 2026-12-28.",
+    "heading": "MDMA-assisted psychotherapy for social anxiety in autistic adults",
+    "domain": "clinical"
+   },
+   {
+    "label": "open-label",
+    "value": "14 people with alcohol use disorder, after detoxification, had eight weeks of recovery therapy including two MDMA sessions. The authors report it was well tolerated with no unexpected adverse events. Nine months after detox, average drinking was 18.7 units a week, against 130.6 before detox. There was no control group; the authors compare with an earlier observational study by the same team.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Sessa et al. 2021, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881121991792"
+    },
+    "source_quote": "the average units of alcohol consumption by participants was 18.7 units per week",
+    "note": "From the PubMed abstract only; full text not read. PMID 33601929. DOI from the PubMed record. Safety and tolerability proof-of-concept study. Fetched 2026-12-28.",
+    "heading": "MDMA-assisted psychotherapy in alcohol use disorder: first safety study",
+    "domain": "clinical"
+   },
+   {
+    "label": "open-label",
+    "value": "12 people with moderate to severe depression received two MDMA sessions with manualised psychotherapy. Alexithymia scores fell by 11.75 points after treatment and 16.42 at follow-up of at least 3 months; self-compassion and well-being also improved. The authors note the improvements were driven by the 9 of 12 who responded to therapy. No control group.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Berthold-Losleben et al. 2027, J Psychiatr Res",
+     "url": "https://doi.org/10.1016/j.jpsychires.2026.11.014"
+    },
+    "source_quote": "Data were drawn from an open-label MDMA-AT trial (EudraCT 2021-000805-26) including twelve participants",
+    "note": "From the PubMed abstract only; full text not read. PMID 43008413. DOI from the PubMed record; PubMed lists the issue year as 2027. Fetched 2026-12-28.",
+    "heading": "MDMA-assisted therapy for major depressive disorder: wellbeing and self-compassion",
+    "domain": "clinical"
+   },
+   {
+    "label": "randomized controlled · healthy volunteers",
+    "value": "24 healthy participants received racemic MDMA, its S- and R-forms, and placebo in a crossover. S-MDMA 125 mg produced stronger subjective effects and larger rises in blood pressure than R-MDMA or racemic MDMA at 125 mg. R-MDMA was not more psychedelic-like, against the authors' expectation.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Straumann et al. 2024, Neuropsychopharmacology",
+     "url": "https://doi.org/10.1038/s41386-024-01972-6"
+    },
+    "source_quote": "S-MDMA (125 mg) induced greater subjective effects",
+    "note": "From the PubMed abstract only; full text not read. PMID 39179638 (PMC11631982). Not a treatment trial. Fetched 2026-12-28.",
+    "heading": "Acute effects of R-MDMA, S-MDMA, and racemic MDMA",
+    "domain": "clinical"
+   },
+   {
+    "label": "pooled analysis · healthy volunteers",
+    "value": "Pooling 10 placebo-controlled crossover studies in 194 healthy subjects, Studerus et al. found MDMA blood level was the strongest predictor of response. Higher CYP2D6 activity predicted lower blood levels, and people high in neuroticism or trait anxiety were more likely to have unpleasant or anxious reactions.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Studerus et al. 2021, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881121998322"
+    },
+    "source_quote": "subjects with high \"neuroticism\" or trait anxiety were more likely to have unpleasant",
+    "note": "From the PubMed abstract only; full text not read. PMID 33781103 (PMC8155734). Fetched 2026-12-28.",
+    "heading": "Prediction of MDMA response in healthy humans",
+    "domain": "clinical"
+   },
+   {
+    "label": "Durability beyond one year in randomised trials",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No randomised comparison of long-term outcome was read this run. The phase 2 pooled long-term follow-up (Jerome et al. 2020) is retracted (see above). Searched PubMed 2026-12-28: 'MDMA-assisted therapy PTSD long-term follow-up durability' (3 records)."
+   }
+  ],
+  "safety": [
+   {
+    "label": "Medication interactions",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+   },
+   {
+    "label": "Hyperthermia",
+    "value": "Green et al. describe hyperthermia (dangerously high body temperature) as the main severe acute adverse effect in recreational users, able to cause other complications and occasionally death, with no pharmacologically specific treatment. In rats, the response depended on dose and was greater at higher room temperature, and the authors infer that hot, crowded club conditions would increase it.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Green et al. 2004, Eur J Pharmacol",
+     "url": "https://doi.org/10.1016/j.ejphar.2004.07.006"
+    },
+    "source_quote": "The predominant severe acute adverse effect following ingestion of 3,4-methylenedioxymethamphetamine",
+    "note": "From the PubMed abstract only; full text not read. PMID 15464016. The club-conditions point is the authors' inference from animal data. Fetched 2026-12-28.",
+    "heading": "Overheating"
+   },
+   {
+    "label": "Hyponatraemia · controlled studies",
+    "value": "In a pooled analysis of 4 randomised trials, 96 healthy people each took one oral dose of MDMA. 30 (31%) developed hyponatraemia (low blood sodium). None of the 15 whose fluid intake was restricted did, against 30 of 81 (37%) whose intake was not restricted. Low sodium tracked a rise in oxytocin rather than vasopressin.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Atila et al. 2024, JAMA Netw Open",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2024.45278"
+    },
+    "source_quote": "Hyponatremia occurred in 30 participants (31%) with a mean (SD) sodium level of 133",
+    "note": "From the PubMed abstract only; full text not read. PMID 39546312 (PMC11568463). Doses in the dose section. Fluid restriction was a study condition, not tested as advice; the authors say it \"may mitigate\" the risk. Fetched 2026-12-28.",
+    "heading": "Low blood sodium"
+   },
+   {
+    "label": "Hyponatraemia · review",
+    "value": "Garcia et al. describe MDMA-induced hyponatraemia as first reported in 1993 and life-threatening if untreated, particularly in women, who show higher incidence and greater odds of severe effects.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Garcia et al. 2026, Addiction",
+     "url": "https://doi.org/10.1111/add.70255"
+    },
+    "source_quote": "particularly among women, who present higher incidence rates and increased odds of developing severe",
+    "note": "From the PubMed abstract only; full text not read. PMID 41360080 (PMC12887917). Fetched 2026-12-28."
+   },
+   {
+    "label": "Heart rate and blood pressure",
+    "value": "Reviewing healthy-volunteer studies, Dumont and Verkes found a clear dose-response for cardiovascular effects: below 1.0 mg/kg no change from placebo, and above it every study reported significant increases. Pupil size, cortisol and prolactin also responded.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Dumont and Verkes 2006, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881106063271"
+    },
+    "source_quote": "At doses below 1.0 mg/kg MDMA no change was observed relative to placebo",
+    "note": "From the PubMed abstract only; full text not read. PMID 16510476. DOI from the PubMed record. See also the FDA letter's request for a dedicated ECG study (research section). Fetched 2026-12-28."
+   },
+   {
+    "label": "Serotonin syndrome",
+    "value": "De la Torre et al. describe serotonin syndrome (muscle rigidity, overactive reflexes and high temperature) as characteristic of acute toxicity episodes.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "de la Torre et al. 2004, Ther Drug Monit",
+     "url": "https://doi.org/10.1097/00007691-200404000-00009"
+    },
+    "source_quote": "The serotonin syndrome (increased muscle rigidity, hyperreflexia, and hyperthermia), among others, is characteristic",
+    "note": "From the PubMed abstract only; full text not read. PMID 15228154. Combinations that raise this risk are interaction claims and are held (see Medication interactions). Fetched 2026-12-28."
+   },
+   {
+    "label": "Neurotoxicity · the case for harm",
+    "value": "Parrott writes that serotonin nerve damage after MDMA is well established in laboratory animals, and that brain imaging has found lower serotonin transporter binding in abstinent ecstasy users. He links this to memory and other deficits that tend to scale with lifetime use.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Parrott 2013, Neurosci Biobehav Rev",
+     "url": "https://doi.org/10.1016/j.neubiorev.2013.04.016"
+    },
+    "source_quote": "neuroimaging studies have found lower serotonin transporter (SERT) binding in abstinent Ecstasy/MDMA users",
+    "note": "From the PubMed abstract only; full text not read. PMID 23660456. Recreational users, not clinical dosing. Read with the next two cards. Fetched 2026-12-28.",
+    "heading": "Is MDMA neurotoxic in humans? Three positions"
+   },
+   {
+    "label": "Neurotoxicity · the case for caution about the evidence",
+    "value": "Montgomery and Roberts write that serotonin neurotoxicity in humans is much harder to show than in animals, and that much of the research is confounded by use of other drugs, genetic and environmental factors, and reliance on self-reported drug histories.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Montgomery and Roberts 2022, Exp Neurol",
+     "url": "https://doi.org/10.1016/j.expneurol.2021.113888"
+    },
+    "source_quote": "In humans, demonstration of serotonergic neurotoxicity is much more difficult to identify",
+    "note": "From the PubMed abstract only; full text not read. PMID 34624331. Fetched 2026-12-28."
+   },
+   {
+    "label": "Neurotoxicity · status in clinical research",
+    "value": "Ramaekers et al. state that studies in heavy users suggested possible neurotoxicity but the evidence remains inconclusive. They also report that after the acute effects, temporary monoamine depletion may cause fatigue and low mood.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ramaekers et al. 2026, Mol Psychiatry",
+     "url": "https://doi.org/10.1038/s41380-026-03602-7"
+    },
+    "source_quote": "While studies in heavy users suggested possible neurotoxicity, evidence remains inconclusive.",
+    "note": "From the PubMed abstract only; full text not read. PMID 41951837 (PMC13364663). Second quote: \"Post-acutely, transient monoamine depletion may cause fatigue and low mood.\" Fetched 2026-12-28."
+   },
+   {
+    "label": "Adverse events in a phase 2 trial",
+    "value": "In the phase 2 trial in veterans and first responders, 20 participants reported 85 adverse events; four (5%) were serious, of which three were judged unrelated and one possibly related to MDMA.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mithoefer et al. 2018, Lancet Psychiatry",
+     "url": "https://doi.org/10.1016/S2215-0366(18)30135-4"
+    },
+    "source_quote": "Of these adverse events, four (5%) were serious",
+    "note": "From the PubMed abstract only; full text not read. PMID 29728331. See the FDA letter (research section) on how adverse events were defined in the later phase 3 programme. Fetched 2026-12-28."
+   },
+   {
+    "label": "What is actually in the pill · US events",
+    "value": "DanceSafe tested 529 samples at US events from 2010 to 2015 with colour reagent tests; MDMA was identified in only 60%. Samples sold as \"Molly\" were no more likely to contain MDMA than those sold as \"Ecstasy\". People were less likely to say they would take a product when testing did not find MDMA.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Saleemi et al. 2017, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881117715596"
+    },
+    "source_quote": "Colorimetric reagent assays identified MDMA in only 60% of the 529 samples collected.",
+    "note": "From the PubMed abstract only; full text not read. PMID 28693371. Reagent tests show presence, not purity or quantity. Fetched 2026-12-28.",
+    "heading": "Adulteration and substitution"
+   },
+   {
+    "label": "What is actually in the pill · hair testing",
+    "value": "Among 48 young New York nightclub and festival attendees who reported using ecstasy, 50.0% of hair samples contained MDMA and 47.9% contained butylone, a synthetic cathinone ('bath salt'). About four in ten of those who denied using such drugs tested positive for one.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Palamar et al. 2016, Drug Alcohol Depend",
+     "url": "https://doi.org/10.1016/j.drugalcdep.2016.02.001"
+    },
+    "source_quote": "Half (50.0%) of the hair samples contained MDMA, 47.9% contained butylone",
+    "note": "From the PubMed abstract only; full text not read. PMID 26883685 (PMC4792679). 2015 pilot sample. Fetched 2026-12-28."
+   },
+   {
+    "label": "What is actually in the pill · cryptomarket samples",
+    "value": "In 219 samples bought on cryptomarkets and tested by Spain's Energy Control in 2014-2015, no adulterants were found in MDMA samples. MDMA crystal averaged 88.3% purity, and MDMA pills averaged 133.3 mg (SD 38.4 mg) of MDMA, a wide spread between pills.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Caudevilla et al. 2016, Int J Drug Policy",
+     "url": "https://doi.org/10.1016/j.drugpo.2016.04.017"
+    },
+    "source_quote": "No adulterants were found in MDMA and LSD samples.",
+    "note": "From the PubMed abstract only; full text not read. PMID 27239011. The pill content figure is what was measured in pills, not a dose used in any trial. The authors say the representativeness of these results is unknown. For the reviewing pharmacologist: confirm whether the pill-content figure belongs on the public page. Fetched 2026-12-28."
+   },
+   {
+    "label": "What is actually in the pill · Australia 2022-2023",
+    "value": "Of 103 samples bought from cryptomarkets in Australia and tested by an overseas service, 65% contained only the advertised substance and 21% did not contain it at all. Samples sold as MDMA were consistently found to contain only MDMA; 2C-B, alprazolam and ketamine were the most likely to be substituted.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Barratt et al. 2024, Drug Alcohol Rev",
+     "url": "https://doi.org/10.1111/dar.13825"
+    },
+    "source_quote": "Substances sold as MDMA, methamphetamine or heroin were consistently found to contain",
+    "note": "From the PubMed abstract only; full text not read. PMID 38437019. Read with the DanceSafe card: results differ by market and method. Fetched 2026-12-28."
+   }
+  ],
+  "dose": [
+   {
+    "label": "Dose amounts outside research",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+   },
+   {
+    "label": "Trial dose · phase 2, veterans and first responders",
+    "value": "Oral MDMA at 30 mg (active control), 75 mg or 125 mg in two 8-hour sessions with manualised psychotherapy, at an outpatient clinic in the USA, in adults with chronic PTSD. The 30 mg and 75 mg groups then had three open-label sessions at 100-125 mg.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Mithoefer et al. 2018, Lancet Psychiatry",
+     "url": "https://doi.org/10.1016/S2215-0366(18)30135-4"
+    },
+    "source_quote": "30 mg (active control), 75 mg, or 125 mg",
+    "note": "From the PubMed abstract only; full text not read. PMID 29728331. Record of what the trial did, not guidance. The phase 3 abstracts (Mitchell 2021, 2023) do not state doses. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · autistic adults with social anxiety",
+    "value": "MDMA 75 to 125 mg or placebo in two 8-hour psychotherapy sessions about a month apart, in a controlled clinical setting.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Danforth et al. 2018, Psychopharmacology",
+     "url": "https://doi.org/10.1007/s00213-018-5010-9"
+    },
+    "source_quote": "randomized to receive MDMA (75 to 125 mg, n = 8)",
+    "note": "From the PubMed abstract only; full text not read. PMID 30196397. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · alcohol use disorder",
+    "value": "Two sessions with MDMA at 187.5 mg each, with psychological support before, during and after, in 14 patients after alcohol detoxification.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Sessa et al. 2021, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881121991792"
+    },
+    "source_quote": "Participants received two sessions with MDMA (187.5 mg each session).",
+    "note": "From the PubMed abstract only; full text not read. PMID 33601929. The abstract does not say whether this total was split into an initial and a supplemental dose. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · healthy volunteers, pooled",
+    "value": "Across 10 laboratory studies in 194 healthy subjects, single oral doses of 75 or 125 mg.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Studerus et al. 2021, J Psychopharmacol",
+     "url": "https://doi.org/10.1177/0269881121998322"
+    },
+    "source_quote": "194 healthy subjects receiving doses of 75 or 125mg of MDMA",
+    "note": "From the PubMed abstract only; full text not read. PMID 33781103. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · healthy volunteers, supplemental dose",
+    "value": "120 mg MDMA, followed after 2 hours by a 60 mg supplemental ('booster') dose or placebo, in 25 healthy volunteers (23 completed). The authors note phase 2 and 3 trials typically gave a second dose 1.5 to 2.5 hours after the first.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Humbert-Droz et al. 2026, Transl Psychiatry",
+     "url": "https://doi.org/10.1038/s41398-026-04148-6"
+    },
+    "source_quote": "120 mg MDMA followed by a 60 mg booster dose or placebo after 2 h",
+    "note": "From the PubMed abstract only; full text not read. PMID 42243076 (PMC13451183). Fetched 2026-12-28."
+   },
+   {
+    "label": "Duration of effects · healthy volunteers",
+    "value": "Any subjective drug effect lasted a mean of 4.6 hours (SD 1.2) after a single 120 mg dose, and 5.6 hours (SD 1.8) when a 60 mg supplemental dose followed at 2 hours. Peak effects did not differ.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Humbert-Droz et al. 2026, Transl Psychiatry",
+     "url": "https://doi.org/10.1038/s41398-026-04148-6"
+    },
+    "source_quote": "(mean ± SD, 5.6 ± 1.8 h vs. 4.6 ± 1.2 h, p = 0.001)",
+    "note": "From the PubMed abstract only; full text not read. PMID 42243076. Adverse effects up to 3 days after were more common after both MDMA conditions than placebo. Fetched 2026-12-28."
+   },
+   {
+    "label": "Duration of effects · comparison with MDA",
+    "value": "In Baggott et al.'s comparison, self-reported MDMA effects (1.5 mg/kg oral, from the group's earlier studies) had resolved by 6 hours, while MDA effects were still raised at 8 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Baggott et al. 2019, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2019.1593560"
+    },
+    "source_quote": "MDA effects remaining elevated at 8 h while MDMA effects resolved by 6 h",
+    "note": "From the PubMed abstract only; full text not read. PMID 30967099. Fetched 2026-12-28."
+   },
+   {
+    "label": "Time to peak blood level",
+    "value": "In a pooled analysis of 4 trials (single oral 100 or 125 mg), the authors treat 180 minutes after intake as the time of peak MDMA concentration.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Atila et al. 2024, JAMA Netw Open",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2024.45278"
+    },
+    "source_quote": "180 minutes (peak concentration of MDMA)",
+    "note": "From the PubMed abstract only; full text not read. PMID 39546312. Dose quote: \"A single oral 100- or 125-mg dose of MDMA.\" Fetched 2026-12-28."
+   },
+   {
+    "label": "Elimination half-life",
+    "value": "After racemic MDMA 125 mg in healthy participants, the half-life was 5.1 hours for the S-form and 11 hours for the R-form. Given alone, S-MDMA had a half-life of 4.1 hours and R-MDMA 12 to 14 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Straumann et al. 2024, Neuropsychopharmacology",
+     "url": "https://doi.org/10.1038/s41386-024-01972-6"
+    },
+    "source_quote": "Half-lives for S-MDMA and R-MDMA were 5.1 h and 11 h, respectively",
+    "note": "From the PubMed abstract only; full text not read. PMID 39179638. Fetched 2026-12-28."
+   },
+   {
+    "label": "Onset",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No human study read this run states a time to first effect for oral MDMA in its abstract. Hartman et al. 2014 report first detection time in blood but the abstract gives no value. Full texts not read."
+   }
+  ],
+  "legal": [
+   {
+    "label": "United States, federal · regulation",
+    "value": "The DEA regulation listing Schedule I substances, 21 CFR 1308.11, places 3,4-methylenedioxymethamphetamine (MDMA) at paragraph (d)(11), hallucinogenic substances, controlled substance code 7405. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+    },
+    "source_quote": "3,4-methylenedioxymethamphetamine (MDMA)",
+    "note": "Read verbatim from the eCFR part page through the fetch tool (stored copy retrieved 2026-10-26), row \"(11) 3,4-methylenedioxymethamphetamine (MDMA) | 7405\". Neighbouring rows: (10) 3,4-methylenedioxy amphetamine, 7400; (12) 3,4-methylenedioxy-N-ethylamphetamine, 7404. Fetched 2026-12-28.",
+    "heading": "Schedule I"
+   },
+   {
+    "label": "United States, federal · statute",
+    "value": "The lines of 21 U.S.C. 812, Schedule I(c) (hallucinogenic substances), that contain \"methylenedioxy\" list 3,4-methylenedioxy amphetamine (MDA) at (1), 5-methoxy-3,4-methylenedioxy amphetamine at (2) and MDPV at (19). None of them names MDMA; its Schedule I listing appears in the DEA regulation (card above). Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 U.S.C. 812, United States Code Online (Office of the Law Revision Counsel)",
+     "url": "https://uscode.house.gov/us/usc/t21/s812/"
+    },
+    "source_quote": "3,4-methylenedioxy amphetamine.",
+    "note": "Read through the fetch tool from a stored copy retrieved 2026-12-27, current through Public Law 119-162 (December 17, 2026), except for Public Law 119-155. The tool was asked for every Schedule I(c) line containing \"methylenedioxy\"; this relies on its completeness. The DEA rule-making that placed MDMA in Schedule I was not read; for Sean McAllister. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, federal · history",
+    "value": "Passie and Benzenhöfer report that MDMA was scheduled under the Controlled Substances Act in 1985. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Passie and Benzenhöfer 2016, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2015.1128580"
+    },
+    "source_quote": "in 1985 it was scheduled under the CSA",
+    "note": "From the PubMed abstract only; full text not read. PMID 26940772. A history paper, not the Federal Register notice; the 1985 rule itself was not read. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, federal · FDA approval",
+    "value": "As of FDA's August 8, 2024 letter on the MDMA capsule application, the product was not approved, and the letter states it may not be legally marketed until FDA notifies the sponsor in writing that it is approved. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "FDA complete response letter, NDA 215455, August 8, 2024",
+     "url": "https://psychedelicalpha.com/wp-content/uploads/2025/09/CRL_NDA215455_20240808.pdf"
+    },
+    "source_quote": "The product may not be legally marketed until you have been notified in writing",
+    "note": "Read from a third-party copy of the FDA letter (see research section); the official openFDA download was not reachable. Whether anything has changed since the letter was not checked this run; for Sean McAllister. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, other states",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12."
+   },
+   {
+    "label": "Rest of the world",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12. Passie and Benzenhöfer 2016 report Canada scheduled MDMA in 1976 (history only; not a current-status record)."
+   }
+  ],
+  "practice": [
+   {
+    "label": "What is specific to MDMA",
+    "value": null,
+    "tier": "practice",
+    "status": "pending",
+    "note": "Practice draft to follow."
+   }
+  ]
+ }
+}

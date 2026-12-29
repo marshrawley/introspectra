@@ -1,6 +1,7 @@
 // Rule Zero validator. Run in CI on every push and pull request.
 // Exits non-zero with a list of violations. A violation is a blocked merge, not a warning.
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync, statSync } from "node:fs";
+import { load, molecules as allMolecules, resolveRef, knownNodeIds } from "./lib/model.mjs";
 
 const DATA = "data/atlas-data.json";
 const TIERS = new Set(["sourced", "practice"]);
@@ -100,6 +101,112 @@ for (const g of raw.taxonomy?.genera || []) {
   for (const sp of g.species || []) {
     if (!sp.source || !sp.source.url) add(`taxonomy/${sp.name}`, "species with no nomenclature source");
   }
+}
+
+// ---------------------------------------------------------------- the rework files (D18)
+// Staged molecule records (data/staging/<id>.json) obey the same entry rules as the Atlas.
+const model = load();
+const MOLS = allMolecules(model);
+for (const m of model.staging) {
+  if (m.status === "reviewed") add(`staging/${m.id}`, "a staged record may not be marked reviewed");
+  for (const [sec, items] of Object.entries(m.sections || {})) (items || []).forEach((it, i) => checkItem(`staging/${m.id}/${sec}[${i}] ${it.label || ""}`.trim(), it));
+}
+
+const unquote = (t) => String(t || "").replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, " ");
+const register = (where, text) => { for (const re of [...BANNED, /\bmedicines?\b/i]) if (re.test(unquote(text))) add(where, `banned register (${re})`); };
+// Every number in plain text must be found in the value of an entry the block refs.
+const NUM = /\d+(?:[.,]\d+)*/g;
+const normNum = (x) => x.replace(/,(?=\d{3}\b)/g, "");
+function numbersBacked(where, text, refs, { counts = false } = {}) {
+  const items = refs.map((r) => resolveRef(model, r, MOLS)).filter(Boolean).map((r) => r.item);
+  const pool = items.map((it) => normNum(String(it.value ?? ""))).join(" \u2016 ");
+  for (const raw of String(text || "").match(NUM) || []) {
+    const n = normNum(raw);
+    if (counts && +n <= refs.length) continue; // a count of the referenced entries
+    const re = new RegExp(`(^|[^\\d.])${n.replace(/\./g, "\\.")}(?![\\d]|\\.\\d)`);
+    if (!re.test(pool)) add(where, `number ${raw} does not appear in any referenced entry's value`);
+  }
+}
+const STRENGTHS = new Set(["strong", "moderate", "early", "none"]);
+for (const [id, P] of Object.entries(model.plain.molecules || {})) {
+  const w = `plain/${id}`;
+  if (!MOLS.some((m) => m.id === id)) add(w, "no such molecule");
+  if (P.status === "reviewed" && !(P.reviewed_by && P.reviewed_at)) add(w, "status is reviewed without reviewed_by and reviewed_at");
+  if (P.one_line) {
+    register(`${w} one_line`, P.one_line);
+    if (P.one_line.split(/\s+/).length > 25) add(`${w} one_line`, "longer than 25 words");
+    const all = Object.entries(MOLS.find((m) => m.id === id)?.sections || {}).flatMap(([sec, its]) => its.map((_, i) => `${id}/${sec}[${i}]`));
+    numbersBacked(`${w} one_line`, P.one_line, all);
+  }
+  const blocks = [...(P.layers || []).map((l, i) => [`${w}/layers[${i}] ${l.key || ""}`.trim(), [l.text], l.refs]),
+    ...(P.evidence || []).map((e, i) => [`${w}/evidence[${i}]`, [e.question, e.answer, e.basis], e.refs, e])];
+  for (const [where, texts, refs, ev] of blocks) {
+    if (!Array.isArray(refs) || !refs.length) { add(where, "no refs: a block with nothing to restate is omitted, not written"); continue; }
+    for (const r of refs) if (!resolveRef(model, r, MOLS)) add(where, `ref ${r} does not resolve`);
+    texts.forEach((t, k) => { register(where, t); numbersBacked(where, t, refs, { counts: ev && k === 2 }); });
+    if (ev && !STRENGTHS.has(ev.strength)) add(where, `strength is ${JSON.stringify(ev.strength)}`);
+  }
+}
+
+// The guided flow: practice tier, no dead ends, and every exit a real page.
+const PAGES = new Set(["index.html", "explore.html", "codex.html", "flow.html", "before.html", "during.html", "after.html", "supporters.html",
+  "vetting-a-facilitator.html", "outcome-tracking.html", "frameworks.html", "taxonomy.html", "help.html", "alliance.html", ...MOLS.map((m) => `${m.id}.html`)]);
+const F = model.flow;
+if (F) {
+  const steps = F.steps || {};
+  if (F.tier !== "practice") add("flow", 'tier must be "practice"');
+  if (F.status === "reviewed" && !(F.reviewed_by && F.reviewed_at)) add("flow", "status is reviewed without reviewed_by and reviewed_at");
+  if (!(F.doors || []).some((d) => d.id === "now")) add("flow", 'no "now" door');
+  const practice = (where, t) => { for (const re of CLINICAL_IN_PRACTICE) if (re.test(String(t || ""))) add(where, `practice text states a clinical value (${re})`); register(where, t); };
+  for (const d of F.doors || []) { if (!steps[d.start]) add(`flow/door ${d.id}`, `start ${d.start} is not a step`); practice(`flow/door ${d.id}`, `${d.title} ${d.blurb}`); }
+  const exits = new Map();
+  const canExit = (id, seen = new Set()) => {
+    if (exits.has(id)) return exits.get(id);
+    if (seen.has(id) || !steps[id]) return false;
+    seen.add(id);
+    const ok = (steps[id].options || []).some((o) => o.href || (o.next && canExit(o.next, seen)));
+    exits.set(id, ok); return ok;
+  };
+  const reached = new Set();
+  const walk = (id) => { if (reached.has(id) || !steps[id]) return; reached.add(id); for (const o of steps[id].options || []) if (o.next) walk(o.next); };
+  (F.doors || []).forEach((d) => walk(d.start));
+  for (const [id, st] of Object.entries(steps)) {
+    const w = `flow/${id}`;
+    if (!/^[a-z][\w-]*$/.test(id)) add(w, "step id must be a lowercase anchor");
+    practice(w, [st.question, st.help, ...(st.options || []).map((o) => o.label)].join(" "));
+    if (!(st.options || []).length) add(w, "dead end: no options");
+    for (const o of st.options || []) {
+      if (!!o.next === !!o.href) add(w, `option "${o.label}" needs exactly one of next or href`);
+      if (o.next && !steps[o.next]) add(w, `option "${o.label}" goes to missing step ${o.next}`);
+      if (o.href && !/^https:\/\//.test(o.href) && !PAGES.has(o.href.split("#")[0])) add(w, `option "${o.label}" links to ${o.href}, which the site does not build`);
+    }
+    if (!canExit(id)) add(w, "dead end: no route from here reaches a page");
+    if (!reached.has(id)) add(w, "no door leads here");
+    for (const r of st.refs || []) if (!resolveRef(model, r, MOLS)) add(w, `ref ${r} does not resolve`);
+  }
+}
+
+// Map threads: every curated node and thread names a real endpoint and a basis that resolves.
+const KNOWN = knownNodeIds(model);
+const BASES = new Set(["group", "family"]);
+for (const n of model.links.nodes || []) {
+  if (!n.id || !n.kind || !n.label) add(`links/node ${n.id}`, "needs id, kind and label");
+  if (!BASES.has(n.basis) && !resolveRef(model, n.basis, MOLS)) add(`links/node ${n.id}`, `basis ${n.basis} does not resolve`);
+}
+(model.links.links || []).forEach((l, i) => {
+  const w = `links/links[${i}] ${l.a}-${l.b}`;
+  for (const end of [l.a, l.b]) if (!KNOWN.has(end)) add(w, `no node ${end}`);
+  if (!BASES.has(l.basis) && !resolveRef(model, l.basis, MOLS)) add(w, `basis ${l.basis} does not resolve`);
+  if (l.note) register(w, l.note);
+});
+
+// D18: the one enhancement script stays small, and loads nothing from anywhere else.
+const JS = "static/site.js";
+if (existsSync(JS)) {
+  const kb = statSync(JS).size / 1024;
+  if (kb > 40) add(JS, `${kb.toFixed(1)}kb, over the 40kb budget`);
+  const code = readFileSync(JS, "utf8").replace(/\/\*[\s\S]*?\*\/|\/\/[^\n]*/g, "");
+  if (/\bhttps?:\/\/|\bfetch\(|XMLHttpRequest|localStorage|sessionStorage|document\.cookie|\bimport\(/.test(code)) add(JS, "makes or enables a request, or stores data");
 }
 
 const counts = { reviewed: 0, unreviewed: 0, draft: 0, pending: 0 };

@@ -1,0 +1,288 @@
+{
+  "note": "Plain-language summaries. Every sentence restates entries it refs; nothing new. Draft: review-gated like the entries it points to. Written 2026-12-28.",
+  "molecules": {
+    "psilocybin": {
+      "status": "draft",
+      "one_line": "A compound found in some mushrooms. Researchers are testing it for depression and addiction. US federal law lists it in Schedule I.",
+      "layers": [
+        {
+          "key": "what-it-is",
+          "title": "What it is",
+          "text": "Psilocybin is a compound found in some mushrooms. Your body turns it into psilocin, the active form. In a brain scan study of 8 healthy people, the strength of the effect tracked how much psilocin was bound to one type of serotonin receptor in the brain.",
+          "refs": ["psilocybin/overview[0]", "psilocybin/overview[10]", "psilocybin/nature[6]"]
+        },
+        {
+          "key": "where-it-comes-from",
+          "title": "Where it comes from",
+          "text": "Psilocybin has been measured in many kinds of Psilocybe mushroom. The amount changes a lot, even inside one kind. In one lab's samples, a single variety ranged from almost none to 8.878 mg per gram. The researchers say a species name does not tell you how strong a mushroom is.",
+          "refs": ["psilocybin/nature[9]", "psilocybin/nature[0]", "psilocybin/nature[6]", "psilocybin/nature[8]"]
+        },
+        {
+          "key": "how-long",
+          "title": "How long it lasts",
+          "text": "In clinic studies with healthy volunteers, effects lasted 4.9 to 6.4 hours on average. The amount in the blood peaked after about 2 hours. In a study that compared three psychedelics, mescaline and LSD both lasted longer. How soon effects begin is not in the Codex yet.",
+          "refs": ["psilocybin/dose[6]", "psilocybin/dose[7]", "psilocybin/overview[14]", "psilocybin/dose[12]"]
+        },
+        {
+          "key": "what-research-says",
+          "title": "What the research says",
+          "text": "Most research is on depression. The Codex lists several randomised trials and three reviews that pooled results. Trials have also tested it for drinking, smoking, cocaine use, OCD, and anxiety in people with cancer. Most studies are small, and some had no comparison group. A trial result is not a treatment recommendation.",
+          "refs": ["psilocybin/research[0]", "psilocybin/research[2]", "psilocybin/research[3]", "psilocybin/research[6]", "psilocybin/research[7]", "psilocybin/research[8]", "psilocybin/research[9]", "psilocybin/research[11]", "psilocybin/research[15]", "psilocybin/research[16]", "psilocybin/research[18]", "psilocybin/research[24]"]
+        },
+        {
+          "key": "risks",
+          "title": "What to watch for",
+          "text": "A safety review says the most likely risk is being overwhelmed by fear or distress. That can lead to risky acts, like leaving a safe place. In a survey of 1993 people about their hardest psilocybin experience, 11% said they put themselves or others at risk of harm. Risk was higher without comfort and support. Research safety guidelines exclude people with a personal or family history of psychosis. Medication interactions are not sourced in the Codex yet.",
+          "refs": ["psilocybin/safety[1]", "psilocybin/safety[2]", "psilocybin/safety[5]"]
+        },
+        {
+          "key": "law",
+          "title": "The law",
+          "text": "US federal law lists psilocybin and psilocyn in Schedule I. Colorado is different. Since July 1, 2023, Colorado law allows personal use without payment, within limits. Use by anyone under twenty-one is still an offense there. Other states and countries are not sourced yet. Laws change, and this is not legal advice.",
+          "refs": ["psilocybin/legal[0]", "psilocybin/legal[3]", "psilocybin/legal[7]", "psilocybin/legal[8]"]
+        },
+        {
+          "key": "history",
+          "title": "Where it entered the story",
+          "text": "A US federal law signed on October 27, 1970 placed psilocybin in Schedule I. On November 8, 2022, Colorado voters passed Proposition 122. That vote started the state law Colorado has today.",
+          "refs": ["psilocybin/legal[0]", "psilocybin/legal[6]"]
+        }
+      ],
+      "evidence": [
+        {
+          "question": "Does it help with depression?",
+          "answer": "Several randomised trials and three pooled reviews have studied it. In one trial of 30 health workers with depression, scores fell 21.33 points with psilocybin and 9.33 points with a comparison pill. Psilocybin was given with therapy in these trials, and most were small.",
+          "strength": "strong",
+          "basis": "3 meta-analyses and 5 randomised trials listed in the Codex",
+          "refs": ["psilocybin/research[2]", "psilocybin/research[3]", "psilocybin/research[6]", "psilocybin/research[1]", "psilocybin/research[7]", "psilocybin/research[8]", "psilocybin/research[9]", "psilocybin/research[27]"]
+        },
+        {
+          "question": "Does it help with anxiety or depression in serious illness, like cancer?",
+          "answer": "Randomised trials tested it in people with cancer or another life-threatening illness. Depression and anxiety dropped more than with a comparison pill. In one trial of 29 patients, about 60 to 80% still had a clear drop in symptoms 6.5 months later.",
+          "strength": "strong",
+          "basis": "3 randomised trials and 1 small pilot study",
+          "refs": ["psilocybin/research[10]", "psilocybin/research[24]", "psilocybin/research[25]", "psilocybin/research[26]"]
+        },
+        {
+          "question": "Does it help people stop drinking?",
+          "answer": "In one randomised trial of 95 adults, heavy drinking days were 9.7% with psilocybin and 23.6% with a placebo over 32 weeks. In a later follow-up, people who were still drinking heavily drank less for a month, then went back to their earlier levels.",
+          "strength": "moderate",
+          "basis": "1 randomised trial and its open-label follow-up",
+          "refs": ["psilocybin/research[11]", "psilocybin/research[12]"]
+        },
+        {
+          "question": "Does it help people quit smoking?",
+          "answer": "In a trial of 82 smokers, 40.5% had quit at 6 months with psilocybin, against 10.0% with a nicotine patch. Nobody in that trial was blinded to which treatment they got. An earlier pilot of 15 people had no comparison group.",
+          "strength": "moderate",
+          "basis": "1 randomised trial and 1 open-label pilot with follow-up",
+          "refs": ["psilocybin/research[15]", "psilocybin/research[13]", "psilocybin/research[14]"]
+        },
+        {
+          "question": "What about cocaine?",
+          "answer": "One randomised trial had 40 people who wanted to quit cocaine. Those given psilocybin had more days without cocaine than those given a placebo. The group was small, so some results are very uncertain.",
+          "strength": "moderate",
+          "basis": "1 randomised trial, 40 people",
+          "refs": ["psilocybin/research[16]"]
+        },
+        {
+          "question": "Does it help with OCD?",
+          "answer": "In a randomised study of 15 people, symptom scores fell with psilocybin but not with the placebo. A smaller earlier study of nine people also saw symptoms drop. Both studies were very small.",
+          "strength": "moderate",
+          "basis": "1 small randomised trial and 1 dose study",
+          "refs": ["psilocybin/research[17]", "psilocybin/research[18]"]
+        },
+        {
+          "question": "Does it help with PTSD?",
+          "answer": "One study gave 22 adults with PTSD a single dose. Symptom scores fell. But there was no comparison group, so the authors say the change cannot be credited to psilocybin.",
+          "strength": "early",
+          "basis": "1 open-label safety study, 22 people",
+          "refs": ["psilocybin/research[28]"]
+        },
+        {
+          "question": "Does it help with migraine or cluster headache?",
+          "answer": "Results are mixed. One small study saw fewer migraine days after psilocybin than after placebo. Two other randomised trials found no clear difference between groups.",
+          "strength": "moderate",
+          "basis": "3 small trials that disagree",
+          "refs": ["psilocybin/research[21]", "psilocybin/research[22]", "psilocybin/research[23]"]
+        },
+        {
+          "question": "How long does it last?",
+          "answer": "In healthy volunteers, effects lasted 4.9 to 6.4 hours on average. Blood levels peaked after about 2 hours.",
+          "strength": "early",
+          "basis": "Measured in healthy volunteers only, in 3 studies",
+          "refs": ["psilocybin/dose[6]", "psilocybin/dose[7]", "psilocybin/overview[14]"]
+        },
+        {
+          "question": "What are the main risks?",
+          "answer": "Fear or distress that leads to unsafe acts is the risk a safety review names first. In a survey of people's hardest experiences, 7.6% of those more than a year out had sought treatment for lasting symptoms. Risk rose without comfort and support.",
+          "strength": "early",
+          "basis": "1 survey of 1993 people and 1 safety guideline review",
+          "refs": ["psilocybin/safety[1]", "psilocybin/safety[2]"]
+        }
+      ]
+    },
+    "dmt": {
+      "status": "draft",
+      "one_line": "A short-acting compound found in some plants. It is one half of the brew ayahuasca. Research in people is still early.",
+      "layers": [
+        {
+          "key": "what-it-is",
+          "title": "What it is",
+          "text": "DMT is short for dimethyltryptamine. It is a small molecule. In a study where 13 healthy people got DMT through a vein, higher blood levels went with a stronger experience.",
+          "refs": ["dmt/overview[3]", "dmt/overview[9]"]
+        },
+        {
+          "key": "where-it-comes-from",
+          "title": "Where it comes from",
+          "text": "DMT has been measured in the leaves of a plant called Psychotria viridis. Ayahuasca is a brew of that plant and a vine, Banisteriopsis caapi. The vine had no DMT that the lab could detect. It has other compounds that slow how fast the body breaks DMT down. That is why the Codex treats ayahuasca as its own case.",
+          "refs": ["dmt/nature[1]", "dmt/nature[7]", "dmt/nature[9]"]
+        },
+        {
+          "key": "how-long",
+          "title": "How long it lasts",
+          "text": "It depends on how it is taken. Through a vein, effects peaked within 2 minutes and were gone in 12 to 30 minutes. Breathed in as vapor, one trial reported 10 to 20 minutes. Taken by mouth as ayahuasca, effects peaked after 1.5 to 2 hours. How long ayahuasca's effects last is not sourced yet.",
+          "refs": ["dmt/dose[0]", "dmt/dose[2]", "dmt/dose[6]", "dmt/dose[14]", "dmt/dose[17]"]
+        },
+        {
+          "key": "what-research-says",
+          "title": "What the research says",
+          "text": "Research in people is early. One randomised trial tested ayahuasca in people whose depression had not improved with treatment. A small trial with no comparison group tested breathed-in DMT for the same kind of depression. Other studies were in healthy volunteers.",
+          "refs": ["dmt/research[0]", "dmt/research[1]", "dmt/research[2]", "dmt/research[3]"]
+        },
+        {
+          "key": "risks",
+          "title": "What to watch for",
+          "text": "Early trials reported short rises in blood pressure and heart rate, nausea, dizziness and throat irritation. No serious harms were reported in those trials. A review found rare cases of psychosis with DMT and ayahuasca. Its authors say people with a personal or family history of psychotic illness or mania should avoid hallucinogens. A risk review warns of harm when other drugs that act on serotonin are used with it. The full list of ayahuasca interactions is not sourced yet.",
+          "refs": ["dmt/safety[1]", "dmt/safety[2]", "dmt/safety[3]", "dmt/safety[4]"]
+        },
+        {
+          "key": "law",
+          "title": "The law",
+          "text": "US federal law lists DMT in Schedule I. Colorado's law lets DMT be added on or after June 1, 2026, if an advisory board recommends it. The state pages read so far do not show that this has happened. Other places are not sourced yet. This is not legal advice.",
+          "refs": ["dmt/legal[0]", "dmt/legal[2]", "dmt/legal[3]", "dmt/legal[4]"]
+        },
+        {
+          "key": "history",
+          "title": "Where it entered the story",
+          "text": "A US federal law signed on October 27, 1970 placed DMT in Schedule I. In Brazil, the Santo Daime religion uses ayahuasca. One researcher describes how its music, symbols and group structure shape the experience.",
+          "refs": ["dmt/legal[0]", "frameworks/Set and setting[10]"]
+        }
+      ],
+      "evidence": [
+        {
+          "question": "Does it help with depression?",
+          "answer": "One randomised trial tested ayahuasca against a placebo drink. It was in people whose depression had not got better with treatment. Its title reports \"rapid antidepressant effects\". A trial of breathed-in DMT also reported gains, but it had no comparison group.",
+          "strength": "moderate",
+          "basis": "1 randomised trial of ayahuasca and 1 open-label trial of vaporized DMT",
+          "refs": ["dmt/research[0]", "dmt/dose[11]", "dmt/research[1]", "dmt/dose[6]"]
+        },
+        {
+          "question": "How long does it last?",
+          "answer": "Through a vein, effects were gone within 12 to 30 minutes. Breathed in, about 10 to 20 minutes. As ayahuasca, effects peaked after 1.5 to 2 hours, and the full length is not sourced yet.",
+          "strength": "early",
+          "basis": "Clinic studies, mostly in healthy volunteers",
+          "refs": ["dmt/dose[2]", "dmt/dose[6]", "dmt/dose[14]"]
+        },
+        {
+          "question": "Is it addictive?",
+          "answer": "A risk review of ritual use of DMT with harmala plants judged the chance of dependence to be minimal. It found no evidence of lasting abuse.",
+          "strength": "early",
+          "basis": "1 risk review",
+          "refs": ["dmt/safety[2]"]
+        },
+        {
+          "question": "What are the main risks?",
+          "answer": "Short spikes in blood pressure and heart rate in clinic trials. Rare cases of psychosis, often but not always in people with a personal or family history. Harm when mixed with other drugs that act on serotonin.",
+          "strength": "early",
+          "basis": "3 reviews of trials and case reports",
+          "refs": ["dmt/safety[1]", "dmt/safety[2]", "dmt/safety[3]"]
+        }
+      ]
+    },
+    "mescaline": {
+      "status": "draft",
+      "one_line": "A compound found in peyote and San Pedro cacti. In one study it outlasted LSD and psilocybin. Patient trials are not in the Codex yet.",
+      "layers": [
+        {
+          "key": "what-it-is",
+          "title": "What it is",
+          "text": "Mescaline is a small molecule. In a study of 16 healthy people, blocking one type of serotonin receptor made its effects weaker and shorter. The authors conclude that this receptor carries most of its effects.",
+          "refs": ["mescaline/overview[3]", "mescaline/overview[8]"]
+        },
+        {
+          "key": "where-it-comes-from",
+          "title": "Where it comes from",
+          "text": "Mescaline has been measured in peyote and San Pedro cacti. Levels vary a lot, even inside one plant. Some plants identified as peyote had none at all. The Codex does not give a dose for cactus, because cactus strength cannot be assumed. Peyote is listed as Vulnerable on the IUCN Red List, with falling numbers.",
+          "refs": ["mescaline/nature[1]", "mescaline/nature[2]", "mescaline/nature[7]", "mescaline/nature[12]", "mescaline/dose[0]"]
+        },
+        {
+          "key": "how-long",
+          "title": "How long it lasts",
+          "text": "Effects started around 1 hour after a dose by mouth. They lasted longer at higher doses: from 6.4 hours at the lowest dose studied to 14 hours at the highest. In a study that compared three psychedelics, mescaline lasted longest, about 11.1 hours.",
+          "refs": ["mescaline/dose[3]", "mescaline/dose[5]", "mescaline/overview[10]"]
+        },
+        {
+          "key": "what-research-says",
+          "title": "What the research says",
+          "text": "Trials in patients are not in the Codex yet. A 2026 review found only 10 studies fit to analyse. It called the research limited and of highly variable quality. Surveys of people who used mescaline on their own reported improvement. The survey authors call these findings preliminary and ask for controlled trials.",
+          "refs": ["mescaline/research[2]", "mescaline/research[3]", "mescaline/research[5]"]
+        },
+        {
+          "key": "risks",
+          "title": "What to watch for",
+          "text": "In clinic studies with healthy people, nausea limited how much could be given. Blood pressure, heart rate and body temperature sometimes went up: diastolic blood pressure passed 100 in 6% of doses. A safety review names fear or distress as the most likely risk, which can lead to unsafe acts. Medication interactions are not sourced yet.",
+          "refs": ["mescaline/research[4]", "mescaline/safety[0]", "mescaline/safety[2]"]
+        },
+        {
+          "key": "law",
+          "title": "The law",
+          "text": "US federal law lists mescaline and peyote in Schedule I as two separate items. Colorado's law lets mescaline be added on or after June 1, 2026, if its board recommends it, but peyote is left out. The pages read so far do not show that it has been added. Other places are not sourced yet. This is not legal advice.",
+          "refs": ["mescaline/legal[0]", "mescaline/legal[2]", "mescaline/legal[3]", "mescaline/legal[4]"]
+        },
+        {
+          "key": "history",
+          "title": "Where it entered the story",
+          "text": "German researchers studied mescaline in the 1920s. In 1959 a paper set mescaline in a clinic side by side with peyote ceremonies. A US federal law signed on October 27, 1970 placed mescaline and peyote in Schedule I.",
+          "refs": ["frameworks/Set and setting[2]", "mescaline/legal[0]"]
+        }
+      ],
+      "evidence": [
+        {
+          "question": "Does it help with depression, anxiety or addiction?",
+          "answer": "The Codex cannot answer this yet. A 2026 review said the research is too limited for firm conclusions. In surveys, most people with a history of these problems said they felt better after mescaline. The survey authors call these findings preliminary.",
+          "strength": "early",
+          "basis": "1 systematic review (10 studies analysed) and 2 survey papers, each of 452 adults",
+          "refs": ["mescaline/research[3]", "mescaline/research[5]", "mescaline/research[6]"]
+        },
+        {
+          "question": "How long does it last?",
+          "answer": "Effects started around 1 hour after a dose. They lasted from 6.4 hours at the lowest dose studied to 14 hours at the highest.",
+          "strength": "early",
+          "basis": "Measured in healthy volunteers only",
+          "refs": ["mescaline/dose[3]", "mescaline/dose[5]"]
+        },
+        {
+          "question": "Is it addictive?",
+          "answer": "No study in the Codex tests this directly. In a survey of 452 adults, most used it once a year or less. 9% reported craving or desire, and none reported seeking medical attention.",
+          "strength": "early",
+          "basis": "1 online survey",
+          "refs": ["mescaline/research[6]"]
+        },
+        {
+          "question": "Does long-term use harm memory or thinking?",
+          "answer": "One study compared Navajo adults who took peyote often in a church setting with people who used few drugs. It found no clear harm on ten thinking tests. The authors warn this may not apply to other kinds of use.",
+          "strength": "early",
+          "basis": "1 cross-sectional study, 61 regular peyote users",
+          "refs": ["mescaline/research[7]"]
+        },
+        {
+          "question": "What are the main risks?",
+          "answer": "In clinic studies, nausea was the main limit. Blood pressure, heart rate and temperature sometimes rose. A safety review names fear or distress that leads to unsafe acts.",
+          "strength": "early",
+          "basis": "1 pooled analysis of 48 healthy people and 1 safety guideline review",
+          "refs": ["mescaline/research[4]", "mescaline/safety[0]"]
+        }
+      ]
+    }
+  }
+}
