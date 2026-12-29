@@ -327,7 +327,7 @@ for (const [file, label, title] of PHASES) {
 <p class="lede">Written for someone doing this on their own, with notes for when someone is with you. Open each step in turn.</p></div>
 ${stations.map((s, i) => { const its = items.filter((it) => it.station === s.id);
     return sec(s.id, `${s.t}  ${s.title}`, its.length || "", s.text, its.length ? its.map(entryHtml).join("") : `<p class="empty">The guidance for this step is being written and has not passed review yet.</p>`, i === 0); }).join("")}
-<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. For the people around you, see <a href="supporters.html">For family and supporters</a>. If you are considering a facilitator, see <a href="vetting-a-facilitator.html">Choosing a facilitator</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
+<section class="band"><p>Compound-specific notes are on each <a href="codex.html">Codex</a> page. For the people around you, see <a href="supporters.html">For family and supporters</a>. If you are considering a facilitator, see <a href="vetting-a-facilitator.html">Choosing a facilitator</a>. To notice change over time, see <a href="outcome-tracking.html">Keeping track of integration</a>. If something is going wrong, see <a href="help.html">Help now</a>.</p></section>`;
   write(`${file}.html`, page(`${file}.html`, title, body));
 }
 
@@ -352,6 +352,17 @@ const SCOPE_PAGES = [
       { id: "warning-signs", title: "Warning signs", text: "Pressure, secrecy, special status, and sexual contact." },
       { id: "if-something-went-wrong", title: "If something went wrong", text: "What to do first, and where to go from here." },
       { id: "limits", title: "What this page does not cover", text: "Referrals, licensing, the law and amounts." },
+    ] },
+  { file: "outcome-tracking", title: "Keeping track of integration",
+    lede: "Two short questionnaires from published research, for noticing over weeks and months what you are doing to integrate an experience and how integrated you feel. Nothing on this page collects or stores your answers. Open each part in turn.",
+    band: `The six areas of integration are on the <a href="after.html">After</a> path. If something is going wrong, see <a href="help.html">Help now</a>.`,
+    stations: [
+      { id: "what-these-are", title: "What these are", text: "Two questionnaires, what their authors mean by integration, and reuse terms." },
+      { id: "doing", title: "What you have been doing", text: "The Integration Engagement Scale: Reflection and Application." },
+      { id: "feeling", title: "How it feels now", text: "The Experienced Integration Scale: Settled, Harmonized and Improved." },
+      { id: "answering", title: "Answering", text: "The instructions, and how answers are given." },
+      { id: "reading", title: "Reading the result", text: "What a score means, what it does not, and how the scales were tested." },
+      { id: "limits", title: "What this page does not do", text: "Pass marks, diagnosis, and where to turn instead." },
     ] },
 ];
 for (const sp of SCOPE_PAGES) {
@@ -460,7 +471,8 @@ ${atlasGraph()}</div>
 <a class="tile" href="after.html"><strong>After</strong><span>Integration</span></a>
 <a class="tile" href="help.html"><strong>Help now</strong><span>Who to call, in order</span></a>
 <a class="tile" href="supporters.html"><strong>Supporters</strong><span>For family and friends</span></a>
-<a class="tile" href="vetting-a-facilitator.html"><strong>Facilitators</strong><span>Questions to ask, signs to watch for</span></a></div></section>
+<a class="tile" href="vetting-a-facilitator.html"><strong>Facilitators</strong><span>Questions to ask, signs to watch for</span></a>
+<a class="tile" href="outcome-tracking.html"><strong>Keeping track</strong><span>Two integration questionnaires</span></a></div></section>
 <section class="band"><h2>Look up a compound</h2>${built.length ? familyGraph(true) : `<p class="empty">Nothing in the Codex has passed review yet.</p>`}</section>
 <section class="band"><h2>The library behind it</h2><div class="tiles">
 <a class="tile" href="codex.html"><strong>${built.length}</strong><span>compounds in the Codex, ${(d.queue || []).length} more in preparation</span></a>
