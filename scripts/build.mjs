@@ -177,6 +177,7 @@ const sourceBlock = (it) => {
   if (it.source?.url) bits.push(`<a href="${esc(it.source.url)}">${esc(it.source.label || it.source.url)}</a>`);
   else if (it.source?.label) bits.push(esc(it.source.label));
   if (it.source_quote) bits.push(`From the source: “${esc(it.source_quote)}”`);
+  if (it.retrieved) bits.push(`Checked on the service's own page ${esc(it.retrieved)}`);
   if (published(it)) bits.push(`Reviewed ${esc(it.reviewed_at)}`);
   return bits.length ? `<details class="src"><summary>Source</summary><p>${bits.join("<br>")}</p></details>` : "";
 };
@@ -408,7 +409,7 @@ write("help.html", page("help.html", "Help now", `<div class="intro"><h1>Help no
 <p class="mono dim"><a href="https://poisonhelp.hrsa.gov/">poisonhelp.hrsa.gov</a> · checked ${HELP_CHECKED}</p></div></details>
 <details class="q"><summary>Having a hard time during or after a psychedelic experience</summary><div>
 <p class="big">Fireside Project: call or text <a href="tel:16234737433">62-FIRESIDE (623-473-7433)</a></p>
-<p>Free, confidential peer support during or after a psychedelic experience, any day from 11 a.m. to 11 p.m. It is peer support, not medical help: for an emergency, call 911.</p>
+<p>Free, confidential peer support during or after a psychedelic experience, any day from 11 a.m. to 11 p.m. Pacific time. It is peer support, not medical help: for an emergency, call 911.</p>
 <p class="mono dim"><a href="https://firesideproject.org/support-line">firesideproject.org/support-line</a> · checked ${HELP_CHECKED}</p></div></details>
 <details class="q"><summary>Thinking about suicide, or in emotional crisis</summary><div>
 <p class="big">Call or text <a href="tel:988">988</a></p>
@@ -418,6 +419,17 @@ ${PREVIEW ? `<details class="q"><summary>I am on my own and it is getting hard</
 <p>Stay where you are. Lie down somewhere comfortable, change or turn off the music, open a window, and breathe slowly. Remind yourself what you took and when: it will wear off. Call or text the Fireside Project on <a href="tel:16234737433">62-FIRESIDE</a>, or call the person who knows your plan. If anything in the first question applies, call 911.</p></div></details>` : ""}
 <details class="q"><summary>It has been days or weeks, and something still is not right</summary><div>
 <p>Unusual fear, memories that are new and distressing, or feeling detached from yourself or the world can need more than time. Talk to a doctor or a licensed therapist, and say what you took and when. If it becomes a crisis, call or text 988.</p></div></details>
+${(() => {
+  // Unit 5f: the sourced directory in data/paths.json (section "help"). Each card was read on the
+  // service's own page on its "retrieved" date. Production shows reviewed cards only.
+  const items = (pathSec.help?.items || []).filter(visible);
+  total += items.filter(published).length;
+  if (!items.length) return "";
+  const groups = [["emergency", "Emergency"], ["poisoning", "Poisoning"], ["psychedelic-support", "During or after a psychedelic experience"],
+    ["suicide-crisis", "Suicide and emotional crisis"], ["treatment-referral", "Finding treatment"]];
+  return `<section style="margin-top:28px"><h2>Directory</h2><p class="dim">Each entry was checked on the service's own site on the date shown under Source.</p>
+${groups.map(([id, t], i) => { const its = items.filter((it) => it.station === id); return its.length ? sec("dir-" + id, t, its.length, "", its.map(entryHtml).join(""), false) : ""; }).join("")}</section>`;
+})()}
 <p class="dim" style="margin-top:28px">These services are in the United States. Introspectra is not a crisis service and does not monitor this page.</p>`));
 
 // ---------------------------------------------------------------- Alliance
