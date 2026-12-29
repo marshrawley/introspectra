@@ -1,0 +1,501 @@
+{
+ "id": "mda",
+ "name": "MDA",
+ "aka": [
+  "3,4-Methylenedioxyamphetamine",
+  "Tenamfetamine"
+ ],
+ "status": "unreviewed",
+ "group": "empathogens",
+ "family": "Substituted amphetamine (phenethylamine family)",
+ "sections": {
+  "overview": [
+   {
+    "label": "Molecular formula",
+    "value": "C10H13NO2",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "C10H13NO2",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28."
+   },
+   {
+    "label": "SMILES",
+    "value": "CC(N)CC1=CC2=C(OCO2)C=C1",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "CC(N)CC1=CC2=C(OCO2)C=C1",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28. No RDKit consistency check was run (RDKit not installed in this session)."
+   },
+   {
+    "label": "InChIKey",
+    "value": "NGBBVGZWCFBOGO-UHFFFAOYSA-N",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "NGBBVGZWCFBOGO-UHFFFAOYSA-N",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical identity",
+    "value": "Recorded in DrugBank as Tenamfetamine, accession DB01509, small molecule, labelled Illicit and Investigational. Other names on the card: MDA, Methylenedioxyamphetamine, EA-1299 and SKF-5. The identifiers on this tab are DrugBank's.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "Tenamfetamine",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28. Groups, IUPAC name and monoisotopic weight were not shown to an anonymous reader. PubChem refuses automated fetch."
+   },
+   {
+    "label": "Molecular weight",
+    "value": "179.2157 g/mol (average)",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "179.2157",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28."
+   },
+   {
+    "label": "CAS number",
+    "value": "4764-17-4",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "4764-17-4",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28."
+   },
+   {
+    "label": "Identifiers in other databases",
+    "value": "PubChem 1614 · ChEBI 166520 · ChEMBL CHEMBL6731 · UNII XJZ28FJ27W",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01509, Tenamfetamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01509"
+    },
+    "source_quote": "XJZ28FJ27W",
+    "note": "Read from the public DrugBank card through the fetch tool. Fetched 2026-12-28. No KEGG identifier was shown on the card."
+   },
+   {
+    "label": "Structure diagram",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+   },
+   {
+    "label": "Mechanism of action",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No fetched source this run states MDA's receptor or transporter actions in humans or in human cells. Searched PubMed 2026-12-28: 'methylenedioxyamphetamine enantiomers serotonin release 5-HT2A agonist' (2 records, both about MDMA); 'MDA receptor binding monoamine transporter release 5-HT2A methylenedioxyamphetamine' (0). Baggott et al. 2019 (research section) describe its effects as sharing features with MDMA and with classical psychedelics, which is a description of effects, not of mechanism."
+   },
+   {
+    "label": "Metabolism",
+    "value": "Maurer et al. identified MDA's metabolites in human and rat urine and liver microsomes. They describe two overlapping routes: removal of the methylenedioxy ring followed by COMT methylation and/or conjugation, and side-chain breakdown with oxidation to benzoic acid derivatives conjugated with glycine. The ring-opening step was mainly catalysed by CYP2D6 or CYP3A4 (and the rat equivalents), but also by routes not involving CYP enzymes.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Maurer et al. 2000, Toxicol Lett",
+     "url": "https://doi.org/10.1016/s0378-4274(99)00207-6"
+    },
+    "source_quote": "Demethylenation was mainly catalyzed by CYP2D1/6 or CYP3A2/4",
+    "note": "From the PubMed abstract only; full text not read. PMID 10720722. The abstract pools human and rat findings and does not separate them for every step. Fetched 2026-12-28."
+   },
+   {
+    "label": "Pharmacokinetics in humans",
+    "value": "In the only controlled human pharmacokinetic study found, healthy volunteers given oral MDA reached a peak blood level (Cmax) of 229 µg/L (SD 39), with total exposure (AUC) of 3636 (SD 958). The metabolite HMA reached 92 µg/L (SD 61). The ratio of MDA to HMA varied considerably between people. The authors conclude that MDA's pharmacokinetics are similar to MDMA's, so its longer effects are probably due to how it acts rather than how long it stays in the body.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Baggott et al. 2019, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2019.1593560"
+    },
+    "source_quote": "for MDA were 229 ± 39 (mean ± SD) and 3636 ± 958",
+    "note": "From the PubMed abstract only; full text not read. PMID 30967099. The abstract gives units for both figures as µg/L; the AUC unit is likely µg·h/L but this was not confirmed from full text. The abstract states the number of volunteers nowhere; for the reviewing pharmacologist. Fetched 2026-12-28."
+   },
+   {
+    "label": "Relationship to MDMA",
+    "value": "MDA is also formed in the body from MDMA. Maurer et al. report the N-demethylation step that produces it was mainly catalysed by CYP1A2, and Hartman et al. measured MDA in the blood of 50 healthy adults after controlled oral MDMA.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Hartman et al. 2014, Anal Bioanal Chem",
+     "url": "https://doi.org/10.1007/s00216-013-7468-y"
+    },
+    "source_quote": "metabolites 4-hydroxy-3-methoxymethamphetamine (HMMA), 3,4-methylenedioxyamphetamine (MDA), and 4-hydroxy-3-methoxyamphetamine (HMA)",
+    "note": "From the PubMed abstract only; full text not read. PMID 24232751. The CYP1A2 statement is from Maurer et al. 2000 (PMID 10720722, abstract): \"N-demethylation was mainly catalyzed by CYP1A2\". Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first synthesis",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not sourced. A web search returned only encyclopaedia and enthusiast pages for the date and chemists of MDA's first synthesis; none was fetched or used. Searched PubMed: 'MDA 3,4-methylenedioxyamphetamine history' (23 records, first 10 screened)."
+   },
+   {
+    "label": "History · US military testing",
+    "value": "Passie and Benzenhöfer describe US Army testing of mescaline derivatives as possible truth drugs. In tests in 1952-53 with DMA, MDPEA and MDA given to patients at the New York State Psychiatric Institute, an unwitting patient died, and this was kept secret. Animal studies followed in 1953-54, after which MDA and related compounds were considered for further human testing.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Passie and Benzenhöfer 2018, Drug Test Anal",
+     "url": "https://doi.org/10.1002/dta.2292"
+    },
+    "source_quote": "an unwitting patient died in these tests, which was kept secret from the public",
+    "note": "From the PubMed abstract only; full text not read. PMID 28851034. The abstract does not say which compound the patient who died was given. Fetched 2026-12-28.",
+    "heading": "A secret death in a 1950s Army programme"
+   },
+   {
+    "label": "History · Shulgin and early clinical use",
+    "value": "Benzenhöfer and Passie report that in the 1960s the chemist Alexander Shulgin synthesised MDMA-related compounds including MDA. In 1967 Naranjo, Shulgin and Sargent published an evaluation of MDA as an adjunct to psychotherapy (research section).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Benzenhöfer and Passie 2010, Addiction",
+     "url": "https://doi.org/10.1111/j.1360-0443.2010.02948.x"
+    },
+    "source_quote": "In the 1960s Shulgin also synthesized MDMA-related compounds such as 3,4-methylenedioxyamphetamine (MDA)",
+    "note": "From the PubMed abstract only; full text not read. PMID 20653618. This does not say Shulgin was the first to make MDA. The 1967 paper is cited from its PubMed record (PMID 5631047), which has no abstract. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · scheduling and the move to MDMA",
+    "value": "Passie and Benzenhöfer report that MDA was scheduled under the Controlled Substances Act in 1970, and that MDMA was probably first made by underground chemists looking for a legal alternative to it.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Passie and Benzenhöfer 2016, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2015.1128580"
+    },
+    "source_quote": "MDA, which was scheduled under the Controlled Substances Act (CSA) in 1970",
+    "note": "From the PubMed abstract only; full text not read. PMID 26940772. Fetched 2026-12-28."
+   },
+   {
+    "label": "narrative review",
+    "value": "An exploration of the history and controversies surrounding MDMA and MDA",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Pentney 2001, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2001.10400568"
+    },
+    "kind": "citation",
+    "note": "PMID 11718314; abstract read. An advocacy-leaning review: the abstract argues the legal status of both drugs \"may be worth reconsidering\". Fetched 2026-12-28.",
+    "domain": "clinical"
+   }
+  ],
+  "nature": [
+   {
+    "label": "Occurrence in nature",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No fetched source this run states whether MDA occurs in nature or is purely synthetic. It is formed in the human body as a metabolite of MDMA (overview). No phytochemistry search was run. Taxonomy is not evidence of content."
+   }
+  ],
+  "lineage": [],
+  "research": [
+   {
+    "label": "Controlled trials in patients",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "None found. Searched PubMed 2026-12-28: '3,4-methylenedioxyamphetamine healthy volunteers' (102 records, first 15 screened: one MDA study, the rest MDMA or other drugs); 'methylenedioxyamphetamine man clinical 1970s OR MDA psychotherapy patients Yensen' (1); 'Naranjo C[Author] AND 1967' (3). The only patient study found is an uncontrolled 1976 pilot (below). ClinicalTrials.gov was not searched (refuses automated fetch)."
+   },
+   {
+    "label": "open-label pilot (uncontrolled)",
+    "value": "Ten outpatients described as neurotic (five men, five women) had psychotherapy over 2 to 6 months with two to four MDA sessions. The authors report the drug appeared well tolerated, with no serious side effects observed, and significant reductions in measures of depression, anxiety and obsessive-compulsive traits, with no patient worse at 6-month follow-up. There was no control group.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Yensen et al. 1976, J Nerv Ment Dis",
+     "url": "https://doi.org/10.1097/00005053-197610000-00002"
+    },
+    "source_quote": "Ten neurotic patients (five males and five females) were treated over a period",
+    "note": "From the PubMed abstract only; full text not read. PMID 972325. 1970s diagnostic language; small, unblinded, and the improvement may reflect the psychotherapy. Fetched 2026-12-28.",
+    "heading": "MDA-assisted psychotherapy with neurotic outpatients: a pilot study",
+    "domain": "clinical"
+   },
+   {
+    "label": "early clinical report",
+    "value": "Evaluation of 3,4-methylenedioxyamphetamine (MDA) as an adjunct to psychotherapy",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Naranjo, Shulgin and Sargent 1967, Med Pharmacol Exp Int J Exp Med",
+     "url": "https://doi.org/10.1159/000137100"
+    },
+    "kind": "citation",
+    "note": "PMID 5631047. No abstract in PubMed; title only. Design and sample not known. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "controlled · healthy volunteers",
+    "value": "In a double-blind, placebo-controlled, within-subjects study, oral racemic MDA was compared with the same group's earlier MDMA studies. MDA was well tolerated, raised heart rate, blood pressure, cortisol and prolactin to a similar degree as MDMA, and produced self-reported effects that shared features with both MDMA and classical psychedelics. Its effects lasted longer than MDMA's.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Baggott et al. 2019, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2019.1593560"
+    },
+    "source_quote": "MDA self-report effects shared features with MDMA as well as with classical psychedelics",
+    "note": "From the PubMed abstract only; full text not read. PMID 30967099. The abstract does not give the number of participants. The authors call MDA \"poorly studied\". Not a treatment trial. Fetched 2026-12-28.",
+    "heading": "Effects of the Psychedelic Amphetamine MDA in Healthy Volunteers",
+    "domain": "clinical"
+   }
+  ],
+  "safety": [
+   {
+    "label": "Medication interactions",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+   },
+   {
+    "label": "Heart rate and blood pressure",
+    "value": "In the controlled healthy-volunteer study, MDA produced robust rises in heart rate and blood pressure, similar to MDMA.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Baggott et al. 2019, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2019.1593560"
+    },
+    "source_quote": "MDA induced robust increases in heart rate and blood pressure",
+    "note": "From the PubMed abstract only; full text not read. PMID 30967099. Fetched 2026-12-28."
+   },
+   {
+    "label": "Fatal case · 1979",
+    "value": "Poklis et al. report the death of a 24-year-old man 4 hours after the last of a divided dose of 850 mg of MDA taken within 2 hours 15 minutes. Before death he showed profuse sweating, violent and irrational behaviour and compulsive behaviour, resembling amphetamine poisoning. Methaqualone may have contributed, but the authors judged MDA alone sufficient. He and others present believed the powder was a different mixture.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Poklis et al. 1979, J Forensic Sci",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/512617/"
+    },
+    "source_quote": "a divided dose of 850 mg of MDA ingested within 2 h and 15 min",
+    "note": "From the PubMed abstract only; full text not read. PMID 512617; no DOI in the PubMed record. A single case. The amount is what this person took, not a threshold. For the reviewing pharmacologist: confirm the figure belongs on the public page. Fetched 2026-12-28.",
+    "heading": "Fatal poisonings"
+   },
+   {
+    "label": "Fatal case · 1979, second report",
+    "value": "Lukaszewski reports a death of a 35-year-old man in which MDA was indicated, with blood, tissue and urine levels within the range of previously reported fatal MDA levels.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Lukaszewski 1979, Clin Toxicol",
+     "url": "https://doi.org/10.3109/15563657908989894"
+    },
+    "source_quote": "MDA was indicated in the death of a 35-year-old male.",
+    "note": "From the PubMed abstract only; full text not read. PMID 540488. Levels not given in the abstract. Fetched 2026-12-28."
+   },
+   {
+    "label": "Toxicity compared with MDMA · animal data",
+    "value": "Reviewing animal data, Davis et al. found MDMA either equally toxic or slightly to moderately less toxic than MDA. They cite dog data showing that acute MDA overdose caused severe hyperthermia, lactic acidosis, high blood pressure and fast heart rate.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Davis et al. 1987, Alcohol Drug Res",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/2881551/"
+    },
+    "source_quote": "MDMA was either equally toxic or slightly to moderately less toxic than its",
+    "note": "From the PubMed abstract only; full text not read. PMID 2881551; no DOI in the PubMed record. Animal LD50 data; the abstract's antidote finding in dogs is not entered (treatment claim, for the reviewing pharmacologist). Fetched 2026-12-28."
+   },
+   {
+    "label": "Hyperthermia · primate study",
+    "value": "In six male rhesus monkeys given MDMA, MDA or methamphetamine by injection, all three raised body temperature. Higher MDA doses disrupted normal night-time cooling for as long as 18 hours, which MDMA did not.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Crean et al. 2006, Neuroscience",
+     "url": "https://doi.org/10.1016/j.neuroscience.2006.06.033"
+    },
+    "source_quote": "All three amphetamines significantly elevated temperature",
+    "note": "From the PubMed abstract only; full text not read. PMID 16876329 (PMC1853374). Animal data; intramuscular route. Fetched 2026-12-28."
+   },
+   {
+    "label": "Serotonin neurotoxicity · animal data",
+    "value": "Ricaurte et al. reported that MDA caused selective, long-lasting loss of serotonin and serotonin uptake sites in rat brain, with signs of serotonin nerve terminal degeneration, and raised the question whether this could happen in humans.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ricaurte et al. 1985, Science",
+     "url": "https://doi.org/10.1126/science.4023719"
+    },
+    "source_quote": "MDA has toxic activity for serotonin neurons in rats",
+    "note": "From the PubMed abstract only; full text not read. PMID 4023719. Rat data; no human finding. Fetched 2026-12-28.",
+    "heading": "Brain serotonin damage in animals"
+   },
+   {
+    "label": "Serotonin neurotoxicity · role of metabolites",
+    "value": "Monks et al. describe MDA and MDMA as primarily serotonergic neurotoxicants in animals and report that thioether metabolites shared by both drugs reproduced serotonin depletion and glial activation when injected into rat brain, while the parent drugs injected directly into brain did not.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Monks et al. 2004, Ther Drug Monit",
+     "url": "https://doi.org/10.1097/00007691-200404000-00008"
+    },
+    "source_quote": "MDA and MDMA are primarily serotonergic neurotoxicants.",
+    "note": "From the PubMed abstract only; full text not read. PMID 15228153. Rat data. Fetched 2026-12-28."
+   },
+   {
+    "label": "Human data on long-term effects",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No study of long-term effects of MDA itself in humans was found. Human neurotoxicity work concerns MDMA users (see the MDMA entry), who are also exposed to MDA as a metabolite."
+   }
+  ],
+  "dose": [
+   {
+    "label": "Dose amounts outside research",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+   },
+   {
+    "label": "Trial dose · healthy volunteers",
+    "value": "Oral racemic MDA at 1.4 mg/kg body weight, once, against placebo, in a double-blind laboratory study in healthy volunteers. The comparison MDMA dose in the group's earlier studies was 1.5 mg/kg.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Baggott et al. 2019, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2019.1593560"
+    },
+    "source_quote": "1.4 mg/kg oral racemic MDA",
+    "note": "From the PubMed abstract only; full text not read. PMID 30967099. Record of what the study did, not guidance. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · 1976 psychotherapy pilot",
+    "value": "First dose 75 mg of MDA for every patient; later doses were allowed to range up to 200 mg, with two to four sessions per patient, in outpatient psychotherapy.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Yensen et al. 1976, J Nerv Ment Dis",
+     "url": "https://doi.org/10.1097/00005053-197610000-00002"
+    },
+    "source_quote": "All patients received an initial dose of 75 mg of MDA",
+    "note": "From the PubMed abstract only; full text not read. PMID 972325. Uncontrolled 1970s study; record of what was done, not guidance. Fetched 2026-12-28."
+   },
+   {
+    "label": "Duration of effects · healthy volunteers",
+    "value": "Self-reported MDA effects were still raised at 8 hours after an oral dose, while MDMA effects in the comparison studies had resolved by 6 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Baggott et al. 2019, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2019.1593560"
+    },
+    "source_quote": "MDA effects remaining elevated at 8 h while MDMA effects resolved by 6 h",
+    "note": "From the PubMed abstract only; full text not read. PMID 30967099. Fetched 2026-12-28."
+   },
+   {
+    "label": "Duration of sessions · 1976 pilot",
+    "value": "MDA drug sessions lasted a mean of 8 hours (range 6 to 14 hours).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Yensen et al. 1976, J Nerv Ment Dis",
+     "url": "https://doi.org/10.1097/00005053-197610000-00002"
+    },
+    "source_quote": "The mean duration of the drug sessions was 8 hours (range, 6 to 14 hours).",
+    "note": "From the PubMed abstract only; full text not read. PMID 972325. Session length, not a measured drug-effect duration. Fetched 2026-12-28."
+   },
+   {
+    "label": "Onset and time to peak",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not stated in the Baggott et al. 2019 abstract; full text not read (not in PMC)."
+   },
+   {
+    "label": "Elimination half-life",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No human half-life for MDA was found in the abstracts read. Baggott et al. 2019 report Cmax and AUC only (overview). Maurer et al. 2000 say toxicokinetic parameters are reviewed in the paper, but the abstract gives none."
+   }
+  ],
+  "legal": [
+   {
+    "label": "United States, federal · statute",
+    "value": "3,4-methylenedioxy amphetamine (MDA) is listed in Schedule I of the federal Controlled Substances Act, at 21 U.S.C. 812, Schedule I, paragraph (c) (hallucinogenic substances), item (1). Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 U.S.C. 812, United States Code Online (Office of the Law Revision Counsel)",
+     "url": "https://uscode.house.gov/us/usc/t21/s812/"
+    },
+    "source_quote": "3,4-methylenedioxy amphetamine.",
+    "note": "Read through the fetch tool from a stored copy retrieved 2026-12-27, current through Public Law 119-162 (December 17, 2026), except for Public Law 119-155. Neighbouring items: (2) 5-methoxy-3,4-methylenedioxy amphetamine, (3) 3,4,5-trimethoxy amphetamine. Fetched 2026-12-28.",
+    "heading": "Schedule I"
+   },
+   {
+    "label": "United States, federal · regulation",
+    "value": "The DEA regulation listing Schedule I substances, 21 CFR 1308.11, places 3,4-methylenedioxy amphetamine at paragraph (d)(10), hallucinogenic substances, controlled substance code 7400. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+    },
+    "source_quote": "3,4-methylenedioxy amphetamine | 7400",
+    "note": "Read verbatim from the eCFR part page through the fetch tool (stored copy retrieved 2026-10-26), row \"(10) 3,4-methylenedioxy amphetamine | 7400\". Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, federal · history",
+    "value": "Passie and Benzenhöfer report MDA was scheduled under the Controlled Substances Act in 1970. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Passie and Benzenhöfer 2016, J Psychoactive Drugs",
+     "url": "https://doi.org/10.1080/02791072.2015.1128580"
+    },
+    "source_quote": "MDA, which was scheduled under the Controlled Substances Act (CSA) in 1970",
+    "note": "From the PubMed abstract only; full text not read. PMID 26940772. A history paper, not the statute's enactment record; for Sean McAllister if the date is to be shown as a legal fact. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, other states",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12."
+   },
+   {
+    "label": "Rest of the world",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12."
+   }
+  ],
+  "practice": [
+   {
+    "label": "What is specific to MDA",
+    "value": null,
+    "tier": "practice",
+    "status": "pending",
+    "note": "Practice draft to follow."
+   }
+  ]
+ }
+}

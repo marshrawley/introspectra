@@ -1,0 +1,33 @@
+{
+ "note": "Plain-language summaries. Every sentence restates entries it refs; nothing new.",
+ "molecules": {
+  "harmaline": {
+   "status": "draft",
+   "one_line": "An alkaloid in Syrian rue seeds and the ayahuasca vine; lab studies show it blocks MAO-A, an enzyme that breaks down serotonin.",
+   "layers": [
+    {"key": "what-it-is", "title": "What it is",
+     "text": "Harmaline is a beta-carboline, a kind of plant alkaloid. In lab tests it strongly and reversibly blocks MAO-A, an enzyme that breaks down serotonin and similar molecules, while doing little to MAO-B. Researchers proposed that this is how the ayahuasca vine lets DMT work when it is swallowed.",
+     "refs": ["harmaline/overview[6]", "harmaline/overview[9]", "harmaline/overview[10]", "harmaline/overview[14]"]},
+    {"key": "where-it-comes-from", "title": "Where it comes from",
+     "text": "Syrian rue (Peganum harmala) seeds are rich in it: one study measured 5.6% of the dry seed weight. The ayahuasca vine has much less, about 0.451 mg per gram on average across 159 samples. Brewing ayahuasca seems to turn some harmine into harmaline.",
+     "refs": ["harmaline/nature[0]", "harmaline/nature[1]", "harmaline/nature[3]"]},
+    {"key": "what-research-says", "title": "What the research says",
+     "text": "Researchers have mostly studied harmaline in people as one part of ayahuasca. A randomised trial of ayahuasca in 29 patients with hard-to-treat depression found better results than placebo, but the brew held several alkaloids, so the result cannot be credited to harmaline.",
+     "refs": ["harmaline/research[1]", "harmaline/research[2]"]},
+    {"key": "risks", "title": "What to watch for",
+     "text": "A poison centre in Morocco reviewed 200 poisonings with Syrian rue; 7 people died among 114 cases with a known outcome. Reported effects include hallucinations, trouble walking, vomiting, confusion and agitation. Severe cases in pregnant women involved kidney failure needing dialysis. These were poisonings with the whole plant, not pure harmaline.",
+     "refs": ["harmaline/safety[0]", "harmaline/safety[1]", "harmaline/safety[2]", "harmaline/safety[3]"]},
+    {"key": "history", "title": "Where it entered the story",
+     "text": "Harmaline was first isolated from Syrian rue by Göbel. In 1984, McKenna and colleagues tested the idea that the ayahuasca vine's alkaloids protect DMT from being broken down. In 1996, researchers first measured these alkaloids in people's blood after ritual ayahuasca.",
+     "refs": ["harmaline/overview[13]", "harmaline/overview[14]", "harmaline/overview[15]"]}
+   ],
+   "evidence": [
+    {"question": "Does it help with depression?",
+     "answer": "There is no trial of harmaline on its own. One randomised trial of ayahuasca, which contains some harmaline, found that 64% of patients responded by day 7, against 27% with placebo. Harmaline was a small part of the brew, so the effect cannot be credited to it.",
+     "strength": "none",
+     "basis": "No trial of harmaline alone; one randomised ayahuasca trial of 29 patients",
+     "refs": ["harmaline/research[1]"]}
+   ]
+  }
+ }
+}

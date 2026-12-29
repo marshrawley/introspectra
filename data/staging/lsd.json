@@ -1,0 +1,693 @@
+{
+  "id": "lsd",
+  "name": "LSD",
+  "aka": [
+    "Lysergic acid diethylamide",
+    "Lysergide",
+    "LSD-25"
+  ],
+  "status": "unreviewed",
+  "group": "lysergamides",
+  "family": "Lysergamide",
+  "sections": {
+    "overview": [
+      {
+        "label": "Molecular formula",
+        "value": "C20H25N3O",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "C20H25N3O",
+        "note": "Fetched 2026-12-28."
+      },
+      {
+        "label": "SMILES",
+        "value": "[H][C@@]12CC3=CNC4=CC=CC(=C34)C1=C[C@H](CN2C)C(=O)N(CC)CC",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "[H][C@@]12CC3=CNC4=CC=CC(=C34)C1=C[C@H](CN2C)C(=O)N(CC)CC",
+        "note": "Fetched 2026-12-28. Not checked against the InChIKey with RDKit in this session (RDKit not installed)."
+      },
+      {
+        "label": "InChIKey",
+        "value": "VAYOSLLFUXYJDT-RDTXWAMCSA-N",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "VAYOSLLFUXYJDT-RDTXWAMCSA-N",
+        "note": "Fetched 2026-12-28."
+      },
+      {
+        "label": "Chemical identity",
+        "value": "Recorded in DrugBank as Lysergic acid diethylamide, accession DB04829, small molecule, tagged Illicit and Investigational. Other names on the card: D-lysergic acid diethylamide, LSD 25, LSD-25, Lysergide and N,N-diethyllysergamide. The identifiers on this tab are DrugBank's.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "LSD-25; Lysergide",
+        "note": "DrugBank's public card showed no IUPAC name or monoisotopic weight to an anonymous reader; the full card needs an account. PubChem refuses automated fetch. Fetched 2026-12-28."
+      },
+      {
+        "label": "Molecular weight",
+        "value": "323.432 g/mol (average)",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "323.432 g/mol (avg)",
+        "note": "Monoisotopic weight not shown on the public card. Fetched 2026-12-28."
+      },
+      {
+        "label": "CAS number",
+        "value": "50-37-3",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "50-37-3",
+        "note": "Fetched 2026-12-28."
+      },
+      {
+        "label": "Identifiers in other databases",
+        "value": "PubChem 5761 · ChEBI 6605 · ChEMBL CHEMBL263881 · KEGG C07542 · UNII 8NA5SWF92O",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB04829, Lysergic acid diethylamide (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB04829"
+        },
+        "source_quote": "8NA5SWF92O",
+        "note": "DrugBank's cross-references as printed. None was confirmed at the target database; treat the PubChem number as unconfirmed. No ChemSpider ID shown. Fetched 2026-12-28."
+      },
+      {
+        "label": "Structure diagram",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+      },
+      {
+        "label": "How it acts · blocking the 5-HT2A receptor",
+        "value": "In 16 healthy subjects, the 5-HT2A receptor blocker ketanserin (40 mg), given 1 hour before 200 µg of LSD, effectively prevented the response to LSD. The authors conclude that the full psychedelic effects of LSD are primarily mediated by activation of the serotonin 5-HT2A receptor.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2021, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-020-00883-6"
+        },
+        "source_quote": "Ketanserin effectively prevented the response to 200 µg LSD.",
+        "note": "Human randomised crossover study, n = 16. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC8027607 exists; not read. Recorded as evidence of mechanism, not as advice about combining drugs; interactions are held for backlog unit 4."
+      },
+      {
+        "label": "How it acts · reversing the response",
+        "value": "In 24 healthy participants, ketanserin (40 mg by mouth) given 1 hour after 100 µg of LSD reversed the acute response. The subjective effects lasted 3.5 hours instead of 8.5 hours with placebo. Ketanserin did not change LSD's blood levels. The authors read this as support for the view that LSD acts only while it occupies 5-HT2A receptors.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Becker et al. 2023, International Journal of Neuropsychopharmacology",
+          "url": "https://doi.org/10.1093/ijnp/pyac075"
+        },
+        "source_quote": "significantly reducing the duration of subjective effects from 8.5 hours with placebo to 3.5 hours",
+        "note": "Human randomised crossover study, n = 24. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC9926053 exists; not read. Recorded as evidence of mechanism. The authors describe ketanserin as a planned or rescue option in research and LSD-assisted therapy; Introspectra does not restate that as advice. Interactions are held for backlog unit 4."
+      },
+      {
+        "label": "Absorption · how much of a swallowed dose reaches the blood",
+        "value": "In a five-period crossover study in 20 healthy participants, the absolute oral bioavailability of LSD was 80%, similar for every formulation tested. Oral LSD base and LSD tartrate were bioequivalent.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Arikci et al. 2025, Clinical Pharmacology & Therapeutics",
+          "url": "https://doi.org/10.1002/cpt.3726"
+        },
+        "source_quote": "The absolute bioavailability of oral LSD was 80% and similar for all tested formulations.",
+        "note": "Human data. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC12355019 exists; not read."
+      },
+      {
+        "label": "Metabolism and elimination",
+        "value": "In 28 healthy participants given 85 or 170 µg by mouth, only 1% of the dose was recovered unchanged in urine within the first 24 hours, and 16% as the metabolite 2-oxo-3-hydroxy-LSD. Urinary recovery was proportional to dose. The authors describe LSD as extensively metabolised, with first-order elimination.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2024, British Journal of Clinical Pharmacology",
+          "url": "https://doi.org/10.1111/bcp.15887"
+        },
+        "source_quote": "1% of the administered dose was recovered from urine unchanged within the first 24 h",
+        "note": "Human data. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Genetics · CYP2D6",
+        "value": "In a pooled analysis of 81 healthy subjects from four placebo-controlled studies, people with no functional CYP2D6 enzyme (poor metabolisers) had longer LSD half-lives and about 75% higher blood exposure to LSD and its main metabolite than people with a functional enzyme. They also had stronger alterations of mind and longer-lasting effects. Other CYP enzymes tested showed no effect.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Vizeli et al. 2021, Scientific Reports",
+          "url": "https://doi.org/10.1038/s41598-021-90343-y"
+        },
+        "source_quote": "approximately 75% higher parent drug and main metabolite 2-oxo-3-hydroxy LSD area-under-the-curve",
+        "note": "Human pharmacogenetic data. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC8149637 exists; not read. The authors say pharmacogenetic testing before LSD-assisted therapy needs further study; Introspectra does not restate that as advice."
+      },
+      {
+        "label": "History · first synthesis",
+        "value": "Albert Hofmann, a chemist employed by Sandoz Laboratories, first made the compound as a derivative of ergot in November 1938, according to a history of the discovery published in Origins.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Breen 2013, Origins (Ohio State University and Miami University)",
+          "url": "https://origins.osu.edu/milestones/april-2013-albert-hofmann-discovers-lsd"
+        },
+        "heading": "Hofmann at Sandoz",
+        "source_quote": "he first created a derivative of ergot",
+        "note": "Read through the fetch tool on 2026-12-28; the tool would not reproduce whole paragraphs, only short exact phrases, which are stored in the research folder. A history-of-science magazine article, not a primary archive. The month and year (November 1938) and the employer are from the same fetch; the exact words returned for the employer were \"manufactured by Sandoz Laboratories, Albert Hofmann’s employer\" (a photo caption). The date itself was not returned as an exact phrase; a reviewer should confirm it on the page. Hofmann's own account (Hofmann 1970, Agents and Actions, doi 10.1007/BF01982402) is indexed in PubMed with no abstract and was not read."
+      },
+      {
+        "label": "History · discovery of its effects",
+        "value": "Nichols describes the discovery of LSD's psychoactive effects in 1943 as accidental. Sandoz then supplied LSD as an experimental drug that might help psychotherapy or give psychiatrists insight into their patients. Origins dates Hofmann's deliberate self-experiment to April 19, 1943.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nichols 2018, ACS Chemical Neuroscience",
+          "url": "https://doi.org/10.1021/acschemneuro.8b00043"
+        },
+        "source_quote": "Following the accidental discovery of its potent psychoactive effects in 1943",
+        "note": "From the PubMed abstract (PMID 29461039); pubs.acs.org is a refused host, so the full text was not attempted. fetched 2026-12-28. The April 19, 1943 date is from Origins (Breen 2013), exact phrase \"on April 19, 1943, the chemist decided to administer\"."
+      },
+      {
+        "label": "History · research halted",
+        "value": "Nichols writes that clinical research with LSD ended by about 1970, when it was placed in Schedule 1 of the US Controlled Substances Act of 1970 after its recreational use grew. A review of LSD research for alcoholism (Mangini 1998) describes that research being abandoned after twenty-five years because of flawed methods, uneven results and social disapproval.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nichols 2018, ACS Chemical Neuroscience",
+          "url": "https://doi.org/10.1021/acschemneuro.8b00043"
+        },
+        "source_quote": "clinical research with LSD ended by about 1970",
+        "note": "From the PubMed abstract (PMID 29461039). fetched 2026-12-28. Mangini 1998 (J Psychoactive Drugs 30(4):381-418, doi 10.1080/02791072.1998.10399714), PubMed abstract: \"After twenty-five years of study, a combination of flawed methodology, uneven results and social reprehension\". Current legal status is on the Legal tab, not here."
+      },
+      {
+        "label": "History · research resumes",
+        "value": "Writing in 2015, a research group at University Hospital Basel stated that there had been no research with LSD in humans for more than 40 years, and reported a new placebo-controlled study in 16 healthy subjects.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Schmid et al. 2015, Biological Psychiatry",
+          "url": "https://doi.org/10.1016/j.biopsych.2014.11.015"
+        },
+        "source_quote": "After no research in humans for >40 years, there is renewed interest",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Affiliation (University Hospital Basel) from the first author's affiliation in the PubMed record."
+      },
+      {
+        "label": "narrative review",
+        "value": "Dark Classics in Chemical Neuroscience: Lysergic Acid Diethylamide (LSD).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nichols 2018, ACS Chemical Neuroscience",
+          "url": "https://doi.org/10.1021/acschemneuro.8b00043"
+        },
+        "kind": "citation",
+        "domain": "mechanism"
+      },
+      {
+        "label": "comparative review",
+        "value": "Serotonergic Psychedelics: A Comparative Review of Efficacy, Safety, Pharmacokinetics, and Binding Profile.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2024, Biological Psychiatry: Cognitive Neuroscience and Neuroimaging",
+          "url": "https://doi.org/10.1016/j.bpsc.2024.01.007"
+        },
+        "kind": "citation",
+        "domain": "mechanism",
+        "note": "PMID 38301886; title from the PubMed record, 2026-12-28."
+      }
+    ],
+    "nature": [
+      {
+        "label": "Occurrence in nature",
+        "value": "Made in a laboratory. The history of its discovery describes Hofmann creating it as a derivative of ergot, a fungal product.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Breen 2013, Origins (Ohio State University and Miami University)",
+          "url": "https://origins.osu.edu/milestones/april-2013-albert-hofmann-discovers-lsd"
+        },
+        "source_quote": "he first created a derivative of ergot",
+        "note": "Read through the fetch tool on 2026-12-28; the tool would not reproduce whole paragraphs, only short exact phrases, which are stored in the research folder. A history-of-science magazine article, not a primary archive. No fetched source states in its own words that LSD itself is absent from nature, so this card records only that it was made, and from what. Ergot is the starting point, not evidence that LSD occurs in the fungus. Tasker et al. 2021 (Alkaloids Chem Biol 85:1-112, PubMed abstract) describe natural ergot alkaloids and 'unnatural analogs' that were synthesized, without classifying LSD in the sentence read."
+      }
+    ],
+    "lineage": [],
+    "research": [
+      {
+        "label": "randomized controlled, phase 2b",
+        "value": "In 198 adults with moderate to severe generalised anxiety disorder at 22 US outpatient sites, a single dose of MM120 (lysergide) at 100 µg or 200 µg reduced anxiety scores at 4 weeks more than placebo: by 5.0 and 6.0 points more on the HAM-A scale. The 25 µg and 50 µg doses did not differ significantly from placebo.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Robison et al. 2025, JAMA",
+          "url": "https://doi.org/10.1001/jama.2025.13481"
+        },
+        "heading": "Single Treatment With MM120 (Lysergide) in Generalized Anxiety Disorder",
+        "source_quote": "statistically significant for the 100-µg and the 200-µg dose groups vs placebo",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC12412041 exists; not read. Industry-sponsored phase 2b (MM120). Registered NCT05407064. Raters were independent and blinded; the abstract does not report how well participants' blinding held given the visual effects reported on the Risk tab."
+      },
+      {
+        "label": "randomized controlled, phase 2",
+        "value": "In 42 patients with anxiety, with or without a life-threatening illness, two sessions of oral LSD 200 µg reduced anxiety scores (STAI-Global) more than placebo up to 16 weeks after treatment; the between-group difference was 16.2 points. Depression ratings also fell. Transient, mild acute side effects were reported by 8 patients (19%), and one treatment-related serious adverse event (acute transient anxiety) occurred.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2023, Biological Psychiatry",
+          "url": "https://doi.org/10.1016/j.biopsych.2022.08.025"
+        },
+        "heading": "LSD-assisted therapy in anxiety with and without life-threatening illness",
+        "source_quote": "LSD treatment resulted in significant reductions of State-Trait Anxiety Inventory-Global scores up to 16 weeks",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Crossover design; the authors present mainly first-period results because of carryover effects."
+      },
+      {
+        "label": "open-label follow-up",
+        "value": "Of the same anxiety trial, 39 participants were followed up about a year after the study ended. They reported anxiety scores still lower than at baseline, and lower depression scores. This follow-up had no control group.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2024, British Journal of Psychiatry",
+          "url": "https://doi.org/10.1192/bjp.2024.99"
+        },
+        "heading": "LSD-assisted therapy in patients with anxiety: 12-month follow-up",
+        "source_quote": "Participants reported a sustained reduction of STAI-G scores compared with baseline",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC11536188 exists; not read. Open-label, self-report."
+      },
+      {
+        "label": "randomized controlled, pilot",
+        "value": "In 12 patients with anxiety linked to life-threatening disease, two LSD-assisted psychotherapy sessions at 200 µg (8 patients) were compared with 20 µg as an active placebo (4 patients). State anxiety fell at 2 months, and no treatment-related serious adverse events were reported.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Gasser et al. 2014, Journal of Nervous and Mental Disease",
+          "url": "https://doi.org/10.1097/NMD.0000000000000113"
+        },
+        "heading": "LSD-assisted psychotherapy for anxiety with life-threatening diseases",
+        "source_quote": "state anxiety was significantly reduced (p = 0.021) with an effect size of 1.2",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC4086777 exists; not read. Very small pilot."
+      },
+      {
+        "label": "randomized controlled, low-dose comparator",
+        "value": "In 61 patients with moderate to severe major depression, two sessions of LSD at 100 µg then 200 µg were compared with 25 µg twice, alongside supportive psychotherapy. Two weeks after the second session, clinician-rated depression fell more in the higher-dose group (a 9.2-point difference). The self-rated difference (7.9 points) was not statistically significant, and the clinician-rated result lost significance after adjusting for baseline scores. The authors call the study exploratory.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Müller et al. 2025, Med",
+          "url": "https://doi.org/10.1016/j.medj.2025.100725"
+        },
+        "heading": "Low- versus high-dose LSD-assisted therapy in major depression",
+        "source_quote": "significance was not reached after adjusting for baseline depression scores (p = 0.086)",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Mixed result entered as such."
+      },
+      {
+        "label": "randomized controlled, phase 2a (negative result)",
+        "value": "In 53 adults with ADHD, LSD 20 µg twice a week for 6 weeks did not reduce ADHD symptoms more than placebo. Symptom scores improved by 7.1 points with LSD and 8.9 points with placebo. The authors report the low doses were safe in an outpatient setting.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Mueller et al. 2025, JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2025.0044"
+        },
+        "heading": "Repeated low-dose LSD for ADHD in adults",
+        "source_quote": "it was not more efficacious than placebo in reducing ADHD symptoms",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC11923771 exists; not read. A negative result is a finding."
+      },
+      {
+        "label": "meta-analysis of older randomized trials",
+        "value": "Pooling six randomised trials with 536 participants, all from the earlier era of LSD research, the authors found that a single dose of LSD within alcoholism treatment programmes was associated with less alcohol misuse (odds ratio 1.96).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Krebs and Johansen 2012, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/0269881112439253"
+        },
+        "heading": "LSD for alcoholism: meta-analysis of randomized controlled trials",
+        "source_quote": "We identified six eligible trials, including 536 participants.",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Author line (Krebs, Johansen) from the PubMed record. Risk of bias is discussed in the paper but not in the abstract."
+      },
+      {
+        "label": "randomized controlled, healthy volunteers",
+        "value": "In 16 healthy subjects given 25, 50, 100 and 200 µg, effects rose with dose from 25 µg. Pleasant effects reached a ceiling at 100 µg, while ego dissolution and anxiety rose further at 200 µg.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2021, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-020-00883-6"
+        },
+        "heading": "Acute dose-dependent effects of LSD in healthy subjects",
+        "source_quote": "A ceiling effect was observed for good drug effects at 100 µg.",
+        "domain": "clinical",
+        "note": "Healthy subjects, not a treatment trial. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "randomized controlled, healthy volunteers",
+        "value": "In 28 healthy subjects, LSD 100 µg and 200 µg and psilocybin 30 mg produced comparable subjective effects; LSD lasted clearly longer. The authors conclude differences between the two are dose-dependent rather than substance-dependent, though they raised heart rate and blood pressure differently.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2022, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-022-01297-2"
+        },
+        "heading": "LSD compared directly with psilocybin",
+        "source_quote": "100 and 200 µg LSD and 30 mg psilocybin produced comparable subjective effects",
+        "domain": "clinical",
+        "note": "Healthy subjects. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC9018810 exists; not read."
+      },
+      {
+        "label": "randomized controlled, healthy volunteers",
+        "value": "In 16 healthy subjects given 200 µg, effects lasted 12 hours and included visual hallucinations and increased well-being and closeness to others. LSD raised blood pressure, heart rate, body temperature and pupil size. The authors conclude it can be used safely in a controlled clinical setting but produces significant sympathomimetic (fight-or-flight) stimulation.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Schmid et al. 2015, Biological Psychiatry",
+          "url": "https://doi.org/10.1016/j.biopsych.2014.11.015"
+        },
+        "heading": "Acute effects of LSD in healthy subjects",
+        "source_quote": "LSD can be used safely, but it produces significant sympathomimetic stimulation",
+        "domain": "clinical",
+        "note": "Healthy subjects. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "randomized controlled, healthy older volunteers",
+        "value": "In 48 healthy older volunteers (mean age 62.9), repeated low doses of 5, 10 or 20 µg every 4 days were well tolerated, with adverse events no more frequent than placebo and no impairment of cognition, balance or proprioception.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Family et al. 2020, Psychopharmacology",
+          "url": "https://doi.org/10.1007/s00213-019-05417-7"
+        },
+        "heading": "Low-dose LSD in healthy older volunteers",
+        "source_quote": "the frequency of adverse events was no higher than for placebo",
+        "domain": "clinical",
+        "note": "Healthy volunteers; phase 1. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC7036065 exists; not read."
+      },
+      {
+        "label": "randomized controlled, healthy volunteers",
+        "value": "Comparative acute effects of mescaline, lysergic acid diethylamide, and psilocybin in a randomized, double-blind, placebo-controlled cross-over study in healthy participants",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ley et al. 2023, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-023-01607-2"
+        },
+        "kind": "citation",
+        "domain": "clinical",
+        "note": "Healthy participants, n = 32. Title from the PubMed record (PMID 37231080), fetched 2026-12-28. Not a treatment trial."
+      }
+    ],
+    "safety": [
+      {
+        "label": "Body effects in a large pooled sample",
+        "value": "Across four placebo-controlled studies (83 healthy subjects, 131 single doses of 25 to 200 µg), body effects rose with dose. A heart rate above 100 beats per minute occurred in 0%, 6%, 20% and 25% at 25, 50, 100 and 200 µg; body temperature above 38 °C in 0%, 11%, 7% and 34%. No one had systolic blood pressure above 180. Kidney and liver tests were unchanged. Six subjects reported brief flashback phenomena.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2022, Psychopharmacology",
+          "url": "https://doi.org/10.1007/s00213-021-05978-6"
+        },
+        "source_quote": "Peak heart rate > 100 beats/min was observed in 0%, 6%, 20%, and 25%",
+        "note": "Screened healthy subjects in a research setting. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC9166834 exists; not read. The authors conclude single doses were safe in that setting; that conclusion does not extend to unscreened people or uncontrolled settings."
+      },
+      {
+        "label": "Side effects in a patient trial",
+        "value": "In the 198-patient anxiety trial, visual perceptual changes were the most common side effect: in 46.2% at 25 µg, 75.0% at 50 µg, 92.5% at 100 µg and 100% at 200 µg, against 10.3% on placebo. Nausea occurred in 60.0% at 200 µg against 7.7% on placebo.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Robison et al. 2025, JAMA",
+          "url": "https://doi.org/10.1001/jama.2025.13481"
+        },
+        "source_quote": "which occurred in 46.2% of participants who received 25 µg of MM120",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Adverse events across modern research",
+        "value": "A systematic review and meta-analysis of 214 studies of classic psychedelics (LSD, psilocybin, DMT, 5-MeO-DMT) given in clinical or research settings found serious adverse events in no healthy participants and in about 4% of participants with existing neuropsychiatric disorders, including worsening depression, suicidal behaviour, psychosis and convulsive episodes. In contemporary research there were no reported suicides, persistent psychotic disorders or persisting perception disorders after high doses. Only 16 of 68 recent studies described systematic adverse-event assessment.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Hinkle et al. 2024, JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2024.2546"
+        },
+        "source_quote": "SAEs were reported for no healthy participants and for approximately 4% of participants",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC11375525 exists; not read. Research participants are screened; the authors note certain catastrophic events reported outside research had not been seen in trials."
+      },
+      {
+        "label": "Hallucinogen persisting perception disorder (HPPD)",
+        "value": "A review of 20 studies from 1955 to 2001 concluded that HPPD, lasting visual disturbances after hallucinogen use, appears to be a genuine but uncommon disorder that can persist for months or years. It was reported most often after illicit LSD use, less often after LSD in research or treatment. The authors call current knowledge very limited.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Halpern and Pope 2003, Drug and Alcohol Dependence",
+          "url": "https://doi.org/10.1016/s0376-8716(02)00306-x"
+        },
+        "source_quote": "HPPD appears to be a genuine but uncommon disorder",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Author line (Halpern, Pope) from the PubMed record. No randomised treatment trials existed at the time of the review."
+      },
+      {
+        "label": "Deaths attributed to LSD",
+        "value": "Nichols and Grob examined five sudden deaths that had been attributed to 'LSD toxicity'. They report that two followed massive overdoses, two followed restraint by police in a hogtied position after agitation, and one involved extreme hyperthermia that they consider likely caused by a different drug sold as LSD, such as 25I-NBOMe. They also note that psychological disturbance from LSD has rarely been associated with accidental deaths and suicide.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nichols and Grob 2018, Forensic Science International",
+          "url": "https://doi.org/10.1016/j.forsciint.2018.01.006"
+        },
+        "source_quote": "two of these fatalities were associated with ingestion of massive overdoses",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. The authors' interpretation of the cases, not new data. Author line (Nichols, Grob) from the PubMed record."
+      },
+      {
+        "label": "Accidental overdoses",
+        "value": "A case series describes three people who took accidental overdoses of LSD. None died. One overdose occurred early in pregnancy, and the authors report no obvious harm to the child.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Haden and Woods 2020, Journal of Studies on Alcohol and Drugs",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32048609/"
+        },
+        "source_quote": "This case series describes the medical consequences of accidental overdoses in three individuals.",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. No DOI in the PubMed record; link is to PubMed. Three case reports cannot establish safety, in pregnancy or otherwise; the authors' report of beneficial effects after overdose is not entered. Author line (Haden, Woods) from the PubMed record."
+      },
+      {
+        "label": "Harms people attribute to their own use (survey)",
+        "value": "In a 2025 US national online survey, among 376 adults reporting LSD use in the past year, 13.5% said their physical health had worsened because of it, 10.8% their mental health, and 27.3% had used health care they attributed to it. Of those reporting use in the past 3 months, 83.6% reported at least one of 13 listed adverse effects.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Simonsson et al. 2026, JAMA Network Open",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.36756"
+        },
+        "source_quote": "83.6% (95% CI, 77.8%-89.4%) for LSD",
+        "note": "Self-report, cross-sectional; weighted percentages. Read from the PMC full text (PMC13624878), fetched 2026-12-28. 67.3% of LSD respondents reported co-use of other substances, so effects cannot be assigned to LSD alone. The 13.5%, 10.8% and 27.3% are from the paper's Table."
+      },
+      {
+        "label": "Medication interactions",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4). Leads found in this run, not read for interaction content: Becker et al. 2025, Clin Pharmacol Ther, LSD after paroxetine pre-administration (doi 10.1002/cpt.3618); Straumann et al. 2023, Neuropsychopharmacology, MDMA and LSD co-administration (PMID 37258715); Halman et al. 2024, J Psychopharmacol, systematic review of drug-drug interactions involving classic psychedelics (PMID 37982394); Vizeli et al. 2021 on CYP2D6 (Overview tab)."
+      }
+    ],
+    "dose": [
+      {
+        "label": "Dose amounts outside research",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+      },
+      {
+        "label": "Trial dose · generalised anxiety disorder",
+        "value": "Single doses of MM120 (lysergide D-tartrate) at 25, 50, 100 or 200 µg (freebase equivalent), or placebo, given once to adults with moderate to severe generalised anxiety disorder at outpatient research sites.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Robison et al. 2025, JAMA",
+          "url": "https://doi.org/10.1001/jama.2025.13481"
+        },
+        "source_quote": "or 200 µg (n = 40) of MM120 or placebo (n = 39)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Trial dose · anxiety, with or without life-threatening illness",
+        "value": "Two sessions of oral LSD 200 µg or placebo per period, in a crossover design, for patients with anxiety, with psychotherapeutic support.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2023, Biological Psychiatry",
+          "url": "https://doi.org/10.1016/j.biopsych.2022.08.025"
+        },
+        "source_quote": "2 sessions with either oral LSD (200 μg) or placebo per period",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Trial dose · major depression",
+        "value": "Two dosing sessions with supportive psychotherapy: 100 µg then 200 µg, compared with 25 µg twice, in patients with moderate to severe major depression.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Müller et al. 2025, Med",
+          "url": "https://doi.org/10.1016/j.medj.2025.100725"
+        },
+        "source_quote": "either 100 μg + 200 μg LSD or 25 μg + 25 μg LSD",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Trial dose · repeated low doses for ADHD",
+        "value": "LSD 20 µg or placebo twice a week for 6 weeks (12 doses), outpatient, adults with ADHD. Not more effective than placebo (see Research).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Mueller et al. 2025, JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2025.0044"
+        },
+        "source_quote": "Participants received either LSD (20 μg) or placebo twice weekly for 6 weeks",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Time to peak blood level",
+        "value": "Peak blood levels were reached 1.4 hours after 100 µg and 1.5 hours after 200 µg taken by mouth, in healthy subjects.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dolder et al. 2017, Clinical Pharmacokinetics",
+          "url": "https://doi.org/10.1007/s40262-017-0513-9"
+        },
+        "source_quote": "reached 1.4 and 1.5 h after administration of 100 and 200 µg LSD",
+        "note": "Human data, 24 and 16 subjects in two studies. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC5591798 exists; not read."
+      },
+      {
+        "label": "Time to peak effect",
+        "value": "The strongest subjective effects came 2.8 hours after 100 µg and 2.5 hours after 200 µg.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dolder et al. 2017, Clinical Pharmacokinetics",
+          "url": "https://doi.org/10.1007/s40262-017-0513-9"
+        },
+        "source_quote": "Subjective peak effects were reached 2.8 and 2.5 h after administration",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Half-life · Dolder 2017",
+        "value": "Plasma half-life 2.6 hours, from pooled data at 100 and 200 µg in healthy subjects.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dolder et al. 2017, Clinical Pharmacokinetics",
+          "url": "https://doi.org/10.1007/s40262-017-0513-9"
+        },
+        "source_quote": "The plasma half-life was 2.6 h (2.2-3.4 h).",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Later studies from the same programme report longer half-lives (next card); the figures are not reconciled here."
+      },
+      {
+        "label": "Half-life · Holze 2024",
+        "value": "Elimination half-lives of 3.7 hours at 85 µg and 4.0 hours at 170 µg, in 28 healthy participants.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2024, British Journal of Clinical Pharmacology",
+          "url": "https://doi.org/10.1111/bcp.15887"
+        },
+        "source_quote": "Elimination half-lives were 3.7 h (3.4-4.1) and 4.0 h (3.6-4.4)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Duration of effects",
+        "value": "In 16 healthy subjects, the average duration of subjective effects rose from 6.7 hours at 25 µg to 11 hours at 200 µg.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Holze et al. 2021, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-020-00883-6"
+        },
+        "source_quote": "The average duration of subjective effects increased from 6.7 to 11 h with increasing doses",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Dolder et al. 2017 report 8.2 and 11.6 hours at 100 and 200 µg (PubMed abstract)."
+      },
+      {
+        "label": "Onset",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Time from dose to first effects was not stated in the abstracts read on 2026-12-28. Candidate: Holze et al. 2019, Br J Clin Pharmacol (PMC6595343), full text not read."
+      }
+    ],
+    "legal": [
+      {
+        "label": "United States, federal · statute",
+        "value": "LSD is listed in Schedule I of the federal Controlled Substances Act, at 21 U.S.C. 812, Schedule I, paragraph (c), item (9) Lysergic acid diethylamide. The schedule was enacted by Pub. L. 91-513, title II, section 202, October 27, 1970. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 U.S.C. 812, United States Code Online (Office of the Law Revision Counsel)",
+          "url": "https://uscode.house.gov/us/usc/t21/s812/"
+        },
+        "heading": "Schedule I under the Controlled Substances Act",
+        "source_quote": "(9)  Lysergic acid diethylamide.",
+        "note": "Read through the fetch tool from a stored copy retrieved 2026-12-27, which states \"Text contains those laws in effect through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.\" Neighbouring items: (8) Ibogaine, (10) Marihuana. For Sean McAllister: whether any federal action on MM120 (an investigational lysergide product) changes the position is not checked."
+      },
+      {
+        "label": "United States, federal · regulation",
+        "value": "The DEA's Schedule I list, 21 CFR 1308.11, places lysergic acid diethylamide at paragraph (d)(22), controlled substance code 7315. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+        },
+        "heading": "DEA schedule listing and code number",
+        "source_quote": "(22) Lysergic acid diethylamide | 7315",
+        "note": "Read through the fetch tool from the eCFR part page (stored copy retrieved 2026-10-26; \"Displaying title 21, up to date as of 10/22/2026\"). Neighbouring rows confirmed in a second fetch: (21) Ibogaine 7260, (23) Marihuana 7360. Table padding trimmed by the tool."
+      },
+      {
+        "label": "United States, other states",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Backlog unit 12."
+      },
+      {
+        "label": "Rest of the world",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Country rows from primary legal sources only."
+      }
+    ],
+    "practice": [
+      {
+        "label": "What is specific to LSD",
+        "value": null,
+        "tier": "practice",
+        "status": "pending",
+        "note": "Practice draft to follow."
+      }
+    ]
+  }
+}

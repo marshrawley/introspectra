@@ -1,0 +1,77 @@
+{
+ "status": "draft",
+ "one_line": "MDA is a drug closely related to MDMA. It has been studied very little in people.",
+ "layers": [
+  {
+   "key": "what-it-is",
+   "title": "What it is",
+   "text": "MDA is in the same chemical family as MDMA, and the body also makes MDA when it breaks down MDMA. In a study of healthy volunteers, its effects felt partly like MDMA and partly like classic psychedelics.",
+   "refs": [
+    "mda/overview[11]",
+    "mda/research[3]"
+   ]
+  },
+  {
+   "key": "how-long",
+   "title": "How long it lasts",
+   "text": "In healthy volunteers, effects were still present 8 hours after a dose. MDMA's effects in the comparison studies had faded by 6 hours. In an older therapy study, drug sessions lasted 6 to 14 hours.",
+   "refs": [
+    "mda/dose[3]",
+    "mda/dose[4]"
+   ]
+  },
+  {
+   "key": "what-research-says",
+   "title": "What research says",
+   "text": "No controlled trials of MDA in patients were found. One small therapy study of ten people, with no comparison group, reported less depression and anxiety. A controlled study in healthy volunteers found it raised heart rate and blood pressure about as much as MDMA.",
+   "refs": [
+    "mda/research[0]",
+    "mda/research[1]",
+    "mda/research[3]"
+   ]
+  },
+  {
+   "key": "risks",
+   "title": "What to watch for",
+   "text": "MDA raises heart rate and blood pressure. Deaths have been reported, including a man who believed he was taking a different drug. In animals, MDA raised body temperature and damaged serotonin nerve cells. Whether this happens in people is not known.",
+   "refs": [
+    "mda/safety[1]",
+    "mda/safety[2]",
+    "mda/safety[5]",
+    "mda/safety[6]",
+    "mda/safety[8]"
+   ]
+  },
+  {
+   "key": "law",
+   "title": "The law",
+   "text": "In the United States, MDA is a Schedule I controlled substance, named in the federal drug law itself. It has been controlled since 1970. This is not legal advice.",
+   "refs": [
+    "mda/legal[0]",
+    "mda/legal[2]"
+   ]
+  },
+  {
+   "key": "history",
+   "title": "Where it entered the story",
+   "text": "In 1952-53 the US Army tested MDA and related drugs on psychiatric patients. One patient, who did not know what they were given, died, and this was kept secret. In the 1960s chemists made it again, and it was studied as an aid to therapy. It was put under federal control in 1970.",
+   "refs": [
+    "mda/overview[13]",
+    "mda/overview[14]",
+    "mda/overview[15]"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "question": "Does it help with any mental health condition?",
+   "answer": "No controlled trial in patients was found. One small, older therapy study without a comparison group reported improvement.",
+   "strength": "early",
+   "basis": "One uncontrolled pilot study with ten patients",
+   "refs": [
+    "mda/research[0]",
+    "mda/research[1]"
+   ]
+  }
+ ]
+}

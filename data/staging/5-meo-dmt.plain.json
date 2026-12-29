@@ -1,0 +1,111 @@
+{
+  "status": "draft",
+  "one_line": "A very short-acting psychedelic found in a desert toad's poison and some plants. Companies are testing it for depression.",
+  "layers": [
+    {
+      "key": "what-it-is",
+      "title": "What it is",
+      "text": "5-MeO-DMT is a tryptamine, a relative of DMT. It sticks much more strongly to the brain's 5-HT1A receptor than to the 5-HT2A receptor that most psychedelics act on. The body breaks it down mostly with an enzyme called MAO-A.",
+      "refs": [
+        "5-meo-dmt/overview[8]",
+        "5-meo-dmt/overview[9]"
+      ]
+    },
+    {
+      "key": "where-it-comes-from",
+      "title": "Where it comes from",
+      "text": "The Sonoran Desert toad makes it in its skin glands, at very high levels. Other toads living nearby did not. Some South American trees contain it too. Trials use lab-made 5-MeO-DMT, and a review warns that collecting toads could harm the species.",
+      "refs": [
+        "5-meo-dmt/nature[0]",
+        "5-meo-dmt/nature[1]",
+        "5-meo-dmt/nature[2]",
+        "5-meo-dmt/nature[5]"
+      ]
+    },
+    {
+      "key": "how-long",
+      "title": "How long it lasts",
+      "text": "When inhaled in a study, the experience lasted about 13.5 minutes by the researchers' watch and 17.7 minutes by people's own guess. Through the nose, blood levels peaked in about 8 to 10 minutes and halved in under 27 minutes.",
+      "refs": [
+        "5-meo-dmt/dose[9]",
+        "5-meo-dmt/dose[6]",
+        "5-meo-dmt/dose[7]"
+      ]
+    },
+    {
+      "key": "what-research-says",
+      "title": "What the research says",
+      "text": "In one randomised trial of 193 adults with hard-to-treat depression, a single dose through the nose lowered depression scores more than a tiny comparison dose. Several smaller trials without a control group also reported improvement. Surveys of people who use it report benefits, but surveys cannot show cause.",
+      "refs": [
+        "5-meo-dmt/research[0]",
+        "5-meo-dmt/research[1]",
+        "5-meo-dmt/research[2]",
+        "5-meo-dmt/research[10]"
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "What to watch for",
+      "text": "Blood pressure jumped for a short time after dosing in trials. Many users in surveys describe 'reactivations', when effects come back later. The toad's poison is toxic to swallow. A man died after taking it with other plant extracts. In a national survey, many people who used it outside trials said it harmed their health.",
+      "refs": [
+        "5-meo-dmt/safety[5]",
+        "5-meo-dmt/safety[3]",
+        "5-meo-dmt/safety[11]",
+        "5-meo-dmt/safety[0]",
+        "5-meo-dmt/safety[9]"
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The law",
+      "text": "In the United States it has been a Schedule I drug since 2011, added by the DEA. State law and other countries are not covered yet. This is not legal advice.",
+      "refs": [
+        "5-meo-dmt/legal[0]",
+        "5-meo-dmt/legal[1]"
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Where it entered the story",
+      "text": "Chemists first made it in 1936. It was found in a plant in 1959. In 1994, researchers wrote about the toad's venom being smoked. A review found no clear proof of traditional toad use before a 1984 booklet made it popular.",
+      "refs": [
+        "5-meo-dmt/overview[11]",
+        "5-meo-dmt/overview[12]",
+        "5-meo-dmt/lineage[2]"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "question": "Does it help with depression?",
+      "answer": "One randomised trial of 193 adults found a single dose lowered depression scores more than a tiny comparison dose. Smaller trials without a control group pointed the same way.",
+      "strength": "moderate",
+      "basis": "one randomised trial (193 people) plus three small open-label trials",
+      "refs": [
+        "5-meo-dmt/research[0]",
+        "5-meo-dmt/research[1]",
+        "5-meo-dmt/research[2]",
+        "5-meo-dmt/research[3]"
+      ]
+    },
+    {
+      "question": "Does it help with alcohol problems?",
+      "answer": "One small trial of 12 people without a control group reported fewer heavy drinking days. It cannot separate the drug from the therapy given with it.",
+      "strength": "early",
+      "basis": "one open-label trial, 12 people",
+      "refs": [
+        "5-meo-dmt/research[4]"
+      ]
+    },
+    {
+      "question": "Does it help with PTSD?",
+      "answer": "Only surveys and an uncontrolled programme that also used ibogaine have looked at this. No randomised trial was found.",
+      "strength": "early",
+      "basis": "one open-label programme with ibogaine (86 people) and self-report surveys",
+      "refs": [
+        "5-meo-dmt/research[5]",
+        "5-meo-dmt/research[10]"
+      ]
+    }
+  ]
+}

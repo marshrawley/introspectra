@@ -1,0 +1,313 @@
+{
+  "note": "The guided flow: short questions that route a person to the right existing page. Practice tier. It states no dose, combination, health-screening or legal claim of its own; each of those routes to the page that holds the sourced or reviewed text. Crisis contacts are never written here: the flow links to Help now. Every route ends at a real page. Drafted 2026-12-28.",
+  "tier": "practice",
+  "status": "draft",
+  "doors": [
+    {"id": "considering", "title": "I'm thinking about it", "blurb": "A few questions to help you decide, and to plan if you go ahead. Waiting is always an option.", "start": "c1"},
+    {"id": "now", "title": "It's happening now", "blurb": "For you, or for someone you are with. Help now is the first link.", "start": "n1"},
+    {"id": "after", "title": "It happened and I'm still processing it", "blurb": "For the hours, days or months after.", "start": "a1"},
+    {"id": "someone", "title": "Someone I care about", "blurb": "For family, partners and friends: before, during or after.", "start": "s1"}
+  ],
+  "steps": {
+    "c1": {
+      "question": "What would help most right now?",
+      "options": [
+        {"label": "Deciding whether to do this at all", "next": "c2"},
+        {"label": "I've decided and I'm planning", "next": "c5"},
+        {"label": "Thinking about a guide, retreat or ceremony", "next": "c7"},
+        {"label": "Reading about one substance first", "next": "c9"}
+      ],
+      "refs": ["paths/before[0]", "paths/before[1]"]
+    },
+    "c2": {
+      "question": "Is your life fairly steady right now?",
+      "help": "A crisis, a recent loss, weeks of poor sleep or heavy stress all make a hard experience more likely. Waiting costs nothing.",
+      "options": [
+        {"label": "Yes, things are steady", "next": "c3"},
+        {"label": "Not really", "href": "before.html#whether"}
+      ],
+      "refs": ["paths/before[2]"]
+    },
+    "c3": {
+      "question": "Do you take any prescriptions, supplements or other substances?",
+      "help": "Each one needs checking against the Risk section of the compound's Codex page and a combination chart. This guide cannot check them for you.",
+      "options": [
+        {"label": "Yes, or I'm not sure", "href": "before.html#whether"},
+        {"label": "No, nothing", "next": "c4"}
+      ],
+      "refs": ["paths/before[4]"]
+    },
+    "c4": {
+      "question": "Have you or a close relative ever been diagnosed with psychosis or bipolar disorder? Do you have a heart condition?",
+      "help": "Clinical trials ask every volunteer these questions.",
+      "options": [
+        {"label": "Yes, or I'm not sure", "href": "before.html#whether"},
+        {"label": "No", "next": "c5"}
+      ],
+      "refs": ["paths/before[5]"]
+    },
+    "c5": {
+      "question": "Do you know exactly what you have?",
+      "help": "Things bought outside a clinic are often not what they were sold as, and mushrooms vary a lot in strength.",
+      "options": [
+        {"label": "Not yet: show me how to test it", "href": "before.html#whether"},
+        {"label": "Yes, it's been tested", "next": "c6"}
+      ],
+      "refs": ["paths/before[6]"]
+    },
+    "c6": {
+      "question": "Who will be with you?",
+      "options": [
+        {"label": "A sober person I trust", "next": "c10"},
+        {"label": "Nobody. I'll be alone", "next": "c8"},
+        {"label": "A paid guide or facilitator", "next": "c7"}
+      ],
+      "refs": ["paths/before[8]", "paths/before[9]"]
+    },
+    "c7": {
+      "question": "Have you asked them about their training, how they check your health, and what they do if something goes wrong?",
+      "help": "Introspectra does not recommend or rate anyone. It gives you questions to ask and signs to watch for.",
+      "options": [
+        {"label": "Not yet", "href": "vetting-a-facilitator.html#questions"},
+        {"label": "They rushed me, or asked me to keep it secret", "href": "vetting-a-facilitator.html#warning-signs"},
+        {"label": "Yes, and I'm satisfied", "next": "c10"}
+      ],
+      "refs": ["paths/vetting-a-facilitator[3]", "paths/vetting-a-facilitator[4]", "paths/vetting-a-facilitator[5]", "paths/vetting-a-facilitator[8]"]
+    },
+    "c8": {
+      "question": "Does one person you trust know where you'll be and when you'll message them?",
+      "help": "Agree what they should do if they don't hear from you.",
+      "options": [
+        {"label": "Yes", "next": "c10"},
+        {"label": "Not yet: how do I set that up?", "href": "before.html#arrangements"}
+      ],
+      "refs": ["paths/before[8]"]
+    },
+    "c9": {
+      "question": "Which one?",
+      "options": [
+        {"label": "Psilocybin (mushrooms)", "href": "psilocybin.html"},
+        {"label": "DMT or ayahuasca", "href": "dmt.html"},
+        {"label": "Mescaline (peyote, San Pedro)", "href": "mescaline.html"},
+        {"label": "Something else", "href": "codex.html"}
+      ],
+      "refs": []
+    },
+    "c10": {
+      "question": "Have you looked up amounts on TripSit or PsychonautWiki?",
+      "help": "Introspectra gives no amounts. Each Codex page links straight to the right page on both sites.",
+      "options": [
+        {"label": "Not yet: take me to the Codex", "href": "codex.html"},
+        {"label": "Yes", "next": "c11"}
+      ],
+      "refs": ["paths/before[7]"]
+    },
+    "c11": {
+      "question": "Is your space ready, and is the next day clear?",
+      "help": "A place you know, nowhere to drive, and no work or big decisions the day after.",
+      "options": [
+        {"label": "Yes: show me the last checks", "href": "before.html#last-checks"},
+        {"label": "Not yet", "href": "before.html#arrangements"}
+      ],
+      "refs": ["paths/before[11]", "paths/before[12]", "paths/before[14]"]
+    },
+
+    "n1": {
+      "question": "Is anyone in danger, or could this be an emergency?",
+      "help": "Help now lists every number, including when to call 911. Open it first if you are unsure.",
+      "options": [
+        {"label": "Help now: all numbers in one place", "href": "help.html"},
+        {"label": "Yes, or I'm not sure", "href": "help.html#dir-emergency"},
+        {"label": "No, but it's hard", "next": "n2"},
+        {"label": "It's someone I'm with", "next": "n6"}
+      ],
+      "refs": ["paths/help[0]"]
+    },
+    "n2": {
+      "question": "Are you somewhere safe?",
+      "help": "Stay in the place you prepared. Don't drive, swim or go out on your own.",
+      "options": [
+        {"label": "Yes", "next": "n3"},
+        {"label": "No", "href": "help.html#dir-emergency"}
+      ],
+      "refs": ["paths/during[0]"]
+    },
+    "n3": {
+      "question": "What is going on?",
+      "options": [
+        {"label": "Fear or panic", "next": "n4"},
+        {"label": "I want to talk to someone", "href": "help.html#dir-psychedelic-support"},
+        {"label": "My body feels wrong", "href": "help.html#dir-emergency"},
+        {"label": "Thoughts of hurting myself", "href": "help.html#dir-suicide-crisis"}
+      ],
+      "refs": []
+    },
+    "n4": {
+      "question": "Try changing one thing.",
+      "help": "Hard stretches are common, and they pass as the effects wear off. Lie down. Change the music or turn it off. Open a window. Hold something warm. Breathe slowly. Remind yourself what you took and when.",
+      "options": [
+        {"label": "That helped a little", "next": "n5"},
+        {"label": "It isn't helping", "href": "help.html#dir-psychedelic-support"}
+      ],
+      "refs": ["paths/during[1]"]
+    },
+    "n5": {
+      "question": "Keep it simple until it passes.",
+      "help": "Water, a blanket, quiet. You don't need to make sense of anything yet.",
+      "options": [
+        {"label": "Show me the rest of the On the day page", "href": "during.html#the-day"},
+        {"label": "I'd like a person to talk to", "href": "help.html#dir-psychedelic-support"}
+      ],
+      "refs": ["paths/during[1]", "paths/after[2]"]
+    },
+    "n6": {
+      "question": "Are you with them in person?",
+      "options": [
+        {"label": "Yes, I'm sitting for them", "next": "n7"},
+        {"label": "No, they contacted me", "href": "supporters.html#if-it-goes-wrong"}
+      ],
+      "refs": []
+    },
+    "n7": {
+      "question": "How are they?",
+      "help": "If they are frightened: be calm, kind and brief. Remind them they took something, that you are there, and that it will wear off. Don't argue with what they are seeing.",
+      "options": [
+        {"label": "Frightened or upset", "href": "during.html#the-day"},
+        {"label": "Trying to leave, or I'm out of my depth", "href": "help.html#dir-emergency"},
+        {"label": "Calm", "href": "during.html#the-day"}
+      ],
+      "refs": ["paths/during[4]", "paths/during[7]", "paths/during[8]"]
+    },
+
+    "a1": {
+      "question": "How long ago was it?",
+      "options": [
+        {"label": "Today or yesterday", "next": "a2"},
+        {"label": "Days or weeks ago", "next": "a4"},
+        {"label": "Months ago, and it's still with me", "next": "a5"}
+      ],
+      "refs": []
+    },
+    "a2": {
+      "question": "First, the basics.",
+      "help": "Rest, eat, drink water, and go easy on yourself.",
+      "options": [
+        {"label": "Okay, what next?", "next": "a3"}
+      ],
+      "refs": ["paths/after[1]"]
+    },
+    "a3": {
+      "question": "Write it down before it fades.",
+      "help": "Images, feelings, anything that seemed to matter. Don't try to make sense of it yet. Give any big decision a few weeks.",
+      "options": [
+        {"label": "Show me the first days in full", "href": "after.html#after"},
+        {"label": "I'm not feeling okay", "next": "a5"}
+      ],
+      "refs": ["paths/after[2]", "paths/after[3]"]
+    },
+    "a4": {
+      "question": "How do you feel about it now?",
+      "options": [
+        {"label": "Mostly settled. I want to make sense of it", "next": "a6"},
+        {"label": "Uneasy, scared, or not like myself", "next": "a5"},
+        {"label": "I want to track how it changes", "href": "outcome-tracking.html"}
+      ],
+      "refs": ["paths/after[4]"]
+    },
+    "a5": {
+      "question": "Have you had unusual fear, new upsetting memories, or felt cut off from yourself or the world for more than a few days?",
+      "help": "Getting help from a clinician is a complete and correct outcome, not a failure.",
+      "options": [
+        {"label": "Thoughts of suicide or harming myself", "href": "help.html#dir-suicide-crisis"},
+        {"label": "Yes", "href": "after.html#settling"},
+        {"label": "No, it's milder than that", "next": "a6"}
+      ],
+      "refs": ["paths/after[13]", "paths/after[14]"]
+    },
+    "a6": {
+      "question": "Pick one part of life to look at.",
+      "help": "Mind and emotions, body, meaning, daily life, relationships, the natural world. One at a time, in any order.",
+      "options": [
+        {"label": "Show me the six areas", "href": "after.html#settling"},
+        {"label": "I'd rather talk to someone", "next": "a7"}
+      ],
+      "refs": ["paths/after[4]", "paths/after[5]"]
+    },
+    "a7": {
+      "question": "Who would you talk to?",
+      "help": "Choose your first listener with care.",
+      "options": [
+        {"label": "A friend or family member", "href": "after.html#settling"},
+        {"label": "A professional", "href": "help.html#dir-treatment-referral"},
+        {"label": "Something a facilitator did is still with me", "href": "vetting-a-facilitator.html#if-something-went-wrong"}
+      ],
+      "refs": ["paths/after[10]", "paths/after[15]", "paths/vetting-a-facilitator[11]"]
+    },
+
+    "s1": {
+      "question": "Where are things now?",
+      "options": [
+        {"label": "They're planning it", "next": "s2"},
+        {"label": "It's happening now", "next": "s4"},
+        {"label": "It already happened", "next": "s6"}
+      ],
+      "refs": ["paths/supporters[0]"]
+    },
+    "s2": {
+      "question": "What have they asked of you?",
+      "help": "Listen first. Ask what they have planned before you give an opinion. You can say plainly that you are worried, and why.",
+      "options": [
+        {"label": "To sit with them", "next": "s3"},
+        {"label": "To be the one who knows the plan", "href": "supporters.html#planning"},
+        {"label": "Nothing. I'm just worried", "href": "supporters.html#planning"}
+      ],
+      "refs": ["paths/supporters[1]", "paths/supporters[2]"]
+    },
+    "s3": {
+      "question": "Can you stay sober and close the whole time?",
+      "help": "Saying no is fine.",
+      "options": [
+        {"label": "Yes: show me what a sitter does", "href": "during.html#the-day"},
+        {"label": "No, or not sure", "href": "supporters.html#planning"}
+      ],
+      "refs": ["paths/supporters[3]"]
+    },
+    "s4": {
+      "question": "Could anyone be in danger?",
+      "help": "Help now lists every number, including when to call 911.",
+      "options": [
+        {"label": "Help now: all numbers in one place", "href": "help.html"},
+        {"label": "Yes, or I'm not sure", "href": "help.html#dir-emergency"},
+        {"label": "No, they're scared", "next": "s5"}
+      ],
+      "refs": ["paths/supporters[4]"]
+    },
+    "s5": {
+      "question": "Keep your voice calm and your sentences short.",
+      "help": "Ask where they are and whether anyone is with them. Don't argue with what they are seeing.",
+      "options": [
+        {"label": "What to say and do", "href": "supporters.html#if-it-goes-wrong"},
+        {"label": "They need someone trained to talk to", "href": "help.html#dir-psychedelic-support"}
+      ],
+      "refs": ["paths/supporters[4]"]
+    },
+    "s6": {
+      "question": "How are they doing?",
+      "options": [
+        {"label": "They want to talk about it", "next": "s7"},
+        {"label": "They seem unwell, or it has gone on for weeks", "href": "supporters.html#afterwards"},
+        {"label": "They talk about suicide or harming themselves", "href": "help.html#dir-suicide-crisis"}
+      ],
+      "refs": ["paths/supporters[9]"]
+    },
+    "s7": {
+      "question": "Listen more than you speak.",
+      "help": "People with lasting difficulties said talking and feeling heard helped most. Let them set the pace. You don't need to understand it to be useful.",
+      "options": [
+        {"label": "More on helping afterwards", "href": "supporters.html#afterwards"},
+        {"label": "What about me?", "href": "supporters.html#yourself"}
+      ],
+      "refs": ["paths/supporters[5]", "paths/supporters[6]", "paths/supporters[8]"]
+    }
+  }
+}

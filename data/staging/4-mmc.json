@@ -1,0 +1,764 @@
+{
+  "id": "4-mmc",
+  "name": "4-MMC (mephedrone)",
+  "aka": [
+    "mephedrone",
+    "4-methylmethcathinone"
+  ],
+  "status": "unreviewed",
+  "group": "empathogens",
+  "family": "Synthetic cathinone",
+  "sections": {
+    "overview": [
+      {
+        "label": "Molecular formula",
+        "value": "C11H15NO",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "C11H15NO",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader."
+      },
+      {
+        "label": "SMILES",
+        "value": "CNC(C)C(=O)C1=CC=C(C)C=C1",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "CNC(C)C(=O)C1=CC=C(C)C=C1",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader."
+      },
+      {
+        "label": "InChIKey",
+        "value": "YELGFTGWJGBAQU-UHFFFAOYSA-N",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "YELGFTGWJGBAQU-UHFFFAOYSA-N",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader."
+      },
+      {
+        "label": "Chemical identity",
+        "value": "Recorded in DrugBank as Mephedrone, accession DB13108, small molecule, labelled Investigational. DrugBank's description says only that it \"has been investigated in Alcohol-Related Disorders and Amphetamine-Related Disorders\". The identifiers on this tab are DrugBank's.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "Mephedrone has been investigated in Alcohol-Related Disorders and Amphetamine-Related Disorders.",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader. DrugBank does not say what that investigation was; the human studies found for this record were pharmacology studies in healthy volunteers, not treatment trials. No groups field, IUPAC name or synonyms were shown."
+      },
+      {
+        "label": "Molecular weight",
+        "value": "177.2429 g/mol (average)",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "177.2429 g/mol",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader. Monoisotopic weight not shown."
+      },
+      {
+        "label": "CAS number",
+        "value": "1189805-46-6",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "1189805-46-6",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader."
+      },
+      {
+        "label": "Identifiers in other databases",
+        "value": "PubChem 45266826 · ChEBI 59331 · ChEMBL CHEMBL4094396 · UNII 8BA8T27317",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB13108, Mephedrone (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB13108"
+        },
+        "source_quote": "PubChem: 45266826",
+        "note": "DrugBank public card, read through WebFetch on 2026-12-28; the card states that full access requires an account, and showed limited data to an anonymous reader. DrugBank's cross-references; none was confirmed at the target database."
+      },
+      {
+        "label": "Structure diagram",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+      },
+      {
+        "label": "Chemical family",
+        "value": "Green et al. describe mephedrone as a substituted beta-keto amphetamine; Dargan et al. call it a synthetic cathinone. It exists as two mirror-image forms (enantiomers), and a sample bought online was found to be a 50:50 (racemic) mix of high purity.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Green et al. 2014, Br J Pharmacol",
+          "url": "https://doi.org/10.1111/bph.12628"
+        },
+        "source_quote": "The substituted β-keto amphetamine mephedrone (4-methylmethcathinone)",
+        "note": "From the PubMed abstract only (PMID 24654568); full text not retrieved. Fetched 2026-12-28. Racemic sample: Gibbons and Zloh 2010 (https://doi.org/10.1016/j.bmcl.2010.05.065), abstract: \"demonstrated the sample to be of high purity and racemic in nature\"."
+      },
+      {
+        "label": "Mechanism of action",
+        "value": "In rat brain tissue, mephedrone acted as a non-selective substrate of the dopamine, serotonin and noradrenaline transporters, releasing these transmitters with a potency and selectivity similar to MDMA. In living rats it raised dopamine and serotonin in a reward-related brain area, with a larger effect on serotonin.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Baumann et al. 2012, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2011.304"
+        },
+        "source_quote": "mephedrone and methylone are nonselective substrates for plasma membrane monoamine transporters",
+        "note": "From the PubMed abstract only (PMID 22169943); full text not retrieved. Fetched 2026-12-28. Full text in PMC (PMC3306880), not read."
+      },
+      {
+        "label": "Lasting effects on brain chemistry (animals)",
+        "value": "Repeated doses in rats caused overheating but no long-term change in brain monoamine levels, whereas MDMA caused lasting serotonin depletion. A review of animal work likewise found little evidence of neurotoxic monoamine loss, no pharmacologically active metabolites, and self-administration at a higher rate than MDMA.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Baumann et al. 2012, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2011.304"
+        },
+        "source_quote": "caused hyperthermia but no long-term change in cortical or striatal amines",
+        "note": "From the PubMed abstract only (PMID 22169943); full text not retrieved. Fetched 2026-12-28. Review: Green et al. 2014 (https://doi.org/10.1111/bph.12628), abstract: \"mephedrone supports self-administration at a higher rate than MDMA\". Animal findings, not human."
+      },
+      {
+        "label": "Metabolism",
+        "value": "In a controlled trial, the body's handling of mephedrone depended on the liver enzyme CYP2D6. The authors conclude that people with little or no CYP2D6 activity are exposed to unwanted acute toxicity.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Olesti et al. 2019, Clin Pharmacol Ther",
+          "url": "https://doi.org/10.1002/cpt.1417"
+        },
+        "source_quote": "Mephedrone metabolic disposition is mediated by CYP2D6.",
+        "note": "From the PubMed abstract only (PMID 30815856); full text not retrieved. Fetched 2026-12-28. Genetic variation in one enzyme; no drug-interaction claim is made here."
+      },
+      {
+        "label": "Breakdown products",
+        "value": "After 100 mg was snorted by six healthy men, 4-carboxy-mephedrone was the most abundant metabolite in blood, followed by nor-mephedrone. All measured substances were present for 6 hours, and mephedrone and nor-mephedrone were still detectable on day 2 in some participants.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Czerwinska et al. 2021, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/jat/bkaa134"
+        },
+        "source_quote": "4-CARBOXY, followed by NOR, was the most abundant metabolite in both matrices.",
+        "note": "From the PubMed abstract only (PMID 32986113); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "The two mirror-image forms",
+        "value": "After a controlled intranasal dose, the R-(+) form reached a higher mean peak (48.5 ng/mL) and had a longer mean half-life (1.92 hours) than the S-(-) form (44.6 ng/mL, 1.63 hours). The authors conclude the two forms are handled differently by the body.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Czerwinska et al. 2020, Pharmaceuticals (Basel)",
+          "url": "https://doi.org/10.3390/ph14010005"
+        },
+        "source_quote": "suggest that the analytes exhibit enantioselective pharmacokinetics",
+        "note": "From the PubMed abstract only (PMID 33374623); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "History · first description",
+        "value": "The Europol–EMCDDA Joint Report states that mephedrone was first described in 1929 by Saem de Burnaga Sanchez.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Europol–EMCDDA Joint Report on mephedrone, 2010 (drafted March 2010)",
+          "url": "https://www.drugsandalcohol.ie/13130/1/Europol-EMCDDA_Joint_Report_Mephedrone%5B1%5D.pdf"
+        },
+        "source_quote": "was first described in 1929 by Saem de Burnaga Sanchez.",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned."
+      },
+      {
+        "label": "History · appearance in Europe",
+        "value": "The Joint Report states it was first detected in November 2007 and notified through the EMCDDA's Early Warning System in March 2008, the first notification coming from Finland. It states that mephedrone has no known medical use, human or veterinary, in the European Union.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Europol–EMCDDA Joint Report on mephedrone, 2010 (drafted March 2010)",
+          "url": "https://www.drugsandalcohol.ie/13130/1/Europol-EMCDDA_Joint_Report_Mephedrone%5B1%5D.pdf"
+        },
+        "source_quote": "It was first detected in November 2007 and notified via the EMCDDA's Early Warning System",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned. The report quotes: \"Mephedrone has no known medical use (human or veterinary) in the European Union.\""
+      },
+      {
+        "label": "History · rise in popularity",
+        "value": "Simmons et al. write that synthetic cathinones including mephedrone gained international popularity after aggressive online marketing and sale in retail outlets.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Simmons et al. 2018, ACS Chem Neurosci",
+          "url": "https://doi.org/10.1021/acschemneuro.8b00147"
+        },
+        "source_quote": "gained international popularity following aggressive online marketing",
+        "note": "From the PubMed abstract only (PMID 29714473); full text not retrieved. Fetched 2026-12-28. Full text (PMC6197900) was read for context; the quote is from the abstract."
+      },
+      {
+        "label": "History · United Kingdom control",
+        "value": "Mephedrone and related cathinones were controlled in the United Kingdom on 16 April 2010. Emergency department presentations for mephedrone toxicity peaked before control and fell significantly after it; the authors suggest control may have reduced acute harm.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Wood et al. 2013, Emerg Med J",
+          "url": "https://doi.org/10.1136/emermed-2011-200747"
+        },
+        "source_quote": "Mephedrone (4-methylmethcathinone) and related cathinones were controlled in the United Kingdom on 16 April 2010.",
+        "note": "From the PubMed abstract only (PMID 22034538); full text not retrieved. Fetched 2026-12-28. Dargan et al. 2010 (https://doi.org/10.1093/qjmed/hcq134) state it was controlled as a Class B drug under the Misuse of Drugs Act (1971). Historical record, not a current legal status."
+      },
+      {
+        "label": "History · European Union control",
+        "value": "The EUDA (then EMCDDA) states that on 2 December 2010 the Council of the EU decided that mephedrone is to be subject to control measures, after a risk assessment submitted in May 2010.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "EUDA (formerly EMCDDA), Risk assessment of mephedrone, web page",
+          "url": "https://www.euda.europa.eu/risk-assessments/mephedrone_en"
+        },
+        "source_quote": "on 2 December 2010, the Council decided that mephedrone",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned. Historical record, not a current legal status of any member state."
+      },
+      {
+        "label": "History · United States temporary order",
+        "value": "In 2011 the DEA issued a final order temporarily placing mephedrone, methylone and MDPV in Schedule I, to avoid what it found to be an imminent hazard to public safety.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DEA 2011, Federal Register 76(204):65371-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22016903/"
+        },
+        "source_quote": "issuing this final order to temporarily schedule three synthetic cathinones",
+        "note": "From the PubMed abstract only (PMID 22016903); full text not retrieved. Fetched 2026-12-28. The PubMed record has no DOI, so the link is to PubMed."
+      }
+    ],
+    "nature": [
+      {
+        "label": "Natural occurrence",
+        "value": "Dargan et al. describe mephedrone as a synthetic cathinone. No fetched source reports it occurring in a plant, fungus or animal.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dargan et al. 2011, Drug Test Anal",
+          "url": "https://doi.org/10.1002/dta.312"
+        },
+        "source_quote": "is a synthetic cathinone that is used as a recreational drug",
+        "note": "From the PubMed abstract only (PMID 21755604); full text not retrieved. Fetched 2026-12-28. The second sentence records the search result, not a source claim."
+      },
+      {
+        "label": "Parent compound in khat",
+        "value": "Mephedrone is a derivative of cathinone, which Simmons et al. describe as a plant alkaloid in the leaves of khat shrubs grown in East Africa. This is about cathinone; no source reports mephedrone itself in khat.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Simmons et al. 2018, ACS Chem Neurosci",
+          "url": "https://doi.org/10.1021/acschemneuro.8b00147"
+        },
+        "source_quote": "Cathinone is a plant alkaloid found in khat leaves",
+        "note": "From the PubMed abstract only (PMID 29714473); full text not retrieved. Fetched 2026-12-28. Taxonomic or chemical relation is not evidence of content."
+      }
+    ],
+    "lineage": [],
+    "research": [
+      {
+        "label": "Trials in patients",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "None found. Searched PubMed 2026-12-28: 'mephedrone[Title]' (265 records, the 200 most relevant listed); 'mephedrone AND (Clinical Trial[Publication Type] OR Randomized Controlled Trial[Publication Type] OR humans controlled administration)' (19 records, all read: healthy-volunteer pharmacology and unrelated trials). No study tested mephedrone as a treatment. DrugBank's line that it \"has been investigated in Alcohol-Related Disorders and Amphetamine-Related Disorders\" was not traced to a trial. ClinicalTrials.gov not searched (refuses automated fetch)."
+      },
+      {
+        "label": "randomised controlled, healthy volunteers",
+        "value": "Twelve healthy men took mephedrone 200 mg, MDMA 100 mg and placebo by mouth, double-blind. Mephedrone raised blood pressure, heart rate and pupil size, and produced stimulant-like effects, euphoria and mild changes in perception, rated similarly to MDMA but peaking earlier and ending sooner. The authors conclude that, like MDMA, it has high abuse liability, and suggest its short action may explain the more compulsive use users describe.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2016, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2016.75"
+        },
+        "source_quote": "In a similar manner to MDMA, mephedrone exhibits high abuse liability.",
+        "note": "From the PubMed abstract only (PMID 27206266); full text not retrieved. Fetched 2026-12-28. Registered NCT02232789. PMC (PMC5026738) supplied no full text. Not a treatment trial.",
+        "heading": "Mephedrone compared with MDMA",
+        "domain": "clinical"
+      },
+      {
+        "label": "randomised phase I, healthy volunteers",
+        "value": "Volunteers received two doses each in a crossover design; blood levels, heart and subjective effects and blood serotonin all rose in step with dose, with linear kinetics across the range tested.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Olesti et al. 2019, Clin Pharmacol Ther",
+          "url": "https://doi.org/10.1002/cpt.1417"
+        },
+        "source_quote": "Our results showed a linear kinetics of mephedrone at the dose range assayed",
+        "note": "From the PubMed abstract only (PMID 30815856); full text not retrieved. Fetched 2026-12-28.",
+        "domain": "clinical"
+      },
+      {
+        "label": "observational, open-label",
+        "value": "Ten experienced users took mephedrone either by mouth (5) or by snorting (5). Both routes raised euphoria, well-being and heart and blood-pressure measures. Levels in saliva and urine were considerably higher after snorting.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2021, Pharmaceuticals (Basel)",
+          "url": "https://doi.org/10.3390/ph14020100"
+        },
+        "source_quote": "concentrations of mephedrone are considerably higher when self-administered intranasally",
+        "note": "From the PubMed abstract only (PMID 33525579); full text not retrieved. Fetched 2026-12-28. No placebo; the authors call for controlled trials.",
+        "domain": "clinical"
+      },
+      {
+        "label": "prospective observational",
+        "value": "46 regular users were followed for 9 days; 21 chose to use mephedrone and 25 abstained. Those who used reported persistent low mood, physical problems and fatigue in the following days, compared with those who did not, after adjusting for sleep and other drug use.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Homman et al. 2018, Psychopharmacology (Berl)",
+          "url": "https://doi.org/10.1007/s00213-018-4953-1"
+        },
+        "source_quote": "Those who consumed mephedrone reported persistent negative mood, physical problems and fatigue",
+        "note": "From the PubMed abstract only (PMID 29946859); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "The days after",
+        "domain": "clinical"
+      },
+      {
+        "label": "online survey, self-report",
+        "value": "Of 2,295 respondents to a UK dance-music survey, 947 had used mephedrone. 15.1% used weekly or more, and 69.5% named snorting as their usual route. Among those who had also used cocaine, 54.6% rated mephedrone's high as better; those who snorted it were more likely to rate it more addictive than cocaine.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Winstock et al. 2011, Addiction",
+          "url": "https://doi.org/10.1111/j.1360-0443.2010.03130.x"
+        },
+        "source_quote": "Mephedrone appears to be used primarily intranasally and to have comparable abuse potential to cocaine",
+        "note": "From the PubMed abstract only (PMID 20735367); full text not retrieved. Fetched 2026-12-28. Self-selected online sample. Amounts per session in the abstract are not entered.",
+        "domain": "clinical"
+      },
+      {
+        "label": "online survey, self-report",
+        "value": "Compared with 152 MDMA users, 81 mephedrone users reported longer sessions, more sleep problems, anger and anxiety, and afterwards more craving, nasal irritation, paranoia and relationship problems, taking more days to feel normal. Effects while on the drug were broadly similar.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Jones et al. 2016, J Psychopharmacol",
+          "url": "https://doi.org/10.1177/0269881116653106"
+        },
+        "source_quote": "the recovery period for mephedrone was more enduring",
+        "note": "From the PubMed abstract only (PMID 27371497); full text not retrieved. Fetched 2026-12-28.",
+        "domain": "clinical"
+      },
+      {
+        "label": "narrative review",
+        "value": "Comparing mephedrone with MDMA, the authors conclude that mephedrone's effects are shorter, which they link to binge use; its adverse-effect profile appears less severe and its neurotoxic potential low, but its abuse liability is significantly greater. Long-term effects are not yet documented.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Mead and Parrott 2020, Brain Res",
+          "url": "https://doi.org/10.1016/j.brainres.2020.146740"
+        },
+        "source_quote": "The abuse liability of mephedrone is significantly greater than that of MDMA",
+        "note": "From the PubMed abstract only (PMID 32087112); full text not retrieved. Fetched 2026-12-28.",
+        "domain": "clinical"
+      },
+      {
+        "label": "review",
+        "value": "Clinical Pharmacology of the Synthetic Cathinone Mephedrone.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2017, Curr Top Behav Neurosci",
+          "url": "https://doi.org/10.1007/7854_2016_61"
+        },
+        "note": "Title as listed in PubMed (PMID 28012094). Fetched 2026-12-28.",
+        "domain": "clinical",
+        "kind": "citation"
+      },
+      {
+        "label": "review",
+        "value": "Mephedrone (4-methylmethcathinone; 'meow meow'): chemical, pharmacological and clinical issues.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Schifano et al. 2011, Psychopharmacology (Berl)",
+          "url": "https://doi.org/10.1007/s00213-010-2070-x"
+        },
+        "note": "Title as listed in PubMed (PMID 21072502). The authors note some of their information came from user websites. Fetched 2026-12-28.",
+        "domain": "clinical",
+        "kind": "citation"
+      }
+    ],
+    "safety": [
+      {
+        "label": "national death records",
+        "value": "Of 128 alleged mephedrone-associated deaths reported in the UK, mephedrone was found at post-mortem in 90; 62 concluded inquests were analysed. Those who died were mostly young men (mean age 28.8) with a history of drug misuse. 18 deaths (29%) involved self-harm, 11 of them hanging. Mephedrone was the only drug found in 8 cases (13%).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Schifano et al. 2012, J Clin Psychopharmacol",
+          "url": "https://doi.org/10.1097/JCP.0b013e318266c70c"
+        },
+        "source_quote": "Mephedrone alone was identified at postmortem on 8 occasions",
+        "note": "From the PubMed abstract only (PMID 22926609); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Deaths"
+      },
+      {
+        "label": "systematic review of deaths",
+        "value": "Across 18 deaths with mephedrone confirmed by testing, death was attributed to mephedrone intoxication in 9 and to several drugs together in 6. The authors write that mephedrone \"appears to have a rather narrow therapeutic window\", and that amounts thought to be within recreational limits could be fatal combined with other drugs.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Busardò et al. 2015, Eur Rev Med Pharmacol Sci",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26502870/"
+        },
+        "source_quote": "Mephedrone appears to have a rather narrow therapeutic window that makes its use dangerous.",
+        "note": "From the PubMed abstract only (PMID 26502870); full text not retrieved. Fetched 2026-12-28. No DOI in the PubMed record, so the link is to PubMed.",
+        "heading": "Deaths"
+      },
+      {
+        "label": "systematic review, blood levels",
+        "value": "In 77 published cases (34 deaths, 43 non-fatal), median age was 24 and 91.4% were male; alcohol or other drugs were found in 45 of 63 cases (71.4%). Median blood mephedrone was 1.30 mg/L in deaths and 0.12 mg/L in survivors, about 11 times higher.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Chen et al. 2025, Forensic Toxicol",
+          "url": "https://doi.org/10.1007/s11419-024-00693-1"
+        },
+        "source_quote": "Blood mephedrone concentration in dead patients is approximately 11 times higher than in non-fatal cases.",
+        "note": "From the PubMed abstract only (PMID 39031238); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Deaths"
+      },
+      {
+        "label": "review, blood levels",
+        "value": "Since 2010, 97 fatal and 57 non-fatal cases with measured mephedrone were found. Levels in non-fatal cases overlapped those in controlled studies where no acute toxicity occurred. Most were young men who had also taken other drugs; wide individual differences and other drugs make the measurements hard to interpret.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2017, Curr Pharm Des",
+          "url": "https://doi.org/10.2174/1381612823666170704130213"
+        },
+        "source_quote": "a total of 97 fatal cases and 57 non-fatal intoxication cases were identified",
+        "note": "From the PubMed abstract only (PMID 28677506); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Deaths"
+      },
+      {
+        "label": "case series",
+        "value": "Four deaths with mephedrone detected: one attributed solely to mephedrone, one to its adverse effects with heart disease contributing, one to the combined effects of mephedrone and another drug, and one a 17-year-old driver killed in a collision.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Maskell et al. 2011, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/anatox/35.3.188"
+        },
+        "source_quote": "Four deaths related to the drug 4-methylmethcathinone (mephedrone) are reported.",
+        "note": "From the PubMed abstract only (PMID 21439157); full text not retrieved. Fetched 2026-12-28. The second drug in the combined case is named in the abstract and left out here: interaction cards are held for the reviewing pharmacologist.",
+        "heading": "Deaths"
+      },
+      {
+        "label": "case report",
+        "value": "A young man was found dead carrying powders that a police spot test read as 2C-B. Laboratory analysis found mephedrone (80.4 to 87.3% pure) and no 2C-B, and the death was attributed to mephedrone intoxication.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Adamowicz et al. 2013, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/jat/bks085"
+        },
+        "source_quote": "revealing that this was a fatal mephedrone intoxication",
+        "note": "From the PubMed abstract only (PMID 23134715); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "What a test can miss"
+      },
+      {
+        "label": "historical statement",
+        "value": "As of March 2010, the Europol–EMCDDA Joint Report stated there had been only one confirmed death related solely to mephedrone, and none confirmed in the United Kingdom. Later reviews above record more.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Europol–EMCDDA Joint Report on mephedrone, 2010 (drafted March 2010)",
+          "url": "https://www.drugsandalcohol.ie/13130/1/Europol-EMCDDA_Joint_Report_Mephedrone%5B1%5D.pdf"
+        },
+        "source_quote": "There has been only one confirmed death related solely to mephedrone.",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned. Dated statement, kept to show how the record grew."
+      },
+      {
+        "label": "emergency department case series",
+        "value": "89 patients presented to one Scottish emergency department between 1 December and 16 April, the date of UK control, after taking mephedrone (30 alone, 27 with alcohol). The authors describe largely psychiatric and cardiovascular toxicity, and high rates of bingeing and addiction.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Regan et al. 2011, Emerg Med J",
+          "url": "https://doi.org/10.1136/emj.2010.103093"
+        },
+        "source_quote": "A profile of largely psychoactive and cardiovascular toxicity is described",
+        "note": "From the PubMed abstract only (PMID 21183522); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Emergency presentations"
+      },
+      {
+        "label": "multicentre emergency case series",
+        "value": "Across 5,529 emergency presentations for recreational drug toxicity in ten European countries, psychosis occurred in 14 of 245 involving mephedrone (5.7%), compared with 87 of 593 involving amphetamine (14.7%) and 20 of 461 involving MDMA (4.3%).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Vallersnes et al. 2016, BMC Psychiatry",
+          "url": "https://doi.org/10.1186/s12888-016-1002-7"
+        },
+        "source_quote": "but less common in those involving mephedrone (14/245; 5.7 %)",
+        "note": "From the PubMed abstract only (PMID 27538886); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Psychosis"
+      },
+      {
+        "label": "case report",
+        "value": "A 25-year-old man who injected mephedrone in chemsex settings almost every weekend for 4 months developed paranoid psychosis with hallucinations, intense craving and compulsive use, and was reinfected with hepatitis C. Delusions resolved after four weeks of inpatient treatment.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dolengevich-Segal et al. 2016, Case Rep Psychiatry",
+          "url": "https://doi.org/10.1155/2016/8379562"
+        },
+        "source_quote": "psychotic symptoms after slamming mephedrone almost every weekend",
+        "note": "From the PubMed abstract only (PMID 27247820); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Psychosis"
+      },
+      {
+        "label": "case report and scoping review",
+        "value": "A 49-year-old man had ventricular fibrillation after taking mephedrone and was found to have severe disease in three coronary arteries. Across synthetic cathinones, a scoping review found 40 published cases of serious heart events, including 28 cardiac arrests.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Groenewegen et al. 2024, Cardiovasc Toxicol",
+          "url": "https://doi.org/10.1007/s12012-024-09832-x"
+        },
+        "source_quote": "Case 2 involved a 49-year-old male with ventricular fibrillation after 4-methylmethcathinone ingestion",
+        "note": "From the PubMed abstract only (PMID 38411851); full text not retrieved. Fetched 2026-12-28. The review covers ten synthetic cathinones, not mephedrone alone.",
+        "heading": "Heart"
+      },
+      {
+        "label": "survey, self-report",
+        "value": "In a 2010 survey of 1,006 school, college and university students in Tayside, Scotland, 205 (20.3%) had used mephedrone and 4.4% reported daily use. 56% of users reported at least one unwanted effect, and 17.6% reported addiction or dependence symptoms.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dargan et al. 2010, QJM",
+          "url": "https://doi.org/10.1093/qjmed/hcq134"
+        },
+        "source_quote": "A total of 17.6% of users reported 'addiction or dependence' symptoms",
+        "note": "From the PubMed abstract only (PMID 20675396); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Dependence"
+      },
+      {
+        "label": "survey, self-report",
+        "value": "In a global online survey of last-year users, mephedrone users were not clearly different from MDMA users in their odds of reporting three or more DSM-IV dependence symptoms (odds ratio 0.91, 95% confidence interval 0.78 to 1.06, relative to MDMA).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Uosukainen et al. 2015, Int J Drug Policy",
+          "url": "https://doi.org/10.1016/j.drugpo.2014.07.004"
+        },
+        "source_quote": "mephedrone (OR 0.91, 95%CI 0.78-1.06)",
+        "note": "From the PubMed abstract only (PMID 25107829); full text not retrieved. Fetched 2026-12-28. The confidence interval crosses 1. Self-selected online sample.",
+        "heading": "Dependence"
+      },
+      {
+        "label": "survey, self-report",
+        "value": "Among 145 surveyed users, snorting was the usual route (84.4%); the 11% who injected used more often and at higher amounts, more often also used opiates, and had more psychiatric symptoms.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Kapitány-Fövény et al. 2015, Hum Psychopharmacol",
+          "url": "https://doi.org/10.1002/hup.2490"
+        },
+        "source_quote": "Intravenous mephedrone use is associated with a higher risk of harmful drug use",
+        "note": "From the PubMed abstract only (PMID 26216556); full text not retrieved. Fetched 2026-12-28.",
+        "heading": "Injecting"
+      },
+      {
+        "label": "observational, poisons centre",
+        "value": "Of 4,289 new psychoactive substance poisonings reported to the Dutch Poisons Information Center from 2012 to 2025, the substances reported most often included 3-MMC, bromazolam, 4-FA, 2C-B and 4-MMC (each 5 to 22% of the total). Cathinones were the leading category from 2019 to 2023 and in 2025.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Nugteren-van Lonkhuyzen et al. 2026, Addiction",
+          "url": "https://doi.org/10.1111/add.70511"
+        },
+        "source_quote": "were reported most frequently (5-22% of 4289 NPS poisonings)",
+        "note": "From the PubMed abstract only (PMID 42411193); full text not retrieved. Fetched 2026-12-28. Self-reported exposures, not analytically confirmed. The abstract does not give mephedrone's own share.",
+        "heading": "How often it appears in poisonings"
+      },
+      {
+        "label": "Medication interactions",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+      }
+    ],
+    "dose": [
+      {
+        "label": "Dose amounts outside research",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+      },
+      {
+        "label": "Trial dose · compared with MDMA",
+        "value": "Oral mephedrone 200 mg, MDMA 100 mg and placebo, single doses, in 12 healthy male volunteers, double-blind crossover.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2016, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2016.75"
+        },
+        "source_quote": "mephedrone 200 mg, MDMA 100 mg, and placebo",
+        "note": "From the PubMed abstract only (PMID 27206266); full text not retrieved. Fetched 2026-12-28. Doses in a research setting, not guidance."
+      },
+      {
+        "label": "Trial dose · dose-response",
+        "value": "Mephedrone at 50 and 100 mg (3 volunteers) and at 150 and 200 mg (6 volunteers), crossover, phase I. The authors describe the range as compatible with recreational use.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Olesti et al. 2019, Clin Pharmacol Ther",
+          "url": "https://doi.org/10.1002/cpt.1417"
+        },
+        "source_quote": "50 and 100 mg (n = 3) and 150 and 200 mg (n = 6)",
+        "note": "From the PubMed abstract only (PMID 30815856); full text not retrieved. Fetched 2026-12-28. Route not stated in the abstract. Doses in a research setting, not guidance."
+      },
+      {
+        "label": "Trial dose · intranasal",
+        "value": "100 mg of pure mephedrone hydrochloride, snorted once by six healthy male volunteers.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Czerwinska et al. 2021, J Anal Toxicol",
+          "url": "https://doi.org/10.1093/jat/bkaa134"
+        },
+        "source_quote": "six healthy male volunteers nasally insufflated 100 mg of pure mephedrone hydrochloride",
+        "note": "From the PubMed abstract only (PMID 32986113); full text not retrieved. Fetched 2026-12-28. Controlled administration, not guidance."
+      },
+      {
+        "label": "Observational dose · self-chosen",
+        "value": "Ten experienced users chose their own single dose: by mouth 100 to 200 mg (mean 150 mg, 5 people) or snorted 50 to 100 mg (mean 70 mg, 5 people). No placebo.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2021, Pharmaceuticals (Basel)",
+          "url": "https://doi.org/10.3390/ph14020100"
+        },
+        "source_quote": "orally (n = 5, 100-200 mg; mean 150 mg)",
+        "note": "From the PubMed abstract only (PMID 33525579); full text not retrieved. Fetched 2026-12-28."
+      },
+      {
+        "label": "Time to peak blood level",
+        "value": "By mouth (200 mg), peak plasma level came at 1.25 hours, against 2.00 hours for MDMA. Snorted (100 mg), mean time to peak was 52.5 minutes in plasma.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2016, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2016.75"
+        },
+        "source_quote": "peaked at 1.25 h and 2.00 h, respectively",
+        "note": "From the PubMed abstract only (PMID 27206266); full text not retrieved. Fetched 2026-12-28. Intranasal figure from Czerwinska et al. 2021 (https://doi.org/10.1093/jat/bkaa134): \"mean Tmax of 52.5 ± 20.7 min in plasma\"."
+      },
+      {
+        "label": "Duration of effects",
+        "value": "In the controlled oral study, effects of mephedrone peaked earlier and were shorter in duration than MDMA's. The abstract gives no duration in hours.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2016, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2016.75"
+        },
+        "source_quote": "effects peaked earlier and were shorter in duration",
+        "note": "From the PubMed abstract only (PMID 27206266); full text not retrieved. Fetched 2026-12-28. Duration in hours not found in a fetched source; full text not available from PMC."
+      },
+      {
+        "label": "Half-life",
+        "value": "Elimination half-life was 2.15 hours after oral mephedrone, against 7.89 hours for MDMA. After snorting, mean half-life was 1.98 hours in plasma and 2.12 hours in whole blood.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Papaseit et al. 2016, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/npp.2016.75"
+        },
+        "source_quote": "The elimination half-life for mephedrone was 2.15 h and 7.89 h for MDMA.",
+        "note": "From the PubMed abstract only (PMID 27206266); full text not retrieved. Fetched 2026-12-28. Intranasal figures from Czerwinska et al. 2021: \"mean t1/2 of 1.98 ± 0.30 h in plasma and 2.12 ± 0.33 h in whole blood\"."
+      }
+    ],
+    "legal": [
+      {
+        "label": "United States, federal · statute",
+        "value": "Mephedrone is listed in Schedule I of the federal Controlled Substances Act at 21 U.S.C. 812, Schedule I, paragraph (c), item (18): \"4-methylmethcathinone (Mephedrone)\". Items (18) to (28) were added by Pub. L. 112-144, section 1152(b), July 9, 2012. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 U.S.C. 812, United States Code Online (Office of the Law Revision Counsel)",
+          "url": "https://uscode.house.gov/us/usc/t21/s812/"
+        },
+        "source_quote": "4-methylmethcathinone (Mephedrone).",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned.",
+        "heading": "Schedule I under the Controlled Substances Act"
+      },
+      {
+        "label": "United States, federal · regulation",
+        "value": "The DEA regulation listing Schedule I substances, 21 CFR 1308.11, places 4-methylmethcathinone (mephedrone) at paragraph (d)(36), hallucinogenic substances, controlled substance code 1248. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+        },
+        "source_quote": "(36) 4-methylmethcathinone (Mephedrone)",
+        "note": "Read through WebFetch on 2026-12-28; the tool returns quoted passages, not the whole page, so the quote was checked against the passage it returned.",
+        "heading": "DEA schedule listing and code number"
+      },
+      {
+        "label": "United States, federal · earlier temporary order",
+        "value": "Before the 2012 statute, the DEA's 2011 final order temporarily placed mephedrone in Schedule I under 21 U.S.C. 811(h). Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DEA 2011, Federal Register 76(204):65371-5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22016903/"
+        },
+        "source_quote": "pursuant to the temporary scheduling provisions of 21 U.S.C. 811(h)",
+        "note": "From the PubMed abstract only (PMID 22016903); full text not retrieved. Fetched 2026-12-28. For Sean McAllister: the effective date of the 2011 order is not in the abstract."
+      },
+      {
+        "label": "United States, other states",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Backlog unit 12."
+      },
+      {
+        "label": "Rest of the world",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Country rows from primary legal sources only. Historical control dates for the United Kingdom (16 April 2010) and the EU Council decision (2 December 2010) are recorded under overview as history, not as current status. For Sean McAllister: international treaty status not yet sourced."
+      }
+    ],
+    "practice": [
+      {
+        "label": "What is specific to 4-MMC (mephedrone)",
+        "value": null,
+        "tier": "practice",
+        "status": "pending",
+        "note": "Practice draft to follow."
+      }
+    ]
+  }
+}

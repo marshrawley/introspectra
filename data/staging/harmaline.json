@@ -1,0 +1,582 @@
+{
+ "id": "harmaline",
+ "name": "Harmaline",
+ "aka": [
+  "a beta-carboline in Syrian rue (Peganum harmala) seed and the ayahuasca vine (Banisteriopsis caapi)"
+ ],
+ "status": "unreviewed",
+ "group": "other",
+ "family": "Beta-carbolines",
+ "sections": {
+  "overview": [
+   {
+    "label": "Molecular formula",
+    "value": "C13H14N2O",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB13875, Harmaline (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB13875"
+    },
+    "source_quote": "C13H14N2O",
+    "note": "Moloudizargari et al. 2013 (Pharmacognosy Reviews, full text read) print the formula as 'C_13_H_15_ON_2_', which does not match; the reviewer should confirm against a second database. Read with the fetch tool from DrugBank's public card. CAS number, IUPAC name, monoisotopic weight, groups and cross-references to other databases were not shown to an anonymous reader, so they are not entered. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "SMILES",
+    "value": "COC1=CC2=C(C=C1)C1=C(N2)C(C)=NCC1",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB13875, Harmaline (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB13875"
+    },
+    "source_quote": "COC1=CC2=C(C=C1)C1=C(N2)C(C)=NCC1",
+    "note": "Read with the fetch tool from DrugBank's public card. CAS number, IUPAC name, monoisotopic weight, groups and cross-references to other databases were not shown to an anonymous reader, so they are not entered. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "InChIKey",
+    "value": "RERZNCLIYCABFS-UHFFFAOYSA-N",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB13875, Harmaline (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB13875"
+    },
+    "source_quote": "RERZNCLIYCABFS-UHFFFAOYSA-N",
+    "note": "Read with the fetch tool from DrugBank's public card. CAS number, IUPAC name, monoisotopic weight, groups and cross-references to other databases were not shown to an anonymous reader, so they are not entered. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "Molecular weight",
+    "value": "214.2631 g/mol (average)",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB13875, Harmaline (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB13875"
+    },
+    "source_quote": "214.2631 g/mol",
+    "note": "Read with the fetch tool from DrugBank's public card. CAS number, IUPAC name, monoisotopic weight, groups and cross-references to other databases were not shown to an anonymous reader, so they are not entered. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical identity",
+    "value": "Recorded in DrugBank as Harmaline, accession DB13875, an experimental small molecule. The identifiers on this tab are DrugBank's.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB13875, Harmaline (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB13875"
+    },
+    "source_quote": "Harmaline",
+    "note": "Read with the fetch tool from DrugBank's public card. CAS number, IUPAC name, monoisotopic weight, groups and cross-references to other databases were not shown to an anonymous reader, so they are not entered. PubChem refuses automated fetch. Fetched 2026-12-28."
+   },
+   {
+    "label": "Structure diagram",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+   },
+   {
+    "label": "Mechanism · MAO-A inhibition, purified enzyme",
+    "value": "Kim and colleagues tested beta-carbolines on purified monoamine oxidase A (MAO-A), the enzyme that breaks down serotonin and similar molecules. All were reversible, competitive inhibitors selective for MAO-A. Harmaline was among the most effective, with a Ki of 48 nM (harmine: 5 nM).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Kim et al. 1997, Archives of Biochemistry and Biophysics",
+     "url": "https://doi.org/10.1006/abbi.1996.9771"
+    },
+    "source_quote": "with low Ki values of 5, 69, 15, and 48 nM, respectively",
+    "note": "In vitro. The abstract lists harmine, 2-methylharminium, 2,9-dimethylharminium and harmaline with Ki values of 5, 69, 15 and 48 nM 'respectively', so harmaline's value is the fourth. Enzyme source species not stated in the abstract. Ki is binding strength, not a dose. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Mechanism · MAO-A inhibition, human liver enzyme",
+    "value": "Using human liver enzyme, Jiang and colleagues measured harmaline's half-maximal inhibition (IC50) of MAO-A at 0.10 ± 0.08 µM, against 0.38 ± 0.21 µM for harmine. They could not obtain IC50 values for acetylcholinesterase.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Jiang et al. 2019, Phytomedicine",
+     "url": "https://doi.org/10.1016/j.phymed.2019.152967"
+    },
+    "source_quote": "the IC_50_ value of HAL on MAO-A was 0.10 ± 0.08 µm",
+    "note": "In vitro cocktail assay; the abstract abbreviates harmaline as HAL and prints the unit as 'µm', read here as micromolar. The same paper's rat findings are not entered. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Mechanism · MAO-A inhibition, rat brain",
+    "value": "In rat brain tissue, Gerardy and Dresse measured harmaline's IC50 for MAO-A at 55 nM and described it as a reversible inhibitor, less potent than the reference drugs clorgyline and befloxatone.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Gerardy & Dresse 2002, Progress in Neuro-Psychopharmacology & Biological Psychiatry",
+     "url": "https://doi.org/10.1016/s0278-5846(01)00232-9"
+    },
+    "source_quote": "vs. 40 and 55 nM",
+    "note": "In vitro and ex vivo, rat brain homogenates. The abstract lists IC50 values for four compounds in paired order; 55 nM is assigned to harmaline by that order, which a reviewer should confirm. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Mechanism · selective for MAO-A in living cells",
+    "value": "In living cells, Santillo and colleagues found that beta-carbolines including harmaline (1 µM for 90 minutes) inhibited MAO by 40 to 99% in nerve-like cells where MAO-A was the active form, but by less than 12% in liver cells where MAO-B was mainly active. Harmaline and harmine together acted additively (combination index 1.01 to 1.25).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Santillo et al. 2014, Toxicology in Vitro",
+     "url": "https://doi.org/10.1016/j.tiv.2013.12.006"
+    },
+    "source_quote": "harmaline/harmine (CI, 1.01-1.25)",
+    "note": "In vitro cell lines (rat PC12, rat MH1C1, human HuH-7). Authors are at the US FDA. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Mechanism · Peganum harmala seed extract",
+    "value": "Herraiz and colleagues found Peganum harmala seed extracts to be strong, reversible and competitive inhibitors of human MAO-A (IC50 27 µg/l) but poor inhibitors of MAO-B, and attributed the seed effect to harmaline and harmine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Herraiz et al. 2010, Food and Chemical Toxicology",
+     "url": "https://doi.org/10.1016/j.fct.2009.12.019"
+    },
+    "source_quote": "Inhibition of MAO-A by seed extracts was quantitatively attributed to harmaline and harmine",
+    "note": "In vitro. An extract figure, not a figure for pure harmaline. A later paper by Herraiz & Guillén 2018 (Biomed Res Int, abstract) reports an IC50 of 49.9 µg/L for P. harmala seed extracts. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "Metabolism in people",
+    "value": "After 10 healthy men took encapsulated ayahuasca, Riba and colleagues found conjugates of harmalol (harmaline's O-demethylated metabolite) and related compounds abundant in 24-hour urine. Recovery of each harmala alkaloid plus its O-demethylated metabolite varied from 9 to 65%, which the authors read as meaning O-demethylation plus conjugation is a main but probably not the only route.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Riba et al. 2012, Drug Testing and Analysis",
+     "url": "https://doi.org/10.1002/dta.1344"
+    },
+    "source_quote": "recoveries of each harmala alkaloid plus its O-demethylated metabolite varied greatly between 9 and 65%",
+    "note": "Ayahuasca contains several alkaloids; results are not specific to harmaline. That harmalol is harmaline's O-demethylation metabolite is stated in Yritia et al. 2002 (J Chromatogr B, abstract). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Metabolism in the laboratory",
+    "value": "Zhao and colleagues found three harmaline metabolites with human liver microsomes and nine in rats, and showed for the first time that rats convert harmaline into harmine. They propose five routes: dehydrogenation, 7-O-demethylation, hydroxylation and two kinds of conjugation.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Zhao et al. 2012, Food Chemistry",
+     "url": "https://doi.org/10.1016/j.foodchem.2012.03.024"
+    },
+    "source_quote": "harmaline is shown transforming to harmine by oxidative dehydrogenation in rat",
+    "note": "In vitro and rat data. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first isolation",
+    "value": "Moloudizargari and colleagues state that harmaline was first isolated by Göbel from the seeds and roots of Peganum harmala and is the plant's major alkaloid.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Moloudizargari et al. 2013, Pharmacognosy Reviews",
+     "url": "https://doi.org/10.4103/0973-7847.120524"
+    },
+    "source_quote": "first isolated by Göbel from the seeds and roots of P. harmala",
+    "note": "Read from the PMC full text (PMC3841998). No year is given in the text read, and none is entered. Secondary review. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · how ayahuasca's chemistry was worked out",
+    "value": "In 1984 McKenna and colleagues set out to test the proposal that the beta-carbolines in the ayahuasca vine, harmine, harmaline and tetrahydroharmine, protect DMT from breakdown by MAO so that it works when swallowed. They found ayahuasca an extremely effective MAO inhibitor in the test tube, in proportion to its beta-carboline content, and that the beta-carbolines' effects in combination were additive.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "McKenna et al. 1984, Journal of Ethnopharmacology",
+     "url": "https://doi.org/10.1016/0378-8741(84)90003-5"
+    },
+    "source_quote": "This mechanism has been proposed to underlie the oral activity of ayahuasca",
+    "note": "In vitro assays on eight Peruvian ayahuasca samples. The abstract states the mechanism 'has not been experimentally confirmed' as of that study. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first measurements in human blood",
+    "value": "Callaway and colleagues reported in 1996 what they describe as the first measurements of DMT and harmala alkaloids in plasma after ritual ayahuasca drinking, in 15 healthy men.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Callaway et al. 1996, Journal of Analytical Toxicology",
+     "url": "https://doi.org/10.1093/jat/20.6.492"
+    },
+    "source_quote": "These are the first reported observations of DMT and harmala alkaloids in plasma",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "review",
+    "value": "Pharmacological and therapeutic effects of Peganum harmala and its main alkaloids",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Moloudizargari et al. 2013, Pharmacognosy Reviews",
+     "url": "https://doi.org/10.4103/0973-7847.120524"
+    },
+    "kind": "citation",
+    "note": "Narrative review, mostly preclinical. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   },
+   {
+    "label": "review",
+    "value": "Recent pharmacological developments in β-carboline alkaloid \"harmaline\"",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Khan et al. 2013, European Journal of Pharmacology",
+     "url": "https://doi.org/10.1016/j.ejphar.2013.05.003"
+    },
+    "kind": "citation",
+    "note": "Narrative review of mostly preclinical activities. Fetched 2026-12-28.",
+    "domain": "mechanism"
+   }
+  ],
+  "nature": [
+   {
+    "label": "Peganum harmala (Syrian rue)",
+    "value": "Harmaline 5.6% and harmine 4.3% of dry seed weight, with harmalol 0.6% and tetrahydroharmine 0.1%. Seeds and roots held the most alkaloids, stems and leaves little, flowers none. Roots contained harmine (2.0%) and harmol (1.4%).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Herraiz et al. 2010, Food and Chemical Toxicology",
+     "url": "https://doi.org/10.1016/j.fct.2009.12.019"
+    },
+    "source_quote": "Harmine and harmaline accumulated in dry seeds at 4.3% and 5.6% (w/w)",
+    "note": "Sample origin and number not given in the abstract. Harmaline is not reported among the root alkaloids in the abstract. The absence in flowers is a finding. Moloudizargari et al. 2013 cite a separate study giving harmaline 56.0 mg/g in seeds; that is second-hand and not entered. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "kind": "plant"
+   },
+   {
+    "label": "Banisteriopsis caapi (ayahuasca vine)",
+    "value": "Mean harmaline 0.451 mg/g in dried vine across 159 samples from several Brazilian regions, measured by LC-MS/MS, against harmine 4.79 mg/g and tetrahydroharmine 2.18 mg/g. Harmaline was the lowest of the three in most samples, and amounts varied widely between samples.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Santos et al. 2020, Plants",
+     "url": "https://doi.org/10.3390/plants9070870"
+    },
+    "source_quote": "0.451 mg/g harmaline",
+    "note": "Read from the PMC full text (PMC7411993). Variation between samples was large (RSD 78.9 to 170% across the three alkaloids). One of the co-authors lists an affiliation with the União do Vegetal. Fetched 2026-12-28.",
+    "kind": "plant"
+   },
+   {
+    "label": "Other Malpighiaceae vines · negative result",
+    "value": "The other Malpighiaceae plants tested in the same study contained no beta-carbolines, except one Diplopterys pubipetala sample.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Santos et al. 2020, Plants",
+     "url": "https://doi.org/10.3390/plants9070870"
+    },
+    "source_quote": "The other Malpighiaceae samples did not contain β-carbolines",
+    "note": "Read from the PMC full text (PMC7411993). A recorded negative: being in the same plant family is not evidence of content. Fetched 2026-12-28."
+   },
+   {
+    "label": "Ayahuasca brew · harmaline content",
+    "value": "Across 33 ayahuasca brews from Brazil, harmaline ranged from 0.012 to 0.945 mg/mL. In paired samples, the brew had a higher harmaline-to-harmine ratio than the vine it was made from, which the authors read as harmine being reduced to harmaline and tetrahydroharmine during brewing.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Santos et al. 2020, Plants",
+     "url": "https://doi.org/10.3390/plants9070870"
+    },
+    "source_quote": "0.012 to 0.945 mg/mL harmaline",
+    "note": "Read from the PMC full text (PMC7411993). A drink, not a plant. Fetched 2026-12-28."
+   },
+   {
+    "label": "Ayahuasca brew · one trial batch",
+    "value": "The single ayahuasca batch used in a randomised trial in depression contained 0.24 ± 0.03 mg/ml harmaline, alongside 1.86 mg/ml harmine, 1.20 mg/ml tetrahydroharmine and 0.36 mg/ml DMT.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Palhano-Fontes et al. 2019, Psychological Medicine",
+     "url": "https://doi.org/10.1017/S0033291718001356"
+    },
+    "source_quote": "0.24 ± 0.03 mg/ml of harmaline",
+    "note": "Read from the PMC full text (PMC6378413), Methods. Batch prepared by a Barquinha church branch in Ji-Paraná, Brazil, measured by mass spectrometry at two time points. Published online 2018; PubMed gives the issue year as 2019. Fetched 2026-12-28."
+   },
+   {
+    "label": "Peganum harmala seed tea",
+    "value": "Harmaline, harmine and harmol were found in Peganum harmala seed infusions analysed by capillary electrophoresis.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Tascón et al. 2017, Drug Testing and Analysis",
+     "url": "https://doi.org/10.1002/dta.1989"
+    },
+    "source_quote": "harmaline, harmine, and harmol were found in the infusion samples",
+    "note": "Presence only; the abstract gives no amounts. A method-validation paper. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Other plants that contain it",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "A species is entered only when a paper measured harmaline in it. Frison et al. 2008 name Passiflora incarnata among plants with beta-carbolines, but no measurement of harmaline in it was read. Tran et al. 2024 (cited in the DMT record) report harmaline in B. caapi; not re-read this session, so not entered. Searched PubMed 2026-12-28: 'Peganum harmala alkaloid content seeds harmaline HPLC' (4 records), 'Banisteriopsis caapi harmine harmaline tetrahydroharmine quantification' (2 records)."
+   }
+  ],
+  "lineage": [
+   {
+    "label": "Peganum harmala in folk medicine",
+    "value": "Moloudizargari and colleagues report that the seeds, bark and root of Peganum harmala have long been used as folk medicine in Iran and other countries, and that it has been used traditionally to bring on menstruation and abortion in the Middle East, India and North Africa.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Moloudizargari et al. 2013, Pharmacognosy Reviews",
+     "url": "https://doi.org/10.4103/0973-7847.120524"
+    },
+    "source_quote": "seeds, bark, and root have been used as folk medicine",
+    "note": "Read from the PMC full text (PMC3841998). A pharmacology review citing earlier sources, not fieldwork. The abortion-related use has a matching harm record on the Risk tab. Fetched 2026-12-28."
+   },
+   {
+    "label": "Peganum harmala in Moroccan practice",
+    "value": "A Moroccan poison-centre team writes that Peganum harmala is commonly used in traditional medicine in Morocco for its sedative and emmenagogue properties, which also exposes users to overdose and poisoning.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Achour et al. 2012, Thérapie",
+     "url": "https://doi.org/10.2515/therapie/2012003"
+    },
+    "source_quote": "commonly used in traditional medicine in Morocco for its sedative and emmenagogue properties",
+    "note": "Background statement in a poisoning case series (French article, English abstract), not ethnography. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Ayahuasca in Amazonian practice",
+    "value": "Santos and colleagues describe ayahuasca, which contains harmaline from the Banisteriopsis caapi vine, as a drink traditionally used in religious rituals and for healing among Indigenous communities of the Amazon, a use that has spread across Brazil since the 1970s and more recently to other countries.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Santos et al. 2020, Plants",
+     "url": "https://doi.org/10.3390/plants9070870"
+    },
+    "source_quote": "traditionally used in religious rituals and as medicine among indigenous communities",
+    "note": "Read from the PMC full text (PMC7411993). A chemistry paper's background statement citing other works, not fieldwork. Callaway et al. 1996 (abstract) describe religious use in Brazil 'since pre-Columbian times'; that is their claim, not a dated record. Fetched 2026-12-28."
+   },
+   {
+    "label": "Ethnographic sources still to read",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No ethnographic fieldwork on Peganum harmala or on harmala-specific use was read this session. Searched PubMed 2026-12-28 ('Peganum harmala ethnobotanical survey traditional use fumigation': no results). Ayahuasca lineage belongs with the ayahuasca and DMT records; it is noted here only because harmaline is one of the vine's alkaloids."
+   }
+  ],
+  "research": [
+   {
+    "label": "Trials of harmaline alone",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "None found. Searched PubMed 2026-12-28: 'harmaline AND (volunteers OR \"in man\" OR humans[MeSH Terms]) AND (oral OR intravenous)' (14 records, all screened: ayahuasca studies, animal work and self-experiment reports, no trial of harmaline alone); 'harmaline[Title]' (366 records, first 60 title-screened: almost all animal tremor or cell studies). A 2024 phase 1 study of harmine alone (PMC11549898) exists but harmine is a different molecule and is not entered here.",
+    "domain": "clinical"
+   },
+   {
+    "label": "randomised, placebo-controlled · ayahuasca in treatment-resistant depression",
+    "value": "Palhano-Fontes and colleagues gave one dose of ayahuasca or placebo to 29 patients with treatment-resistant depression. Depression scores were lower with ayahuasca at days 1, 2 and 7, and response at day 7 was 64% against 27% with placebo. The brew contained harmaline among other alkaloids, so the result cannot be credited to harmaline.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Palhano-Fontes et al. 2019, Psychological Medicine",
+     "url": "https://doi.org/10.1017/S0033291718001356"
+    },
+    "source_quote": "significantly higher in the ayahuasca group at D7 (64% v. 27%; p = 0.04)",
+    "note": "Read from the PMC full text (PMC6378413). Harmaline was a minor component of the batch (see Nature tab). Placebo blinding with psychedelics is difficult. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "healthy volunteers · harmaline levels after ritual ayahuasca",
+    "value": "In 15 healthy men who drank ayahuasca in a ritual setting, the highest plasma harmaline concentration was 9.4 ng/mL, far below harmine (222.3 ng/mL) and tetrahydroharmine (134.5 ng/mL).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Callaway et al. 1996, Journal of Analytical Toxicology",
+     "url": "https://doi.org/10.1093/jat/20.6.492"
+    },
+    "source_quote": "and 9.4 ng/mL for harmaline",
+    "note": "Measurement method paper; harmaline is a minor ayahuasca alkaloid. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "healthy volunteers · ayahuasca pharmacokinetics",
+    "value": "Pharmacokinetics of Hoasca alkaloids in healthy humans",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Callaway et al. 1999, Journal of Ethnopharmacology",
+     "url": "https://doi.org/10.1016/s0378-8741(98)00168-8"
+    },
+    "kind": "citation",
+    "note": "Harmaline was measured in the tea and in plasma of 15 volunteers, but the abstract gives no harmaline figures and the full text was not retrieved. Fetched 2026-12-28.",
+    "domain": "clinical"
+   },
+   {
+    "label": "healthy volunteers · randomised, placebo-controlled ayahuasca study",
+    "value": "Human pharmacology of ayahuasca: subjective and cardiovascular effects, monoamine metabolite excretion, and pharmacokinetics",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Riba et al. 2003, Journal of Pharmacology and Experimental Therapeutics",
+     "url": "https://doi.org/10.1124/jpet.103.049882"
+    },
+    "kind": "citation",
+    "note": "18 volunteers; harmaline pharmacokinetics are in tables not read. Fetched 2026-12-28.",
+    "domain": "clinical"
+   }
+  ],
+  "safety": [
+   {
+    "label": "Poisoning reports from Morocco",
+    "value": "A Moroccan poison and pharmacovigilance centre reviewed 200 Peganum harmala poisonings from 1984 to 2008, mostly in women (167 of 200). Reasons included use as a remedy (32.5%), suicide attempts (28.5%) and attempted abortion (13.5%). Symptoms were mainly neurological, digestive and cardiovascular. Of 114 cases with a known outcome, 7 people died, a fatality rate of 6.2%.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Achour et al. 2012, Thérapie",
+     "url": "https://doi.org/10.2515/therapie/2012003"
+    },
+    "source_quote": "7 deaths have been deplored with a fatality rate of 6.2%",
+    "note": "These are poisonings with the whole plant, which also contains other alkaloids; they cannot be attributed to harmaline alone. Retrospective case series. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "What harmala intoxication looks like",
+    "value": "Frison and colleagues list the toxic effects reported after plant preparations containing beta-carbolines: visual and auditory hallucinations, loss of coordination when walking, nausea, vomiting, confusion and agitation. They report a confirmed case after a seed infusion made from seeds bought online.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Frison et al. 2008, Forensic Science International",
+     "url": "https://doi.org/10.1016/j.forsciint.2008.05.003"
+    },
+    "source_quote": "visual and auditory hallucinations, locomotor ataxia, nausea, vomiting, confusion and agitation",
+    "note": "Case report with toxicology; the symptom list is the authors' summary. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Case · severe poisoning in pregnancy",
+    "value": "Berdai and colleagues report a woman 22 weeks pregnant who took Peganum harmala seeds and developed reduced consciousness, kidney failure needing dialysis and liver injury, and lost the pregnancy. She was left with cerebellar ataxia and nerve damage in the limbs.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Berdai et al. 2014, Case Reports in Emergency Medicine",
+     "url": "https://doi.org/10.1155/2014/783236"
+    },
+    "source_quote": "she kept unusual sequelae: cerebellar ataxia and peripheral polyneuropathy",
+    "note": "Single case. Open access in PMC (PMC4053228), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Case · shock and kidney failure",
+    "value": "Ghizlane and colleagues report a 20-year-old pregnant woman poisoned with Peganum harmala who arrived in shock with kidney failure, liver injury, low platelets and areas of brain ischaemia with bleeding. She needed ventilation and dialysis and was discharged after about six weeks.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ghizlane et al. 2021, Annals of Medicine and Surgery",
+     "url": "https://doi.org/10.1016/j.amsu.2021.102649"
+    },
+    "source_quote": "Hemodialysis was needed for her renal failure and anuria.",
+    "note": "Single case. The title says 'fatal poisoning' but the case described in the abstract survived; the reviewer should check the full text (PMC8350184, not read). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Pregnancy",
+    "value": "Moloudizargari and colleagues report that Peganum harmala has been used to induce abortion and that its quinazoline alkaloids, not harmaline, have been credited with that effect.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Moloudizargari et al. 2013, Pharmacognosy Reviews",
+     "url": "https://doi.org/10.4103/0973-7847.120524"
+    },
+    "source_quote": "Quinazoline alkaloids (e.g., vasicine and vasicinone) within P. harmala have been attributed",
+    "note": "Read from the PMC full text (PMC3841998). Relevant because seed preparations carry these other alkaloids along with harmaline. Fetched 2026-12-28."
+   },
+   {
+    "label": "Tremor in animals",
+    "value": "Harmaline is used in research to cause tremor in rodents and pigs as a model of essential tremor. In three rhesus monkeys given 2 to 12 mg/kg by injection, whole-body tremor began within 30 minutes at 10 to 14 Hz, with large differences between animals; task performance was mostly unaffected at 2 mg/kg and largely lost at 8 mg/kg.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Bello et al. 2021, Tremor and Other Hyperkinetic Movements",
+     "url": "https://doi.org/10.5334/tohm.634"
+    },
+    "source_quote": "Whole-body tremors manifested within 30 minutes of threshold-dose administration",
+    "note": "Read from the PMC full text (PMC8447964). Animal data by injection; does not translate to a human dose. The authors note harmaline's known effects on the inferior olive and possible vertigo-related avoidance. Fetched 2026-12-28."
+   },
+   {
+    "label": "Medication interactions",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+   }
+  ],
+  "dose": [
+   {
+    "label": "Dose amounts outside research",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+   },
+   {
+    "label": "Trial doses of harmaline alone",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No human study giving harmaline alone was found (see Research tab for the searches). Animal doses on the Risk tab are not human doses."
+   },
+   {
+    "label": "Harmaline in a trial dose of ayahuasca",
+    "value": "In a randomised trial in depression, patients drank 1 ml/kg of ayahuasca adjusted to contain 0.36 mg/kg of DMT. The batch contained 0.24 ± 0.03 mg/ml harmaline, so harmaline was a minor part of the dose.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Palhano-Fontes et al. 2019, Psychological Medicine",
+     "url": "https://doi.org/10.1017/S0033291718001356"
+    },
+    "source_quote": "Patients received a single dose of 1 ml/kg of placebo or ayahuasca",
+    "note": "Read from the PMC full text (PMC6378413), Methods. The harmaline amount per kg is not stated by the authors and is not calculated here. Record of what a trial did, not dosing guidance. Fetched 2026-12-28."
+   },
+   {
+    "label": "Peak blood level after ayahuasca",
+    "value": "After ritual ayahuasca, the highest plasma harmaline level measured in 15 healthy men was 9.4 ng/mL.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Callaway et al. 1996, Journal of Analytical Toxicology",
+     "url": "https://doi.org/10.1093/jat/20.6.492"
+    },
+    "source_quote": "and 9.4 ng/mL for harmaline",
+    "note": "Time to peak and half-life are not in the abstract. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Half-life, onset and duration",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not sourced. Harmaline's human half-life and the timing of its effects were not found in any text read. Callaway et al. 1999 and Riba et al. 2003 report harmala pharmacokinetics in tables that were not obtained (Callaway 1999 is not in PMC; the Riba 2003 journal PDF failed earlier, per the DMT record's note)."
+   }
+  ],
+  "legal": [
+   {
+    "label": "United States, federal",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not entered as a value because no fetched official text states harmaline's status. Read 2026-12-28 with the fetch tool: harmaline, harmine and harmala do not appear in 21 U.S.C. 812 (stored copy current through Public Law 119-162) or anywhere in 21 CFR Part 1308 (up to date as of 10/22/2026; read in three parts). Absence from these lists is not a statement of legal status, and the fetch tool's reading of long pages has been wrong before. For Sean McAllister: whether harmaline or Peganum harmala seed is federally controlled in any form, including under the analogue provisions, and how ayahuasca's status bears on harmaline. Not legal advice."
+   },
+   {
+    "label": "United States, other states",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12."
+   },
+   {
+    "label": "Rest of the world",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not yet sourced from any statute or regulator."
+   }
+  ],
+  "practice": [
+   {
+    "label": "What is specific to Harmaline",
+    "value": null,
+    "tier": "practice",
+    "status": "pending",
+    "note": "Practice draft to follow."
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "note": "Plain-language summaries. Every sentence restates entries it refs; nothing new.",
+ "molecules": {
+  "ibogaine": {
+   "status": "draft",
+   "one_line": "A plant alkaloid from an African shrub, studied for opioid withdrawal, that can disturb the heart's rhythm and has been linked to deaths.",
+   "layers": [
+    {"key": "what-it-is", "title": "What it is",
+     "text": "Ibogaine is the main alkaloid in the root bark of the iboga shrub. In the body it turns into noribogaine, which stays around for days. Researchers say it acts on many brain systems at once, not on one main target.",
+     "refs": ["ibogaine/overview[7]", "ibogaine/overview[9]", "ibogaine/overview[10]", "ibogaine/nature[0]"]},
+    {"key": "where-it-comes-from", "title": "Where it comes from",
+     "text": "Ibogaine is found in the root bark of Tabernanthe iboga. One measured sample of bark from Gabon was 1.93% ibogaine by weight. It has also been measured in two Mexican Tabernaemontana species. Some ibogaine used in research is made in a lab from an alkaloid taken from another African tree.",
+     "refs": ["ibogaine/nature[0]", "ibogaine/nature[1]", "ibogaine/nature[2]"]},
+    {"key": "how-long", "title": "How long it lasts",
+     "text": "After a small test dose in healthy people, noribogaine peaked at about 4 hours. Noribogaine leaves the body slowly: studies measured half-lives of about 24 to 49 hours. Changes in heart rhythm have lasted more than 24 hours, and up to 12 days in one case.",
+     "refs": ["ibogaine/dose[4]", "ibogaine/dose[5]", "ibogaine/dose[6]", "ibogaine/dose[7]"]},
+    {"key": "what-research-says", "title": "What the research says",
+     "text": "Small studies without a comparison group report that ibogaine quickly eased opioid withdrawal and craving. In one, 15 of 30 people (50%) reported no opioid use a month later. But reviews say no blinded, randomised trial has yet shown that it treats opioid addiction, and most studies have a high risk of bias.",
+     "refs": ["ibogaine/research[2]", "ibogaine/research[4]", "ibogaine/research[14]", "ibogaine/research[16]"]},
+    {"key": "risks", "title": "What to watch for",
+     "text": "Ibogaine can slow the heart's electrical reset between beats, seen as a longer QT interval, and this can lead to dangerous rhythms. In a hospital study, half of 14 patients passed a QTc of 500 ms. Researchers counted 19 deaths linked to it from 1990 to 2008. A recent review says it should only be given under medical supervision, with heart monitoring and genetic testing. In one study every patient also lost their balance badly for a while.",
+     "refs": ["ibogaine/safety[0]", "ibogaine/safety[1]", "ibogaine/safety[2]", "ibogaine/safety[8]"]},
+    {"key": "law", "title": "The law",
+     "text": "Under US federal law, ibogaine is a Schedule I controlled substance. This is not legal advice.",
+     "refs": ["ibogaine/legal[0]", "ibogaine/legal[1]"]},
+    {"key": "history", "title": "Where it entered the story",
+     "text": "Ibogaine was first isolated in 1901. In 1962, Howard Lotsof's reports tied it to quitting heroin, though these early claims came from personal stories. It was later sold in France for decades. In the Bwiti religion of Central and Western Africa, people eat the root bark as part of initiation.",
+     "refs": ["ibogaine/overview[12]", "ibogaine/overview[13]", "ibogaine/overview[14]", "ibogaine/lineage[0]", "ibogaine/lineage[1]"]}
+   ],
+   "evidence": [
+    {"question": "Does it help with opioid withdrawal?",
+     "answer": "Several open-label studies report fast drops in withdrawal and craving; in one study of 50 people, 78% showed no objective withdrawal signs at 48 hours. None had a placebo group, and a review says no blinded trial has proven that it works.",
+     "strength": "early",
+     "basis": "Open-label and observational studies only; the largest had 191 people",
+     "refs": ["ibogaine/research[1]", "ibogaine/research[2]", "ibogaine/research[4]", "ibogaine/research[5]", "ibogaine/research[14]"]},
+    {"question": "Does it help veterans with brain injury, PTSD or depression?",
+     "answer": "One study of 30 veterans reported lower PTSD, depression and anxiety scores a month after treatment with magnesium and ibogaine. There was no comparison group, and the authors say controlled trials are needed.",
+     "strength": "early",
+     "basis": "One observational study of 30 people; one survey study of 86 people that also used 5-MeO-DMT",
+     "refs": ["ibogaine/research[7]", "ibogaine/research[9]"]},
+    {"question": "Is its breakdown product, noribogaine, safer for the heart?",
+     "answer": "In a placebo-controlled study of 27 patients, noribogaine was well tolerated but still lengthened the QT interval more as the dose went up. Lab tests found it blocks the heart's hERG channel about as strongly as ibogaine does.",
+     "strength": "moderate",
+     "basis": "One randomised trial of 27 patients, plus lab studies",
+     "refs": ["ibogaine/research[0]", "ibogaine/overview[11]"]}
+   ]
+  }
+ }
+}

@@ -1,0 +1,887 @@
+{
+ "id": "ketamine",
+ "name": "Ketamine",
+ "aka": [
+  "Ketalar",
+  "esketamine (S-ketamine)",
+  "arketamine (R-ketamine)",
+  "CI-581"
+ ],
+ "status": "unreviewed",
+ "group": "dissociatives",
+ "family": "Arylcyclohexylamine",
+ "sections": {
+  "overview": [
+   {
+    "label": "Molecular formula",
+    "value": "C13H16ClNO",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "C13H16ClNO",
+    "note": "Racemic ketamine. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "SMILES",
+    "value": "CNC1(CCCCC1=O)C1=CC=CC=C1Cl",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "CNC1(CCCCC1=O)C1=CC=CC=C1Cl",
+    "note": "Racemic ketamine; no stereocentre is specified in this string. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "InChIKey",
+    "value": "YQEZLKZALYSWHR-UHFFFAOYSA-N",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "YQEZLKZALYSWHR-UHFFFAOYSA-N",
+    "note": "Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Chemical identity",
+    "value": "Recorded in DrugBank as Ketamine, accession DB01221, small molecule, in the groups Approved, Investigational and Vet approved. DrugBank's indication line describes it as an anesthetic agent for diagnostic and surgical procedures. Ketamine is a mixture of two mirror-image forms: esketamine (S-ketamine) and arketamine (R-ketamine); their identities are entered separately below.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "Ketamine is indicated as an anesthetic agent for recommended diagnostic and surgical procedures.",
+    "note": "The page printed the groups run together ('ApprovedInvestigationalVet approved'). No IUPAC name or monoisotopic weight shown to an anonymous reader. The sentence on the two forms restates Leal et al. 2023 (research tab): 'Racemic ketamine is a mixture of (R)-ketamine (arketamine) and (S)-ketamine (esketamine)'. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Molecular weight",
+    "value": "237.725 g/mol (average)",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "237.725 g/mol (avg)",
+    "note": "Monoisotopic weight not shown on the public card. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "CAS number",
+    "value": "6740-88-1",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "6740-88-1",
+    "note": "The fetch tool also reported 100477-72-3 among code names; not entered. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Identifiers in other databases",
+    "value": "UNII 690G0D6V8H · ChEMBL CHEMBL742 · ChEBI 6121 · PubChem CID 3821 · KEGG D08098",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB01221, Ketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB01221"
+    },
+    "source_quote": "690G0D6V8H",
+    "note": "DrugBank's cross-references as reported by the fetch tool; none confirmed at the target database (PubChem refuses automated fetch). Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Esketamine (S-ketamine) · identity",
+    "value": "DrugBank DB11823, Esketamine: formula C13H16ClNO, average weight 237.73 g/mol, CAS 33643-46-8, UNII 50LFG02TXD, SMILES CN[C@@]1(CCCCC1=O)C1=CC=CC=C1Cl, InChIKey YQEZLKZALYSWHR-ZDUSSCGKSA-N. Other names on the card include (S)-ketamine and S-ketamine. Groups: Approved, Investigational.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "DrugBank DB11823, Esketamine (accessed 2026-12-28)",
+     "url": "https://go.drugbank.com/drugs/DB11823"
+    },
+    "source_quote": "YQEZLKZALYSWHR-ZDUSSCGKSA-N",
+    "note": "Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Arketamine (R-ketamine) · identity",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No DrugBank or ChEBI card for arketamine was fetched this run, so no identifiers are entered. PubChem refuses automated fetch. Tried 2026-12-28."
+   },
+   {
+    "label": "Structure diagram",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+   },
+   {
+    "label": "How it acts · NMDA receptor",
+    "value": "Peltoniemi et al. describe ketamine as a phencyclidine derivative that acts mainly by blocking the NMDA receptor (a glutamate receptor). They report that it has no affinity for GABA receptors in the central nervous system.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Peltoniemi et al. 2016, Clinical Pharmacokinetics",
+     "url": "https://doi.org/10.1007/s40262-016-0383-6"
+    },
+    "source_quote": "functions primarily as an antagonist of the N-methyl-D-aspartate receptor",
+    "note": "Narrative review. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "How it acts · the two mirror-image forms",
+    "value": "Peltoniemi et al. write that the S-form has been postulated to be about four times more potent as an anaesthetic and painkiller than the R-form and about twice as effective as the racemic mixture, and that fewer psychotomimetic effects have been reported with S-ketamine than with the racemate.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Peltoniemi et al. 2016, Clinical Pharmacokinetics",
+     "url": "https://doi.org/10.1007/s40262-016-0383-6"
+    },
+    "source_quote": "four times more potent anesthetic and analgesic than the R(-)-enantiomer",
+    "note": "The abstract says 'postulated'; the potency ratios are not presented as measured in this review. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Metabolism",
+    "value": "The Ketalar label states that ketamine is broken down by N-dealkylation to an active metabolite, norketamine, mainly by the liver enzymes CYP2B6 and CYP3A4.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "Ketamine is metabolized via N-dealkylation to the active metabolite norketamine primarily by CYP2B6 and CYP3A4",
+    "note": "Quote is 15 words. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Absorption by mouth and nose",
+    "value": "Peltoniemi et al. report that ketamine taken by mouth has poor bioavailability because of extensive first-pass metabolism, and that nasal administration produces rapid peak blood levels with relatively high bioavailability.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Peltoniemi et al. 2016, Clinical Pharmacokinetics",
+     "url": "https://doi.org/10.1007/s40262-016-0383-6"
+    },
+    "source_quote": "Because of extensive first-pass metabolism, oral bioavailability is poor",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Esketamine nasal spray · absorption, metabolism and excretion",
+    "value": "The SPRAVATO label states a mean absolute bioavailability of approximately 48% after nasal spray. Esketamine is metabolised mainly to noresketamine by CYP2B6 and CYP3A4, and less than 1% of a nasal dose is excreted unchanged in urine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "SPRAVATO (esketamine) prescribing information, FDALabel (effective 2026-09-22)",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d81a6a79-a74a-44b7-822c-0dfa3036eaed/spl-doc"
+    },
+    "source_quote": "The mean absolute bioavailability is approximately 48% following nasal spray administration.",
+    "note": "Label section 12.3. The other figures in this entry are from the same section: 'Less than 1% of a dose of nasal esketamine is excreted as unchanged drug in urine.' Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Esketamine nasal spray · population pharmacokinetics",
+    "value": "From more than 9,000 blood samples in 820 people, Perez-Ruixo et al. estimated an absolute bioavailability of 54% for a 56 mg nasal dose and 51% for 84 mg. They found slower elimination in Asian participants and reduced liver blood flow with age over 60, giving drug levels up to 36% higher in those groups.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Perez-Ruixo et al. 2021, Clinical Pharmacokinetics",
+     "url": "https://doi.org/10.1007/s40262-020-00953-4"
+    },
+    "source_quote": "absolute bioavailability of 56 and 84 mg of intranasal esketamine is 54 and 51%",
+    "note": "Model-based analysis pooling healthy subjects and patients. These figures differ slightly from the label's 48%; the methods differ and both are entered. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "narrative review",
+    "value": "Mechanisms of ketamine action as an antidepressant",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Zanos et al. 2018, Molecular Psychiatry",
+     "url": "https://doi.org/10.1038/mp.2017.255"
+    },
+    "kind": "citation",
+    "domain": "mechanism",
+    "note": "Title only. Full text available in PMC (PMC5999402), not read this run. Fetched 2026-12-28."
+   },
+   {
+    "label": "narrative review",
+    "value": "The antidepressant actions of ketamine and its enantiomers",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Johnston et al. 2023, Pharmacology & Therapeutics",
+     "url": "https://doi.org/10.1016/j.pharmthera.2023.108431"
+    },
+    "kind": "citation",
+    "domain": "mechanism",
+    "note": "Title only. Full text available in PMC (PMC10213151), not read this run. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first human study",
+    "value": "The PubMed record for Domino's 'Taming the ketamine tiger. 1965' describes the first tests of the compound then called CI-581, a chemical relative of phencyclidine, in 20 volunteers from a prison population. The authors found it worked as an anaesthetic and painkiller with effects lasting minutes, listed raised blood pressure, fast heart rate and 'psychic changes' as undesirable, and proposed the name \"dissociative anesthetic\".",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Domino 2010, Anesthesiology (title: Taming the ketamine tiger. 1965)",
+     "url": "https://doi.org/10.1097/ALN.0b013e3181ed09a2"
+    },
+    "source_quote": "It is proposed that the words \"dissociative anesthetic\" be used",
+    "note": "The abstract on this 2010 record reads as the abstract of the original 1965 study. A reviewer should confirm the original 1965 citation and authorship before this card is relied on. Research on prisoners is recorded here as history, not endorsed. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first US approval",
+    "value": "The current Ketalar label gives the initial US approval of ketamine as 1970.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "Initial U.S. Approval: 1970",
+    "note": "Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · first antidepressant trial",
+    "value": "Berman et al. described their 2000 study as the first placebo-controlled, double-blind trial of a single dose of an NMDA receptor blocker in patients with depression.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Berman et al. 2000, Biological Psychiatry",
+     "url": "https://doi.org/10.1016/s0006-3223(99)00230-9"
+    },
+    "source_quote": "first placebo-controlled, double-blinded trial to assess the treatment effects of a single dose",
+    "note": "The trial's figures are on the Research and Dose tabs. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "History · esketamine nasal spray approved",
+    "value": "The FDA approval letter for SPRAVATO (NDA 211243) approves it for use as described in its labeling, effective on the date of the letter; the electronic signature on the letter is dated 03/05/2019.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "FDA approval letter, NDA 211243 (SPRAVATO)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/211243Orig1s000ltr.pdf"
+    },
+    "source_quote": "It is approved, effective on the date of this letter,",
+    "note": "The date comes from the signature line, not a letter header. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   }
+  ],
+  "nature": [
+   {
+    "label": "Occurrence in nature",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "No fetched source states whether ketamine occurs in nature. The sources read describe it as a chemical derivative of phencyclidine (Domino, Overview tab; Peltoniemi et al.) and a licensed anaesthetic. Not filled from model knowledge. Tried 2026-12-28."
+   }
+  ],
+  "lineage": [],
+  "research": [
+   {
+    "label": "randomised controlled · racemic, intravenous",
+    "value": "In 73 patients with treatment-resistant depression, a single ketamine infusion was compared with midazolam (an active placebo). At 24 hours, depression scores (MADRS) were 7.95 points lower with ketamine, and response rates were 64% with ketamine and 28% with midazolam.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Murrough et al. 2013, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2013.13030392"
+    },
+    "source_quote": "with response rates of 64% and 28%, respectively",
+    "domain": "clinical",
+    "note": "Two sites, 2:1 randomisation. Dose not stated in the abstract. The authors called for more information on durability and safety. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · racemic, intravenous, first trial",
+    "value": "In 7 people with major depression, a single infusion of ketamine or saline was given on separate days. Depression scores (25-item Hamilton scale) fell by an average of 14 points within 72 hours after ketamine and by 0 points after saline.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Berman et al. 2000, Biological Psychiatry",
+     "url": "https://doi.org/10.1016/s0006-3223(99)00230-9"
+    },
+    "source_quote": "decreased by 14 +/- SD 10 points vs. 0 +/- 12 points",
+    "domain": "clinical",
+    "note": "Crossover; very small sample. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · suicidal thoughts",
+    "value": "In 80 adults with major depression and significant suicidal thoughts, the drop in suicidal-ideation scores at day 1 was 4.96 points greater with ketamine than with midazolam. Response was 55% with ketamine and 30% with midazolam.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Grunebaum et al. 2018, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2017.17060647"
+    },
+    "source_quote": "The reduction in SSI score at day 1 was 4.96 points greater",
+    "domain": "clinical",
+    "note": "Adjunctive to usual treatment. Follow-up to 6 weeks was uncontrolled. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised open-label · compared with ECT",
+    "value": "In 403 patients with treatment-resistant depression without psychosis, ketamine twice weekly was compared with electroconvulsive therapy (ECT) three times weekly for 3 weeks. Response was 55.4% with ketamine and 41.2% with ECT, meeting the test for ketamine being no worse than ECT. ECT was linked to a drop in memory recall; ketamine was linked to dissociation.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Anand et al. 2023, New England Journal of Medicine",
+     "url": "https://doi.org/10.1056/NEJMoa2302399"
+    },
+    "source_quote": "55.4% of the patients in the ketamine group and 41.2% of those",
+    "domain": "clinical",
+    "note": "ELEKT-D, NCT03113968. Open-label; 38 patients withdrew before treatment, and ECT was started in fewer patients (170) than ketamine (195). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · racemic, under the skin",
+    "value": "In a phase 3 trial at seven centres in Australia and New Zealand, ketamine injections under the skin twice weekly for 4 weeks were compared with midazolam. With flexible, response-guided dosing, remission was 19.6% with ketamine and 2.0% with midazolam. With the fixed starting dose, there was no difference (6.3% and 8.8%).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Loo et al. 2023, British Journal of Psychiatry",
+     "url": "https://doi.org/10.1192/bjp.2023.79"
+    },
+    "source_quote": "remission rate 19.6% v. 2.0%",
+    "domain": "clinical",
+    "note": "KADS study. Dosing was changed mid-trial on a data safety board recommendation, so the two cohorts are reported separately. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · inpatients, negative result",
+    "value": "In 65 hospital inpatients with depression, up to 8 ketamine infusions added to usual care did not lower depression scores more than midazolam infusions (adjusted difference 3.16 points, not significant). Most patients and raters guessed correctly which drug was given.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Jelovac et al. 2025, JAMA Psychiatry",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2025.3019"
+    },
+    "source_quote": "Serial adjunctive ketamine infusions were not more effective than serial midazolam infusions",
+    "domain": "clinical",
+    "note": "KARMA-Dep 2, NCT04939649. A negative result. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · adolescents",
+    "value": "In 17 adolescents aged 13 to 17 with depression, one ketamine infusion lowered depression scores at 24 hours more than midazolam (mean difference 8.69 points). Dissociation was short-lived but affected blinding.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Dwyer et al. 2021, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2020.20010018"
+    },
+    "source_quote": "A single ketamine infusion significantly reduced depressive symptoms 24 hours after infusion",
+    "domain": "clinical",
+    "note": "Crossover, proof-of-concept. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · bipolar depression",
+    "value": "In 68 adults with treatment-resistant bipolar depression, four ketamine infusions over 2 weeks, added to a mood stabiliser or antipsychotic, lowered depression scores 7.3 points more than midazolam. No mania, psychosis or suicide attempts were seen in either group.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Orsini et al. 2026, JAMA Psychiatry",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2026.2658"
+    },
+    "source_quote": "between-group difference = -7.3 points",
+    "domain": "clinical",
+    "note": "Ket-BD, NCT05004896. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · PTSD",
+    "value": "In 30 people with chronic PTSD, six ketamine infusions over 2 weeks lowered PTSD scores (CAPS-5) 11.88 points more than midazolam. Responders were 67% with ketamine and 20% with midazolam; among responders, response lasted a median of 27.5 days after the course.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Feder et al. 2021, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2020.20050596"
+    },
+    "source_quote": "Sixty-seven percent of participants in the ketamine group were treatment responders",
+    "domain": "clinical",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · esketamine nasal spray (TRANSFORM-2)",
+    "value": "In 227 adults with treatment-resistant depression, esketamine nasal spray plus a new antidepressant lowered depression scores at day 28 by 4.0 points more than the antidepressant plus a placebo spray. Dissociation, nausea, vertigo, altered taste and dizziness were more common with esketamine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Popova et al. 2019, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2019.19020172"
+    },
+    "source_quote": "difference of least square means=-4.0",
+    "domain": "clinical",
+    "note": "Phase 3, 39 centres. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · esketamine, fixed dose (TRANSFORM-1), negative primary result",
+    "value": "In 346 adults with treatment-resistant depression, the higher esketamine dose did not reach statistical significance against placebo spray on the main outcome at day 28 (difference 3.2 points). Under the pre-set testing order, the lower dose could not be formally tested.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Fedgchin et al. 2019, International Journal of Neuropsychopharmacology",
+     "url": "https://doi.org/10.1093/ijnp/pyz039"
+    },
+    "source_quote": "Statistical significance was not achieved with esketamine 84 mg/antidepressant",
+    "domain": "clinical",
+    "note": "NCT02417064. The authors note the effect size exceeded what is considered clinically meaningful for approved antidepressants. Full text in PMC (PMC6822141), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · esketamine, people 65 and over (TRANSFORM-3), negative primary result",
+    "value": "In patients aged 65 or older with treatment-resistant depression, esketamine plus an antidepressant did not reach statistical significance on the main outcome (difference 3.6 points, p = 0.059). Differences were larger in those aged 65 to 74 and in those whose depression began before 55.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Ochs-Ross et al. 2020, American Journal of Geriatric Psychiatry",
+     "url": "https://doi.org/10.1016/j.jagp.2019.10.008"
+    },
+    "source_quote": "Esketamine/antidepressant did not achieve statistical significance for the primary endpoint",
+    "domain": "clinical",
+    "note": "Subgroup results were preplanned (age) or post hoc (age at onset). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised withdrawal · esketamine relapse prevention (SUSTAIN-1)",
+    "value": "Among patients in stable remission after 16 weeks of esketamine, 26.7% of those who continued esketamine relapsed, against 45.3% of those switched to placebo spray. The authors report a 51% lower risk of relapse with continued esketamine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Daly et al. 2019, JAMA Psychiatry",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2019.1189"
+    },
+    "source_quote": "Esketamine and antidepressant treatment decreased the risk of relapse by 51%",
+    "domain": "clinical",
+    "note": "NCT02493868. 297 entered the randomised phase. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised open-label · esketamine against quetiapine (ESCAPE-TRD)",
+    "value": "In 676 patients, esketamine nasal spray was compared with extended-release quetiapine, each added to an SSRI or SNRI. Remission at week 8 was 27.1% with esketamine and 17.6% with quetiapine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Reif et al. 2023, New England Journal of Medicine",
+     "url": "https://doi.org/10.1056/NEJMoa2304145"
+    },
+    "source_quote": "91 of 336 patients [27.1%] vs. 60 of 340 patients [17.6%]",
+    "domain": "clinical",
+    "note": "Open-label with blinded raters; funded by the manufacturer. 676 is the sum of the two arms (336 and 340) as printed. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · esketamine without an oral antidepressant",
+    "value": "In 378 adults with treatment-resistant depression, esketamine nasal spray alone lowered depression scores at day 28 more than placebo spray: by 5.1 points at 56 mg and 6.8 points at 84 mg. Nausea, dissociation, dizziness and headache were the most common side effects.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Janik et al. 2025, JAMA Psychiatry",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2025.1317"
+    },
+    "source_quote": "-5.1 (1.42) (95% CI, -7.91 to -2.33) for the 56-mg dose",
+    "domain": "clinical",
+    "note": "Phase 4, NCT04599855. Full text in PMC (PMC12224050), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "randomised controlled · arketamine (R-ketamine), negative pilot",
+    "value": "In a 10-person crossover pilot, arketamine added to treatment for treatment-resistant depression was not better than placebo. Dissociation and other side effects were minimal.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Leal et al. 2023, Journal of Affective Disorders",
+     "url": "https://doi.org/10.1016/j.jad.2023.02.151"
+    },
+    "source_quote": "Arketamine was not superior to placebo for TRD",
+    "domain": "clinical",
+    "note": "Underpowered pilot; a carryover effect limited analysis to the first week. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "scoping review · arketamine in humans",
+    "value": "Leal et al. found 20 studies with 410 people given arketamine, mainly for pain and depression. Depression results were inconsistent and some studies are unpublished; most studies reported fewer dissociative effects than with esketamine or racemic ketamine.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Leal et al. 2025, European Archives of Psychiatry and Clinical Neuroscience",
+     "url": "https://doi.org/10.1007/s00406-024-01945-2"
+    },
+    "source_quote": "A total of 20 studies involving 410 subjects were included.",
+    "domain": "clinical",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "systematic review · Cochrane",
+    "value": "Across 64 trials (5,299 people) of glutamate-acting drugs for depression, Dean et al. found ketamine may increase response and remission over placebo at 24 hours, on very low-certainty evidence. Esketamine likely increases remission at 24 hours over placebo, on moderate-certainty evidence.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Dean et al. 2021, Cochrane Database of Systematic Reviews",
+     "url": "https://doi.org/10.1002/14651858.CD011612.pub3"
+    },
+    "source_quote": "ketamine and esketamine may be more efficacious than placebo at 24 hours",
+    "domain": "clinical",
+    "note": "Searches to July 2020. Full text in PMC (PMC8434915), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   }
+  ],
+  "safety": [
+   {
+    "label": "FDA boxed warning · esketamine nasal spray",
+    "value": "The SPRAVATO label carries a boxed warning for sedation, dissociation and slowed breathing after a dose, with monitoring for at least two hours; for abuse and misuse; and for increased suicidal thoughts and behaviour in children and young adults taking antidepressants. It is available only through a restricted programme (REMS) and is not approved for children.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "SPRAVATO (esketamine) prescribing information, FDALabel (effective 2026-09-22)",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d81a6a79-a74a-44b7-822c-0dfa3036eaed/spl-doc"
+    },
+    "heading": "Risk for sedation, dissociation, and respiratory depression after administration.",
+    "source_quote": "Monitor patients for at least two hours after administration.",
+    "note": "Boxed warning bullets as printed in the prescribing information. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "bladder and kidney · FDA label",
+    "value": "The Ketalar label lists serious kidney and urinary complications, including cystitis, reduced bladder capacity and narrowing of the ureters, reported with long-term use or misuse, and advises stopping ketamine and urgent urological review if obstruction or severe urinary symptoms occur.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "Serious renal and urinary complications, including cystitis, reduced bladder capacity, ureteral stenosis,",
+    "note": "Label section 5.7, Urological Complications. Only the opening of the section was copied verbatim; the rest is the fetch tool's paraphrase and should be checked on the label. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "bladder · first case series",
+    "value": "Shahani et al. described 9 daily recreational ketamine users with severe pain on urination, frequency, urgency and visible blood in urine. All had severe ulcerative cystitis on cystoscopy, with sterile urine. Stopping ketamine appeared to give some relief.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Shahani et al. 2007, Urology",
+     "url": "https://doi.org/10.1016/j.urology.2007.01.038"
+    },
+    "heading": "Ketamine-associated ulcerative cystitis: a new clinical entity",
+    "source_quote": "a new clinical entity of severe ulcerative cystitis as a result of chronic ketamine use",
+    "note": "Case series; quote is 15 words. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "bladder · systematic review",
+    "value": "Reviewing 75 papers, Castellani et al. report that regular users describe severe urinary storage symptoms and pelvic pain, that long-term users may develop kidney swelling from a contracted bladder or narrowed ureters, and that stopping ketamine is the first treatment step. End-stage disease may need bladder augmentation surgery.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Castellani et al. 2020, Neurourology and Urodynamics",
+     "url": "https://doi.org/10.1002/nau.24341"
+    },
+    "heading": "What urologists need to know about ketamine-induced uropathy: A systematic review",
+    "source_quote": "Abstinence is the first therapeutic step.",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "harms of repeated use · review",
+    "value": "Morgan and Curran report that ulcerative cystitis seems particularly associated with chronic, frequent use; that frequent daily use is associated with memory problems; and that many frequent users report trying but failing to stop.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Morgan et al. 2012, Addiction",
+     "url": "https://doi.org/10.1111/j.1360-0443.2011.03576.x"
+    },
+    "heading": "Ketamine use: a review",
+    "source_quote": "report trying but failing to stop using ketamine",
+    "note": "PubMed lists Morgan and Curran as authors, with a third entry that may be a group name (not printed). Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "dependence · FDA label",
+    "value": "Both the Ketalar and SPRAVATO labels state that physical dependence has been reported with prolonged use of ketamine. Ketamine and esketamine are Schedule III controlled substances (Legal tab).",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "Physical dependence has been reported with prolonged use of ketamine.",
+    "note": "Label section 9.3. The same sentence appears in the SPRAVATO label. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "dependence · survey of people with ketamine use disorder",
+    "value": "In an online survey of 274 people who identified as having ketamine use disorder, 60% reported bladder problems, 60% nasal problems and 56% 'K-cramps'. Reported abstinence symptoms included cravings (71%), low mood (62%) and anxiety (59%). Most (56%) had not sought treatment.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Harding et al. 2025, Addiction",
+     "url": "https://doi.org/10.1111/add.70073"
+    },
+    "source_quote": "bladder problems (60%), nasal problems (60%) and 'K-cramps' (56%)",
+    "note": "Self-report; snowball and social-media sampling; not a representative sample. Full text in PMC (PMC12426348), not read. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "dissociation and other effects in esketamine trials",
+    "value": "In TRANSFORM-2, side effects with esketamine generally appeared shortly after dosing and resolved by 1.5 hours. 7% of the esketamine group and 0.9% of the comparison group stopped the study drug because of a side effect.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Popova et al. 2019, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2019.19020172"
+    },
+    "source_quote": "resolved by 1.5 hours after dosing",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "blood pressure and psychotomimetic effects · subcutaneous trial",
+    "value": "In the KADS trial, acute effects including psychotomimetic symptoms and rises in blood pressure resolved within 2 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Loo et al. 2023, British Journal of Psychiatry",
+     "url": "https://doi.org/10.1192/bjp.2023.79"
+    },
+    "source_quote": "Acute adverse effects (psychotomimetic, blood pressure increases) resolved within 2 h.",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "emergence reactions · anaesthesia",
+    "value": "The Ketalar label reports emergence delirium (confusion or agitation on waking after surgery) in approximately 12% of patients.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "Emergence delirium (postoperative confusional states or agitation) has occurred in approximately 12% of patients",
+    "note": "Anaesthetic use, not depression treatment. Quote is 14 words. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "first human study · cardiovascular and psychic effects",
+    "value": "In the first human study of CI-581, raised blood pressure, fast heart rate and 'psychic changes' were described as undesirable characteristics of the drug.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Domino 2010, Anesthesiology (title: Taming the ketamine tiger. 1965)",
+     "url": "https://doi.org/10.1097/ALN.0b013e3181ed09a2"
+    },
+    "source_quote": "Hypertension, tachycardia, and psychic changes are undesirable characteristics of the drug.",
+    "note": "See the history card on the Overview tab about this record. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Medication interactions",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4)."
+   }
+  ],
+  "dose": [
+   {
+    "label": "Dose amounts outside research",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+   },
+   {
+    "label": "Trial dose · intravenous racemic ketamine, treatment-resistant depression",
+    "value": "0.5 mg per kg of body weight over 40 minutes, twice weekly for 3 weeks, in adults with treatment-resistant major depression without psychosis, at ECT clinics.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Anand et al. 2023, New England Journal of Medicine",
+     "url": "https://doi.org/10.1056/NEJMoa2302399"
+    },
+    "heading": "Ketamine versus ECT for Nonpsychotic Treatment-Resistant Major Depression.",
+    "source_quote": "ketamine (0.5 mg per kilogram of body weight over 40 minutes) twice per week",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · intravenous racemic ketamine, adolescents",
+    "value": "One infusion of 0.5 mg/kg over 40 minutes, in 17 adolescents aged 13 to 17 with major depression, compared with midazolam 0.045 mg/kg.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Dwyer et al. 2021, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2020.20010018"
+    },
+    "source_quote": "ketamine (0.5 mg/kg over 40 minutes)",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · intravenous racemic ketamine, bipolar depression",
+    "value": "Four flexibly dosed 40-minute infusions over 2 weeks of 0.5 to 0.75 mg/kg, in adult outpatients with treatment-resistant bipolar I or II depression, added to a mood stabiliser or antipsychotic.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Orsini et al. 2026, JAMA Psychiatry",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2026.2658"
+    },
+    "source_quote": "ketamine (0.5-0.75 mg/kg)",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · subcutaneous racemic ketamine",
+    "value": "Twice weekly for 4 weeks. First cohort: fixed 0.5 mg/kg. Second cohort: flexible 0.5 to 0.9 mg/kg, raised according to response. Adults with treatment-resistant depression at specialist mood centres.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Loo et al. 2023, British Journal of Psychiatry",
+     "url": "https://doi.org/10.1192/bjp.2023.79"
+    },
+    "source_quote": "flexible-dose ketamine 0.5-0.9 mg/kg",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · esketamine nasal spray with an antidepressant",
+    "value": "56 or 84 mg twice weekly, with a newly started oral antidepressant, for 28 days, in adults with treatment-resistant depression at outpatient referral centres.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Popova et al. 2019, American Journal of Psychiatry",
+     "url": "https://doi.org/10.1176/appi.ajp.2019.19020172"
+    },
+    "source_quote": "esketamine nasal spray (56 or 84 mg twice weekly)",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · esketamine nasal spray alone",
+    "value": "Fixed 56 mg or 84 mg twice weekly for 4 weeks, after at least 2 weeks without antidepressants, in adults with treatment-resistant depression at 51 US outpatient centres.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Janik et al. 2025, JAMA Psychiatry",
+     "url": "https://doi.org/10.1001/jamapsychiatry.2025.1317"
+    },
+    "source_quote": "fixed-dose intranasal esketamine (56 mg or 84 mg)",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Trial dose · intravenous arketamine",
+    "value": "One dose of 0.5 mg/kg, in a 10-person crossover pilot in treatment-resistant depression.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Leal et al. 2023, Journal of Affective Disorders",
+     "url": "https://doi.org/10.1016/j.jad.2023.02.151"
+    },
+    "source_quote": "All participants received saline and arketamine (0.5 mg/kg)",
+    "note": "Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Time to peak · esketamine nasal spray",
+    "value": "The SPRAVATO label states that peak esketamine blood levels are reached 20 to 40 minutes after the last nasal spray.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "SPRAVATO (esketamine) prescribing information, FDALabel (effective 2026-09-22)",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d81a6a79-a74a-44b7-822c-0dfa3036eaed/spl-doc"
+    },
+    "source_quote": "The time to reach maximum esketamine plasma concentration is 20 to 40 minutes",
+    "note": "Label section 12.3. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Elimination half-life · esketamine nasal spray",
+    "value": "The SPRAVATO label gives a mean terminal half-life ranging from 7 to 12 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "SPRAVATO (esketamine) prescribing information, FDALabel (effective 2026-09-22)",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d81a6a79-a74a-44b7-822c-0dfa3036eaed/spl-doc"
+    },
+    "source_quote": "a mean terminal half-life (t1/2) that ranged from 7 to 12 hours.",
+    "note": "Label section 12.3. Noresketamine's half-life is given as approximately 8 hours in the same section (not copied verbatim). Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Half-life phases · intravenous ketamine (anaesthesia)",
+    "value": "The Ketalar label describes an initial phase lasting about 45 minutes with a half-life of 10 to 15 minutes, followed by a redistribution half-life from the brain to other tissues of 2.5 hours.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "The redistribution half-life of ketamine from the CNS to slower equilibrating peripheral tissues",
+    "note": "Label section 12.3. The label calls 2.5 hours a redistribution (beta-phase) half-life; it is not entered here as a terminal elimination half-life. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "Time course · intravenous anaesthetic doses, first human study",
+    "value": "In the first human study, 1.0 to 2.0 mg/kg intravenously acted within 1 minute and its effects lasted about 5 to 10 minutes; recovery usually took about 10 minutes, though brain-wave recordings suggested people were not fully normal for 1 to 2 hours. Population: 20 volunteers from a prison population.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "Domino 2010, Anesthesiology (title: Taming the ketamine tiger. 1965)",
+     "url": "https://doi.org/10.1097/ALN.0b013e3181ed09a2"
+    },
+    "source_quote": "the effects last for about 5 to 10 min",
+    "note": "Anaesthetic doses, not depression-trial doses. See the history card on the Overview tab about this record. Extracted from the PubMed abstract only; full text not retrieved. Fetched 2026-12-28."
+   },
+   {
+    "label": "Monitoring after a dose · esketamine",
+    "value": "The SPRAVATO Medication Guide states that a healthcare provider must monitor the patient for at least 2 hours after taking it.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "SPRAVATO Medication Guide, FDA label 211243s026 (revised 09/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211243s026lbl.pdf"
+    },
+    "source_quote": "Your healthcare provider must monitor you for at least 2 hours after taking SPRAVATO.",
+    "note": "Quote is 14 words. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   }
+  ],
+  "legal": [
+   {
+    "label": "United States, federal · regulation",
+    "value": "The DEA regulation listing Schedule III substances, 21 CFR 1308.13, places \"Ketamine, its salts, isomers, and salts of isomers\" at paragraph (c)(7), under depressants, with controlled substance code 7285. The wording covers the isomers, so esketamine and arketamine fall within the listing as written. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "21 CFR Part 1308, eCFR (stored copy retrieved 2026-10-26)",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+    },
+    "heading": "Schedule III (depressants), code 7285",
+    "source_quote": "(7) Ketamine, its salts, isomers, and salts of isomers",
+    "note": "Read from the eCFR part page through the fetch tool (stored copy retrieved 2026-10-26); the code number 7285 is from the same table row as returned by the tool. Whether the isomer wording settles arketamine's status in practice is a question for Sean McAllister. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, federal · statute",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "21 U.S.C. 812 was not read for ketamine this run. Whether the statute's printed schedules list ketamine, or whether its control rests only on the regulation above, is a question for Sean McAllister. Not filled from memory."
+   },
+   {
+    "label": "United States, FDA · ketamine (Ketalar) approved uses",
+    "value": "The Ketalar label lists ketamine injection as the sole anaesthetic for procedures that do not need muscle relaxation, for inducing anaesthesia before other general anaesthetics, and as a supplement to other anaesthetics. The label marks it CIII and states that ketamine is a Schedule III controlled substance under the Controlled Substances Act. Depression is not a labelled use of racemic ketamine. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "KETALAR (ketamine hydrochloride) prescribing information, FDA label 016812s057 (revised 03/2026)",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf"
+    },
+    "source_quote": "KETALAR contains ketamine, a Schedule III controlled substance under the Controlled Substance Act.",
+    "note": "The sentence 'Depression is not a labelled use' is a reading of the Indications section as copied (three anaesthesia uses only); a reviewer should confirm. Quote is 14 words. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, FDA · esketamine (SPRAVATO) approved uses",
+    "value": "The SPRAVATO prescribing information (effective 22 September 2026) lists two uses in adults: treatment-resistant depression, either alone or with an oral antidepressant; and depressive symptoms in major depressive disorder with acute suicidal thoughts or behaviour, with an oral antidepressant. It is a Schedule III controlled substance and is available only through a restricted programme (SPRAVATO REMS), with monitoring for at least two hours after each dose. Not legal advice.",
+    "tier": "sourced",
+    "status": "unreviewed",
+    "source": {
+     "label": "SPRAVATO (esketamine) prescribing information, FDALabel (effective 2026-09-22)",
+     "url": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/d81a6a79-a74a-44b7-822c-0dfa3036eaed/spl-doc"
+    },
+    "source_quote": "Treatment-resistant depression (TRD) in adults as monotherapy or in conjunction with an oral antidepressant",
+    "note": "Quote is 14 words. The current label adds monotherapy; earlier labels required an oral antidepressant (see Janik et al. 2025 on the Research tab). Label retrieved as a stored copy dated 2026-10-16; the Medication Guide (revised 09/2026) agrees. Read through the fetch tool, which returns the page via a summarising model; the quote is the tool's verbatim copy and a reviewer should confirm it on the page. Fetched 2026-12-28."
+   },
+   {
+    "label": "United States, other states",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Backlog unit 12."
+   },
+   {
+    "label": "Rest of the world",
+    "value": null,
+    "tier": "sourced",
+    "status": "pending",
+    "note": "Not researched this run."
+   }
+  ],
+  "practice": [
+   {
+    "label": "What is specific to Ketamine",
+    "value": null,
+    "tier": "practice",
+    "status": "pending",
+    "note": "Practice draft to follow."
+   }
+  ]
+ }
+}

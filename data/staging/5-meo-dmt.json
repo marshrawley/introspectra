@@ -1,0 +1,857 @@
+{
+  "id": "5-meo-dmt",
+  "name": "5-MeO-DMT",
+  "aka": [
+    "5-methoxy-N,N-dimethyltryptamine",
+    "Mebufotenin"
+  ],
+  "status": "unreviewed",
+  "group": "tryptamines",
+  "family": "Tryptamine",
+  "sections": {
+    "overview": [
+      {
+        "label": "Molecular formula",
+        "value": "C13H18N2O",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "C13H18N2O",
+        "note": "Fetched 2026-12-28."
+      },
+      {
+        "label": "SMILES",
+        "value": "COC1=CC=C2NC=C(CCN(C)C)C2=C1",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "COC1=CC=C2NC=C(CCN(C)C)C2=C1",
+        "note": "Fetched 2026-12-28. Not checked against the InChIKey with RDKit in this session (RDKit not installed)."
+      },
+      {
+        "label": "InChIKey",
+        "value": "ZSTKHSQDNIGFLM-UHFFFAOYSA-N",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "ZSTKHSQDNIGFLM-UHFFFAOYSA-N",
+        "note": "Fetched 2026-12-28."
+      },
+      {
+        "label": "Chemical identity",
+        "value": "Recorded in DrugBank as 5-methoxy-N,N-dimethyltryptamine, accession DB14010, small molecule, tagged Illicit and Investigational. Other names on the card include 5-MeO-DMT and MeODMT; code names BPL-003 and GH003. The identifiers on this tab are DrugBank's. Recent trial papers also use the name mebufotenin.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) is a tryptamine with psychedelic properties.",
+        "note": "DrugBank's public card showed no IUPAC name or monoisotopic weight to an anonymous reader. PubChem refuses automated fetch. The name mebufotenin is from the title of Feifel et al. 2026 (JAMA). Fetched 2026-12-28."
+      },
+      {
+        "label": "Molecular weight",
+        "value": "218.2948 g/mol (average)",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "218.2948 g/mol (avg)",
+        "note": "Monoisotopic weight not shown on the public card. Fetched 2026-12-28."
+      },
+      {
+        "label": "CAS number",
+        "value": "1019-45-0",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "1019-45-0",
+        "note": "Fetched 2026-12-28."
+      },
+      {
+        "label": "Identifiers in other databases",
+        "value": "PubChem 1832 · ChEBI 2086 · ChEMBL CHEMBL7257 · KEGG C08309 · UNII X0MKX3GWU9",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "DrugBank DB14010, 5-methoxy-N,N-dimethyltryptamine (accessed 2026-12-28)",
+          "url": "https://go.drugbank.com/drugs/DB14010"
+        },
+        "source_quote": "X0MKX3GWU9",
+        "note": "DrugBank's cross-references as printed. None was confirmed at the target database. No ChemSpider ID shown. Fetched 2026-12-28."
+      },
+      {
+        "label": "Structure diagram",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Drawn at build time from the SMILES once it is reviewed (D17)."
+      },
+      {
+        "label": "Receptor binding · 5-HT1A over 5-HT2A",
+        "value": "A 2022 review reports that 5-MeO-DMT binds the serotonin 5-HT1A receptor far more strongly than the 5-HT2A receptor: about 300-fold selectivity in radioligand binding (Ki 3 nM against 907 nM, from Halberstadt et al. 2012). The review describes it as a non-selective serotonin receptor agonist with highest affinity for 5-HT1A, and notes that two panels using cloned human receptors disagree for several non-serotonin targets.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "Radioligand binding studies show that 5-MeO-DMT has about 300-fold selectivity",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. The review's Table 1 prints a second panel (Ray 2010) with a 5-HT2A Ki of 2011 nM and 5-HT1A 1.9 nM; the two are not interchangeable. The fetched text renders subscripts with underscores. Binding affinity is not potency and says nothing about dose."
+      },
+      {
+        "label": "Metabolism",
+        "value": "A review by Shen et al. states that 5-MeO-DMT is mainly inactivated by the enzyme monoamine oxidase A (MAO-A), and that a smaller pathway through the enzyme CYP2D6 turns it into bufotenine, which is itself active. CYP2D6 varies between people for genetic reasons.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Shen et al. 2010, Current Drug Metabolism",
+          "url": "https://doi.org/10.2174/138920010794233495"
+        },
+        "source_quote": "mainly inactivated through the deamination pathway mediated by monoamine oxidase A",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC3028383 exists; not read. Much of the underlying data is from animals and human liver preparations. What follows when MAO-A is blocked is an interaction question, held for backlog unit 4."
+      },
+      {
+        "label": "Absorption and elimination in humans",
+        "value": "In 44 healthy, psychedelic-naive participants given an intranasal formulation (BPL-003, 1 to 12 mg), 5-MeO-DMT was rapidly absorbed and eliminated. Blood levels of the metabolite bufotenine, and the amounts of 5-MeO-DMT and bufotenine passed in urine, were negligible. Exposure rose roughly in proportion to dose, and the strength of the experience tracked blood levels.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Rucker et al. 2024, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811241246857"
+        },
+        "source_quote": "plasma bufotenine concentrations and urinary excretion of 5-MeO-DMT and bufotenine were negligible",
+        "note": "Human phase 1 data. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC11311898 exists; not read. Timing figures are on the Dose tab."
+      },
+      {
+        "label": "History · first synthesis and first isolation",
+        "value": "A 2022 review states that 5-MeO-DMT was first synthesised in 1936 (Hoshino and Shimodaira) and later isolated from the plant Dictyoloma incanescens in 1959 (Pachter et al.).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "first synthesised in 1936 (Hoshino and Shimodaira, 1936)",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. The 1959 isolation is from the same sentence: \"later isolated from Dictyoloma incanescens in 1959 (Pachter et al., 1959)\". Neither primary paper was read."
+      },
+      {
+        "label": "History · the toad enters the literature",
+        "value": "Weil and Davis (1994) described the Sonoran Desert toad as secreting large amounts of 5-MeO-DMT, and reported that its dried venom, known to be toxic when swallowed, was psychoactive when smoked. They called this the first documentation of a hallucinogenic agent from the animal kingdom.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Weil and Davis 1994, Journal of Ethnopharmacology",
+          "url": "https://doi.org/10.1016/0378-8741(94)90051-5"
+        },
+        "source_quote": "These experiments are the first documentation of an hallucinogenic agent from the animal kingdom",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. The authors' word \"safely\" (smoked) is their claim from self-experiment and is not repeated as a finding."
+      },
+      {
+        "label": "History · from toad to clinical development",
+        "value": "A 2026 review describes 5-MeO-DMT, under the name mebufotenin, as the main psychoactive constituent of the toad's secretion and of several Amazonian plants, now in clinical development for treatment-resistant depression.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Likić et al. 2026, CNS Drugs",
+          "url": "https://doi.org/10.1007/s40263-026-01346-0"
+        },
+        "source_quote": "the principal psychoactive constituent of Incilius alvarius parotoid secretion and of several Amazonian plants",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. A review's statement, not a measurement; the plants are not named in the abstract."
+      },
+      {
+        "label": "narrative review",
+        "value": "A narrative synthesis of research with 5-MeO-DMT.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "kind": "citation",
+        "domain": "mechanism",
+        "note": "PMC8902691 read in part for this record, fetched 2026-12-28."
+      },
+      {
+        "label": "narrative review",
+        "value": "The clinical pharmacology and potential therapeutic applications of 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Reckweg et al. 2022, Journal of Neurochemistry",
+          "url": "https://doi.org/10.1111/jnc.15587"
+        },
+        "kind": "citation",
+        "domain": "mechanism"
+      }
+    ],
+    "nature": [
+      {
+        "label": "Incilius alvarius (Sonoran Desert toad), gland secretion",
+        "value": "5-MeO-DMT was the main tryptamine in dried secretion collected from live toads in the Sonoran Desert, Arizona: mean 410,000 ± 30,000 µg/g. Smaller amounts of bufotenin (2,800 ± 1,900 µg/g), 5-MeO-tryptamine, 5-HO-N-methyltryptamine and DMT (250 ± 80 µg/g) varied widely between samples. Measured by validated LC-MS methods.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Schwelm et al. 2022, Journal of Analytical Toxicology",
+          "url": "https://doi.org/10.1093/jat/bkab038"
+        },
+        "source_quote": "5-MeO-DMT (mean ± SD: 410,000 ± 30,000 μg/g)",
+        "kind": "animal",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Number of toads and samples not in the abstract. A corrigendum exists (PMID 34462780, J Anal Toxicol 2022); its content was not read and may change figures. Secretion, not the animal: this says nothing about other Incilius or Bufo species."
+      },
+      {
+        "label": "Incilius alvarius and neighbouring toads",
+        "value": "In wild toads from native and urban habitats around Tucson, Arizona, every Sonoran Desert toad sampled secreted high concentrations of 5-MeO-DMT, while other toads living alongside them did not (a negative result for those species). Diet did not explain the difference; the authors suggest the toad makes it itself or through a microbial partner.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Luccioni et al. 2025, PLoS ONE",
+          "url": "https://doi.org/10.1371/journal.pone.0335661"
+        },
+        "source_quote": "All I. alvarius secreted high concentrations of 5-MeO-DMT, whereas other sympatric toads did not.",
+        "kind": "animal",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC12599970 exists; not read, so species of the negative toads and the figures were not entered. The authors also state that I. alvarius is the only animal known to secrete 5-MeO-DMT as a chemical defence."
+      },
+      {
+        "label": "Virola (nutmeg-family trees), bark and leaf",
+        "value": "Of 20 Virola bark and leaf samples, 14 contained alkaloids, mainly DMT and/or 5-MeO-DMT, with much smaller amounts of related tryptamines. Profiles varied even between collections of the same species. Total alkaloid in bark and leaf samples ranged from 0.04 to 0.25 mg/g dry weight. None of 6 Iryanthera species tested had detectable alkaloids (a negative result).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "McKenna et al. 1984, Journal of Ethnopharmacology",
+          "url": "https://doi.org/10.1016/0378-8741(84)90048-5"
+        },
+        "source_quote": "Fourteen of the 20 Virola samples contained alkaloids; none of the 6 Iryanthera species",
+        "kind": "plant",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. The abstract is truncated at 400 words. The 0.04 to 0.25 mg/g figure is for alkaloids in Myristicaceous bark and leaf samples generally, not 5-MeO-DMT alone and not Virola alone; the abstract does not split DMT from 5-MeO-DMT. Snuff and paste preparations, with higher figures, are not entered here. Genus is metadata: this does not mean every Virola contains 5-MeO-DMT."
+      },
+      {
+        "label": "Other plants that contain it",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Pending. Reviews name Anadenanthera, Phalaris and Virola species, and the fungi Amanita citrina and A. porphyria (Ermakova et al. 2022, citing Rätsch 2005, Schultes et al. 2001, Tyler and Gröger 1964), and veterinary papers call 5-MeO-DMT 'the phalaris alkaloid' in Phalaris aquatica poisoning of sheep (Bourke et al. 1990, PubMed abstract). None of these gives a measured 5-MeO-DMT content in the text read, so no species is entered. Searched PubMed 2026-12-28: Anadenanthera alkaloids (reviews say bufotenine is the seed alkaloid; Delices et al. 2023), Phalaris tryptamine alkaloids (Zhou et al. 2006 and Moore et al. 1967 quantify Phalaris alkaloids; abstracts give no 5-MeO-DMT figure). Next step: Moore 1967 full text; a Phalaris aquatica measurement paper."
+      },
+      {
+        "label": "In the human body",
+        "value": "A 2022 review pooled older studies looking for 5-MeO-DMT in people: it was detected in urine of 2 of 113 individuals, blood of 20 of 39, and cerebrospinal fluid of 40 of 136. Other studies did not find it, only two of the studies used mass spectrometry, and its role in the body, if any, is unknown.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "5-MeO-DMT was detected in urine of 2 out of 113 individuals",
+        "kind": "animal",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. Pooled counts across methods of very different reliability; the review itself says more research is needed to answer whether it is made in the body."
+      },
+      {
+        "label": "Sonoran Desert toad · conservation concern",
+        "value": "A 2025 review of psychedelic species of conservation concern states that demand for the toad's secretion, and the poaching that results, could lead to population collapse; that thousands of toads are likely removed from their habitat each year; and that 'milking' the glands is stressful for the animal. It lists use of pure synthetic 5-MeO-DMT among actions to reduce pressure on the toad. The review gives the toad's IUCN status inconsistently (least concern from a 2004 assessment in the text; Vulnerable, assessed 2009, in a table).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova and Gandy 2025, Frontiers in Conservation Science",
+          "url": "https://doi.org/10.3389/fcosc.2025.1569528"
+        },
+        "source_quote": "and resulting poaching could lead to its population collapse",
+        "note": "Read through the fetch tool from the publisher page (stored copy retrieved 2026-12-16); only the first 100,000 of 247,482 characters were read, and the tool returned short exact phrases rather than whole paragraphs. A narrative review that marks grey literature separately. fetched 2026-12-28. Other exact phrases returned: \"Thousands of toads are likely removed from their habitat every year.\"; \"a stressful event that can negatively influence reproduction, immune function and growth\"; \"Use of pure synthetic 5-MeO-DMT.\". The IUCN page itself was not fetched; the status should be read from the Red List before any status is shown. State collection rules mentioned in the review's table are a legal matter, noted on the Legal tab for Sean McAllister."
+      },
+      {
+        "label": "synthesis for clinical use",
+        "value": "Synthesis and Characterization of 5-MeO-DMT Succinate for Clinical Use.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Sherwood et al. 2020, ACS Omega",
+          "url": "https://doi.org/10.1021/acsomega.0c05099"
+        },
+        "kind": "citation",
+        "note": "PMID 33344861, title from the PubMed record, fetched 2026-12-28. Clinical trials on the Research tab use synthetic material, not toad secretion."
+      }
+    ],
+    "lineage": [
+      {
+        "label": "Anadenanthera snuffs",
+        "value": "A 2022 review, citing Schultes and Hofmann, states that snuffs from the beans of Anadenanthera peregrina, called cohoba or yopo, are prepared in northern South America, and that in central and southern South America snuffs called vilca, huilca and cibil are made from A. colubrina. It says Indigenous peoples of South America have used 5-MeO-DMT-containing plants for thousands of years.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "Snuffs from the beans of Anadenanthera peregrina (called cohoba, yopo) are prepared",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. Ethnographic statements repeated by a pharmacology review, not first-hand ethnography; the primary sources (Schultes and Hofmann 1980; Torres and Repke 2006) were not read. The review does not measure 5-MeO-DMT in these snuffs, and other reviews give bufotenine as the main Anadenanthera seed alkaloid."
+      },
+      {
+        "label": "Virola preparations",
+        "value": "The same review states that many species of Virola trees are used by Indigenous peoples in the Amazon region. McKenna et al. (1984) analysed orally taken Virola preparations and Yanomama snuffs and found tryptamines in nearly all of them.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "Many species of Virola trees (e.g. V. theiodora, V. calophylla, V. elongata) are utilised",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. McKenna et al. 1984 (doi 10.1016/0378-8741(84)90048-5), PubMed abstract: \"Samples of Yanomama snuff including various admixtures were analyzed and all components but one contained tryptamines\"."
+      },
+      {
+        "label": "The toad: no established traditional use",
+        "value": "The 2022 review states there is no conclusive historical evidence that Indigenous peoples used Incilius alvarius toads for their psychoactive effects, and traces the popularity of toad secretions to a 1984 booklet by Albert Most. Weil and Davis (1994) had proposed this toad as a more likely candidate than Bufo marinus for speculated ancient Mesoamerican toad use.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "There is no conclusive historical evidence for the indigenous use of Incilius alvarius toads",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. The review cites Ott (1996) for the absence of evidence. Weil and Davis 1994 (PubMed abstract): \"A more likely candidate is the Sonoran desert toad, Bufo alvarius\"; their argument is a hypothesis built on iconography, not evidence of use."
+      },
+      {
+        "label": "Ayahuasca: disputed",
+        "value": "The 2022 review states that 5-MeO-DMT is present in plants sometimes used as constituents of ayahuasca (citing Holmstedt et al. 1980). A 2022 letter by Lancelotta and Davis disputes this in its title, stating that 5-MeO-DMT has not been found in traditional ayahuasca preparations.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "5-MeO-DMT is present in plants that are sometimes used as constituents in ayahuasca",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. Lancelotta and Davis 2022, Hum Psychopharmacol 37(3):e2839, doi 10.1002/hup.2839: title only, no abstract; the rest of its title concerns a drug combination and is held with the interaction unit (backlog unit 4). Entered side by side as disagreeing sources."
+      }
+    ],
+    "research": [
+      {
+        "label": "randomized controlled, phase 2b",
+        "value": "In 193 adults with treatment-resistant depression at 38 sites in Australia, Europe and the US, a single intranasal dose of mebufotenin benzoate (5-MeO-DMT) at 12 mg reduced depression scores (MADRS) by 11.1 points at day 29, against 5.5 points with a 0.3 mg low-dose comparator. The 8 mg dose reduced scores by 12.5 points. Day 29 response rates were 35% (8 mg), 34% (12 mg) and 12% (0.3 mg); remission rates 26%, 18% and 8%.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Feifel et al. 2026, JAMA",
+          "url": "https://doi.org/10.1001/jama.2026.18380"
+        },
+        "heading": "Single intranasal mebufotenin for treatment-resistant depression",
+        "source_quote": "Day 29 response rates were 35%, 34%, and 12%",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC13711228 exists; not read. Registered NCT05870540. Industry-developed formulation. The comparator was a low dose, not an inactive placebo; how well blinding held is not in the abstract."
+      },
+      {
+        "label": "open-label, phase 1/2",
+        "value": "In 16 patients with treatment-resistant depression given inhaled 5-MeO-DMT (GH001), 7 of 8 on an individualised schedule of up to three rising doses in one day were in remission at day 7, against 2 of 4 and 1 of 4 on single doses. The authors report it was well tolerated.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Reckweg et al. 2023, Frontiers in Psychiatry",
+          "url": "https://doi.org/10.3389/fpsyt.2023.1133414"
+        },
+        "heading": "Vaporized 5-MeO-DMT (GH001) in treatment-resistant depression",
+        "source_quote": "7/8 (87.5%) in the IDR group of Phase 2, meeting its primary endpoint",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC10319409 exists; not read. No control group; very small groups. Registered NCT04698603."
+      },
+      {
+        "label": "open-label, phase 2a",
+        "value": "In 12 patients with treatment-resistant depression given a single intranasal 10 mg dose (BPL-003), depression scores fell by a mean of 12.2 to 13.0 points across days 2 to 85. Ten of 11 were responders and 7 were in remission at one or more time points.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Roberts et al. 2026, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811261420087"
+        },
+        "heading": "Intranasal BPL-003 in treatment-resistant depression",
+        "source_quote": "most participants (10/11) were responders, and 7 were in remission",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Uncontrolled."
+      },
+      {
+        "label": "open-label, phase 2a, alongside an SSRI",
+        "value": "In 12 patients with treatment-resistant depression who stayed on their SSRI antidepressant, a single intranasal dose of 10 or 12 mg was followed by response (at least a 50% drop in score) in 4 of 6 in each group at day 2, and in 5 of 6 (10 mg) and 4 of 6 (12 mg) at day 85. No serious adverse events were reported.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Seynaeve et al. 2026, CNS Drugs",
+          "url": "https://doi.org/10.1007/s40263-025-01250-z"
+        },
+        "heading": "Intranasal 5-MeO-DMT with an SSRI in treatment-resistant depression",
+        "source_quote": "66.7% (4/6) of participants were responders",
+        "domain": "clinical",
+        "note": "Read from the PMC full text (PMC13095895), fetched 2026-12-28. Uncontrolled, descriptive. Recorded for its efficacy signal; whether combining with an SSRI is safe is an interaction question held for backlog unit 4."
+      },
+      {
+        "label": "open-label, phase 2a, alcohol use disorder",
+        "value": "In 12 people with moderate to severe alcohol use disorder who completed the study, a single intranasal 10 mg dose within a 10-week CBT programme was followed by abstinent days rising from 33.2% to 80.8% and heavy drinking days falling from 56.2% to 13.2% at week 12. Six of the 12 stayed abstinent throughout; three changed little.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Marsden et al. 2026, Addiction",
+          "url": "https://doi.org/10.1111/add.70260"
+        },
+        "heading": "5-MeO-DMT for alcohol use disorder",
+        "source_quote": "Six of 12 participants (50%) were continuously abstinent",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC13847725 exists; not read. No control group, so the effect of the drug cannot be separated from the CBT programme."
+      },
+      {
+        "label": "open-label program evaluation, with ibogaine",
+        "value": "In 86 male US Special Operations Forces veterans treated with ibogaine and then 5-MeO-DMT at a clinical programme in Mexico, self-reported PTSD, depression, anxiety and sleep problems improved one month later.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Davis et al. 2023, American Journal of Drug and Alcohol Abuse",
+          "url": "https://doi.org/10.1080/00952990.2023.2220874"
+        },
+        "source_quote": "There were significant and large improvements in self-reported PTSD symptoms",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. No control group; the two drugs were given in sequence, so effects cannot be assigned to 5-MeO-DMT. Ibogaine's risks are on the ibogaine page."
+      },
+      {
+        "label": "randomized controlled, phase 1, sublingual low doses",
+        "value": "Adults with moderate to high anxiety or depression symptoms, without a formal diagnosis, took sublingual 5-MeO-DMT (6, 9 or 12 mg) or placebo once a week for four weeks. The authors report it was well tolerated, with no significant adverse events or signs of organ toxicity, and without full psychedelic effects.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Bistue Millón et al. 2025, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-025-02167-3"
+        },
+        "source_quote": "a single weekly sublingual dose of 5-MeO-DMT (6 mg, 9 mg, or 12 mg)",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC12436647 exists; not read. A safety study, not an efficacy trial; the number of participants is not in the abstract."
+      },
+      {
+        "label": "dose-ranging, healthy volunteers",
+        "value": "In 22 healthy volunteers given inhaled 5-MeO-DMT (GH001) at 2 to 18 mg or an individualised rising-dose schedule, higher doses produced stronger experiences. Cognition, mood and well-being were not affected, and adverse events were generally mild.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Reckweg et al. 2021, Frontiers in Pharmacology",
+          "url": "https://doi.org/10.3389/fphar.2021.760671"
+        },
+        "source_quote": "Measures of cognition, mood, and well-being were not affected by 5-MeO-DMT.",
+        "domain": "clinical",
+        "note": "Healthy volunteers. Read from the PMC full text (PMC8667866), fetched 2026-12-28."
+      },
+      {
+        "label": "randomized controlled, phase 1, healthy volunteers",
+        "value": "In 44 psychedelic-naive healthy participants, intranasal BPL-003 at 1 to 12 mg caused no serious adverse events; the most common were nasal discomfort, nausea, headache and vomiting. 60% had a 'complete mystical experience' at 10 and 12 mg.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Rucker et al. 2024, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811241246857"
+        },
+        "source_quote": "There were no serious adverse events (AEs), and most AEs were mild",
+        "domain": "clinical",
+        "note": "Healthy volunteers. Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "prospective naturalistic study",
+        "value": "In 42 people who inhaled vapour from dried toad secretion at several European locations, self-rated depression, anxiety and stress were lower 4 weeks later, and satisfaction with life higher.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Uthaug et al. 2019, Psychopharmacology",
+          "url": "https://doi.org/10.1007/s00213-019-05236-w"
+        },
+        "source_quote": "depression, anxiety, and stress decreased after the session, and reached significance at 4 weeks",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC6695371 exists; not read. No control group; self-selected; toad secretion, so dose and content unknown."
+      },
+      {
+        "label": "survey (self-report)",
+        "value": "In an online survey of 515 people who had used 5-MeO-DMT, those who reported a psychiatric diagnosis mostly reported improvement after use: post-traumatic stress disorder 79%, depression 77%, anxiety 69%.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Davis et al. 2018, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/0269881118769063"
+        },
+        "source_quote": "post-traumatic stress disorder (79%), depression (77%), anxiety (69%)",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC6248886 exists; not read. Self-selected online sample, retrospective self-report; not evidence of effect."
+      },
+      {
+        "label": "survey (self-report), group setting",
+        "value": "In a survey of 362 people who used 5-MeO-DMT in a structured group setting, most of those with depression or anxiety reported improvement (depression 80%, anxiety 79%); 3% and 2% reported worsening.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Davis et al. 2019, American Journal of Drug and Alcohol Abuse",
+          "url": "https://doi.org/10.1080/00952990.2018.1545024"
+        },
+        "source_quote": "(depression = 80%; anxiety = 79%)",
+        "domain": "clinical",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. PMC6430661 exists; not read. Self-report; the worsening figures are from the same sentence of the abstract."
+      },
+      {
+        "label": "narrative review",
+        "value": "Psychedelic Therapy: A Primer for Primary Care Clinicians-5-Methoxy-N,N-Dimethyltryptamine.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Tabaac et al. 2026, American Journal of Therapeutics",
+          "url": "https://doi.org/10.1097/MJT.0000000000002106"
+        },
+        "kind": "citation",
+        "domain": "clinical"
+      },
+      {
+        "label": "narrative review",
+        "value": "From Toad Venom to Drug Development: The Clinical Pharmacology of Mebufotenin (5-MeO-DMT) in Treatment-Resistant Depression.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Likić et al. 2026, CNS Drugs",
+          "url": "https://doi.org/10.1007/s40263-026-01346-0"
+        },
+        "kind": "citation",
+        "domain": "clinical"
+      }
+    ],
+    "safety": [
+      {
+        "label": "A death after a combined preparation",
+        "value": "A 25-year-old man was found dead the morning after taking herbal extracts containing beta-carbolines (harmala alkaloids) and tryptamines. No anatomical cause was found. Heart blood contained 5-MeO-DMT at 1.88 mg/L, with DMT and harmala alkaloids. The medical examiner ruled the cause hallucinogenic amine intoxication; the manner of death was undetermined.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Sklerov et al. 2005, Journal of Analytical Toxicology",
+          "url": "https://doi.org/10.1093/jat/29.8.838"
+        },
+        "source_quote": "the cause of death was hallucinogenic amine intoxication, and the manner of death was undetermined",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. A single case. The role of the combination is an interaction question held for backlog unit 4; this card records the case only."
+      },
+      {
+        "label": "What poisoning reports have in common",
+        "value": "A 2022 review states that in published death and illness reports mentioning 5-MeO-DMT, it had been taken as toad secretion, with other drugs, or with monoamine oxidase inhibitors. Cases include a 5-year-old hospitalised with seizures after licking an Incilius alvarius toad, and a 17-year-old hospitalised with extreme agitation, high body temperature, fast heart rate and muscle breakdown.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "it had been taken as toad secretions, concurrently with other drugs of abuse",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. The 17-year-old's case involved harmaline (Brush et al. 2004, cited by the review); the combination is held for backlog unit 4. The primary case reports were not read."
+      },
+      {
+        "label": "Deaths in national records",
+        "value": "The same review found no deaths related to 5-MeO-DMT in national records from England and Wales, the US Drug Abuse Warning Network, US poison control data, or the UK National Programme on Substance Abuse Deaths. The authors give possible reasons: limited use, very low toxicity, no routine testing for it, or other causes.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ermakova et al. 2022, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811211050543"
+        },
+        "source_quote": "There are no reports of deaths related to 5-MeO-DMT from the Office for National Statistics",
+        "note": "Read from the PMC full text (PMC8902691), fetched 2026-12-28. A narrative review; the primary papers it cites were not read. An absence of records, not evidence of safety; the review lists the explanations itself."
+      },
+      {
+        "label": "Reactivations (flashback-like episodes)",
+        "value": "In a survey of 90 Spanish-speaking people who had used 5-MeO-DMT, 69% reported 'reactivations', sudden returns of drug effects after the session; 97% of them described the experience as positive or neutral. Challenging experiences made a positive reading less likely.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Ortiz Bernal et al. 2025, Journal of Psychoactive Drugs",
+          "url": "https://doi.org/10.1080/02791072.2025.2577305"
+        },
+        "source_quote": "Sixty-nine percent of respondents reported reactivations, with 97% indicating the experience was positive or neutral.",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Cross-sectional self-report, self-selected sample. The 2022 review (Ermakova et al.) also lists delayed effects up to a week, including muscle tension, poor sleep and reactivations, and in rare cases psychosis, from surveys and field reports."
+      },
+      {
+        "label": "A hypothesis: seizure-like brain activity",
+        "value": "A 2025 review proposes, as a hypothesis, that some of 5-MeO-DMT's acute and lasting effects may resemble epileptiform (seizure-like) activity, linked to its strong action at 5-HT1A receptors, and that reactivations might reflect recurrent episodes of such activity. The authors call for further study.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Dourron et al. 2025, Psychopharmacology",
+          "url": "https://doi.org/10.1007/s00213-023-06517-1"
+        },
+        "source_quote": "It might be that 5-MeO-DMT's therapeutic mechanism is partly mediated by evoking temporary epileptiform",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. A theoretical review, not a measured finding."
+      },
+      {
+        "label": "Blood pressure",
+        "value": "In 12 patients given 10 or 12 mg intranasally, mean blood pressure rose from about 101.6/63.2 to 132/81.3 (10 mg) and from 106/65.9 to 136/85.2 (12 mg), peaking 10 minutes after the dose, with no heart symptoms; it returned to baseline after 90 minutes in both groups.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Seynaeve et al. 2026, CNS Drugs",
+          "url": "https://doi.org/10.1007/s40263-025-01250-z"
+        },
+        "source_quote": "Blood pressure returned to baseline levels after 90 min in both cohorts.",
+        "note": "Read from the PMC full text (PMC13095895), fetched 2026-12-28. Participants were screened to exclude conditions made risky by brief rises in blood pressure and heart rate. In a separate open-label trial (Roberts et al. 2026) one severe adverse event was increased blood pressure that returned to baseline."
+      },
+      {
+        "label": "Side effects in the alcohol trial",
+        "value": "Over 12 weeks, 11 of 12 participants reported 41 adverse events, all mild or moderate: most often pain at the nasal dosing site and transient blood pressure rises after dosing (four participants each), and reactivations, nightmares and nausea (two each).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Marsden et al. 2026, Addiction",
+          "url": "https://doi.org/10.1111/add.70260"
+        },
+        "source_quote": "transient elevations in blood pressure after drug administration (four participants; 30.8%)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Side effects in the largest trial",
+        "value": "In the 193-patient depression trial, treatment-emergent adverse events were reported by 76% (8 mg), 85% (12 mg) and 73% (0.3 mg comparator); 99.7% of events were mild or moderate. Most participants were judged ready for discharge within 2 hours.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Feifel et al. 2026, JAMA",
+          "url": "https://doi.org/10.1001/jama.2026.18380"
+        },
+        "source_quote": "most events (99.7%) were mild or moderate",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. The kinds of adverse events are not listed in the abstract."
+      },
+      {
+        "label": "Adverse events across modern research",
+        "value": "A systematic review and meta-analysis of classic psychedelics including 5-MeO-DMT, given in clinical or research settings, found serious adverse events in no healthy participants and in about 4% of participants with existing neuropsychiatric disorders.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Hinkle et al. 2024, JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2024.2546"
+        },
+        "source_quote": "SAEs were reported for no healthy participants and for approximately 4% of participants",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. The abstract does not give a separate figure for 5-MeO-DMT, which contributed few studies at the time."
+      },
+      {
+        "label": "Harms people attribute to their own use (survey)",
+        "value": "In a 2025 US national online survey, among 95 adults reporting 5-MeO-DMT use in the past year, 42.7% said their physical health had worsened because of it and 30.1% their mental health; 63.8% had used health care they attributed to it. Of those reporting use in the past 3 months, 92.8% reported at least one of 13 listed adverse effects, including heart palpitations or chest pain (51.3%) and thoughts of death or suicide (36.6%).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Simonsson et al. 2026, JAMA Network Open",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.36756"
+        },
+        "source_quote": "92.8% (95% CI, 86.4%-99.1%) for 5-MeO-DMT",
+        "note": "Self-report, cross-sectional, small subgroup, wide confidence intervals. Read from the PMC full text (PMC13624878), fetched 2026-12-28. 73.2% of these respondents reported co-use of other substances, and 28.5% reported physical health improvement, so effects cannot be assigned to 5-MeO-DMT alone. Figures from the paper's Table and Results prose."
+      },
+      {
+        "label": "Craving and problems reported by people who use it",
+        "value": "In the 515-person online survey, few respondents reported craving (8%) or legal, medical or psychiatric problems (1% each) related to use. Most used it less than once a year.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Davis et al. 2018, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/0269881118769063"
+        },
+        "source_quote": "very few reported drug craving/desire (8%), or legal (1%), medical (1%), or psychiatric (1%)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Self-selected, retrospective self-report."
+      },
+      {
+        "label": "The toad's secretion is a poison",
+        "value": "In 208 dogs seen at Arizona emergency veterinary hospitals for suspected Colorado River toad exposure, neurological signs occurred in 87.5%, breathing signs in 76.9% and heart signs in 74.5%; 206 of 208 survived to discharge. Weil and Davis (1994) state the venom is known to be toxic when swallowed.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Wilkins et al. 2026, Journal of the American Veterinary Medical Association",
+          "url": "https://doi.org/10.2460/javma.25.10.0676"
+        },
+        "source_quote": "Prognosis was excellent, with 206 of 208 (99%) dogs surviving to discharge.",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Veterinary data, entered because it shows the whole secretion, not only 5-MeO-DMT, is toxic. Weil and Davis 1994, PubMed abstract: \"although known to be toxic when consumed orally\"."
+      },
+      {
+        "label": "Medication interactions",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Held for a live session with the reviewing pharmacologist (see backlog unit 4). Leads found in this run, not entered: Shen et al. 2010, Biochem Pharmacol (doi 10.1016/j.bcp.2010.02.020) and Curr Drug Metab (doi 10.2174/138920010794233495) on harmaline and CYP2D6; Lancelotta and Davis 2022 letter (doi 10.1002/hup.2839); Ermakova et al. 2022 safety summary on MAOIs and lithium (PMC8902691); Seynaeve et al. 2026, SSRI co-administration (PMC13095895); Halman et al. 2024 systematic review (PMID 37982394); Rached et al. 2026, CNS Drugs, MAOIs in people who use psychoactive substances (PMID 41546846)."
+      }
+    ],
+    "dose": [
+      {
+        "label": "Dose amounts outside research",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Introspectra states no dose amounts of its own; compound pages link to TripSit and PsychonautWiki (D14, D16)."
+      },
+      {
+        "label": "Trial dose · intranasal, treatment-resistant depression (randomised)",
+        "value": "A single intranasal dose of mebufotenin benzoate, 8 mg or 12 mg, against a 0.3 mg low-dose comparator, with psychological support, in adults with treatment-resistant depression after antidepressant washout as needed.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Feifel et al. 2026, JAMA",
+          "url": "https://doi.org/10.1001/jama.2026.18380"
+        },
+        "source_quote": "mebufotenin benzoate, 8 mg (n = 46), 12 mg (n = 73), or 0.3 mg",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Trial dose · intranasal BPL-003, open-label",
+        "value": "A single intranasal 10 mg dose of BPL-003 (5-MeO-DMT benzoate) in patients with treatment-resistant depression, and in a separate trial in people with alcohol use disorder alongside CBT.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Roberts et al. 2026, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811261420087"
+        },
+        "source_quote": "Safety of a single intranasal dose of 10 mg BPL-003 was assessed",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. Alcohol trial: Marsden et al. 2026, Addiction, PubMed abstract: \"Participants received a single intranasal dose of 10 mg BPL-003\"."
+      },
+      {
+        "label": "Trial dose · inhaled GH001, healthy volunteers",
+        "value": "Inhaled single doses of 2, 6, 12 and 18 mg, and an individualised rising-dose schedule, in healthy volunteers.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Reckweg et al. 2021, Frontiers in Pharmacology",
+          "url": "https://doi.org/10.3389/fphar.2021.760671"
+        },
+        "source_quote": "and 18 mg (N = 4), and in an individualized dose escalation regimen",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Trial dose · inhaled GH001, treatment-resistant depression",
+        "value": "Single inhaled doses of 12 or 18 mg (phase 1), or up to three rising doses of 6, 12 and 18 mg in one day (phase 2), in patients with treatment-resistant depression.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Reckweg et al. 2023, Frontiers in Psychiatry",
+          "url": "https://doi.org/10.3389/fpsyt.2023.1133414"
+        },
+        "source_quote": "three increasing doses of GH001 (6 mg, 12 mg, and 18 mg)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Trial dose · sublingual, weekly",
+        "value": "Sublingual 6, 9 or 12 mg once a week for four weeks, or placebo, in adults with moderate to high anxiety or depression symptoms.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Bistue Millón et al. 2025, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-025-02167-3"
+        },
+        "source_quote": "a single weekly sublingual dose of 5-MeO-DMT (6 mg, 9 mg, or 12 mg)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Time to peak blood level · intranasal",
+        "value": "Median time to peak blood level was about 8 to 10 minutes after an intranasal dose, in healthy participants.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Rucker et al. 2024, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811241246857"
+        },
+        "source_quote": "the median time to peak plasma concentration was approximately 8-10 min",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Half-life · intranasal",
+        "value": "Mean terminal elimination half-life was under 27 minutes.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Rucker et al. 2024, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811241246857"
+        },
+        "source_quote": "the mean terminal elimination half-life was <27 min",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Time to peak blood level · sublingual",
+        "value": "With the sublingual formulation, peak blood levels came at a median of 20 minutes, with no build-up over weekly doses.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Bistue Millón et al. 2025, Neuropsychopharmacology",
+          "url": "https://doi.org/10.1038/s41386-025-02167-3"
+        },
+        "source_quote": "peak plasma concentrations occurring within a median of 20 min",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28."
+      },
+      {
+        "label": "Duration · inhaled",
+        "value": "Mean duration of the experience after inhaled doses was 13.5 minutes as observed by the investigator and 17.7 minutes as estimated by participants.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Reckweg et al. 2021, Frontiers in Pharmacology",
+          "url": "https://doi.org/10.3389/fphar.2021.760671"
+        },
+        "source_quote": "13.5 min (5.8) according to observations of the investigator and 17.7 min (13.3)",
+        "note": "Read from the PMC full text (PMC8667866), Results, fetched 2026-12-28. Healthy volunteers."
+      },
+      {
+        "label": "Time to discharge readiness · intranasal",
+        "value": "In open-label patients given 10 mg intranasally, the median time from dose to readiness for discharge was 98 minutes (range 95 to 167). In the randomised trial, most participants were ready within 2 hours (85% at 8 mg, 78% at 12 mg).",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "Roberts et al. 2026, Journal of Psychopharmacology",
+          "url": "https://doi.org/10.1177/02698811261420087"
+        },
+        "source_quote": "Median time from dosing to discharge readiness was 98 minutes (range 95-167)",
+        "note": "Extracted from the PubMed abstract only; full text not read. fetched 2026-12-28. The randomised-trial figures are from Feifel et al. 2026, JAMA, PubMed abstract: \"most participants were deemed ready for discharge within 2 hours post dose (85% for 8 mg and 78% for 12 mg)\". Readiness for discharge is a clinic measure, not the end of all effects."
+      }
+    ],
+    "legal": [
+      {
+        "label": "United States, federal · regulation",
+        "value": "5-MeO-DMT is in Schedule I of the DEA's list, 21 CFR 1308.11, at paragraph (d)(15), controlled substance code 7431, with the other names 5-methoxy-3-[2-(dimethylamino)ethyl]indole and 5-MeO-DMT. It is not named in the Schedule I list of the statute itself (21 U.S.C. 812); it was added by regulation. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "21 CFR Part 1308, eCFR (up to date as of 10/22/2026)",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-II/part-1308"
+        },
+        "heading": "Schedule I by DEA regulation",
+        "source_quote": "(15) 5-methoxy-N,N-dimethyltryptamine | 7431",
+        "note": "Read through the fetch tool from the eCFR part page (stored copy retrieved 2026-10-26; \"Displaying title 21, up to date as of 10/22/2026\"); neighbouring rows (14) 3,4,5-trimethoxy amphetamine 7390 and (16) Alpha-methyltryptamine 7432 confirmed in a second fetch. The statement that 21 U.S.C. 812 does not name it is the fetch tool's answer to a direct question on the stored copy retrieved 2026-12-27 (\"it does not appear in the section\"); a reviewer should confirm by reading the section."
+      },
+      {
+        "label": "United States, federal · when it was scheduled",
+        "value": "The DEA placed 5-MeO-DMT, including its salts, in Schedule I by a final rule published December 20, 2010, effective January 19, 2011. The rule states it has no currently accepted medical use in treatment in the United States. Not legal advice.",
+        "tier": "sourced",
+        "status": "unreviewed",
+        "source": {
+          "label": "75 FR, December 20, 2010, DEA final rule, doc. 2010-31854",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2010-12-20/html/2010-31854.htm"
+        },
+        "source_quote": "DATES: Effective Date: January 19, 2011.",
+        "note": "Read through the fetch tool (stored copy retrieved 2026-12-16), fetched 2026-12-28. Also returned: \"5-MeO-DMT has no currently accepted medical use in treatment in the United States.\" That is the 2010 finding; whether trial results since then change anything is for Sean McAllister. Ermakova et al. 2022 give 2009 as the year of scheduling, citing the same DEA document; the rule's own dates are used here."
+      },
+      {
+        "label": "United States, other states",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Backlog unit 12. For Sean McAllister: a 2025 review (Ermakova and Gandy, Frontiers in Conservation Science) says some states, for example California and New Mexico, ban collection or possession of the Sonoran Desert toad; not read from statute."
+      },
+      {
+        "label": "Rest of the world",
+        "value": null,
+        "tier": "sourced",
+        "status": "pending",
+        "note": "Country rows from primary legal sources only. Lead, not entered: Ermakova et al. 2022 state it is controlled in the United Kingdom, Australia and New Zealand, not listed by the UN Convention on Psychotropic Substances, and not controlled in Canada (citing a 1996 statute); for Sean McAllister to verify from primary sources."
+      }
+    ],
+    "practice": [
+      {
+        "label": "What is specific to 5-MeO-DMT",
+        "value": null,
+        "tier": "practice",
+        "status": "pending",
+        "note": "Practice draft to follow."
+      }
+    ]
+  }
+}

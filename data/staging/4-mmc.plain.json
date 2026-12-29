@@ -1,0 +1,101 @@
+{
+  "status": "draft",
+  "one_line": "Mephedrone is a lab-made stimulant related to a chemical in khat. It is not a medical drug; deaths and dependence have been reported.",
+  "layers": [
+    {
+      "key": "what-it-is",
+      "title": "What it is",
+      "text": "Mephedrone is a lab-made stimulant from the cathinone family. In animal studies it releases dopamine and serotonin in the brain, much like MDMA does.",
+      "refs": [
+        "4-mmc/overview[8]",
+        "4-mmc/overview[9]"
+      ]
+    },
+    {
+      "key": "where-it-comes-from",
+      "title": "Where it comes from",
+      "text": "It is made in labs. Its parent chemical, cathinone, comes from khat leaves, but no study reports mephedrone itself in any plant.",
+      "refs": [
+        "4-mmc/nature[0]",
+        "4-mmc/nature[1]"
+      ]
+    },
+    {
+      "key": "how-long",
+      "title": "How long it lasts",
+      "text": "In controlled studies, blood levels peaked about 1.25 hours after a dose by mouth, and half of it was gone in about 2.15 hours. Its effects ended sooner than MDMA's.",
+      "refs": [
+        "4-mmc/dose[5]",
+        "4-mmc/dose[6]",
+        "4-mmc/dose[7]"
+      ]
+    },
+    {
+      "key": "what-research-says",
+      "title": "What research says",
+      "text": "There are no treatment trials. In healthy volunteers it raised heart rate and blood pressure and caused euphoria. Researchers concluded it carries a high risk of misuse, possibly because it wears off quickly and people take more.",
+      "refs": [
+        "4-mmc/research[0]",
+        "4-mmc/research[1]",
+        "4-mmc/research[7]"
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "What to watch for",
+      "text": "Deaths have been reported, most often in young men who had also used other drugs. In deaths, blood levels were about 11 times higher than in people who survived. Users report low mood and tiredness in the days after, and some develop psychosis, especially when injecting. Powders can be mislabelled: one death involved powder a police test read as 2C-B.",
+      "refs": [
+        "4-mmc/safety[0]",
+        "4-mmc/safety[2]",
+        "4-mmc/research[4]",
+        "4-mmc/safety[9]",
+        "4-mmc/safety[5]"
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The law",
+      "text": "In the United States, mephedrone has been named in Schedule I of federal law since 2012. The DEA had placed it there for a trial period in 2011. Laws change, and this is not legal advice.",
+      "refs": [
+        "4-mmc/legal[0]",
+        "4-mmc/legal[2]"
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Where it entered the story",
+      "text": "It was first described in 1929. It was first detected in Europe's drug market in 2007 and spread through online marketing. The United Kingdom and the European Union both brought it under control in 2010.",
+      "refs": [
+        "4-mmc/overview[14]",
+        "4-mmc/overview[15]",
+        "4-mmc/overview[16]",
+        "4-mmc/overview[17]",
+        "4-mmc/overview[18]"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "question": "Is mephedrone used as a medical treatment?",
+      "answer": "No study has tested it as a treatment. A European report states it has no known medical use in the EU.",
+      "strength": "none",
+      "basis": "No patient trials found",
+      "refs": [
+        "4-mmc/research[0]",
+        "4-mmc/overview[15]"
+      ]
+    },
+    {
+      "question": "Is it habit-forming?",
+      "answer": "Researchers who gave it to volunteers concluded it has high abuse liability, and surveys report dependence symptoms in some users. One large survey found no clear difference from MDMA.",
+      "strength": "early",
+      "basis": "1 randomised study in twelve healthy men, plus surveys of users",
+      "refs": [
+        "4-mmc/research[1]",
+        "4-mmc/safety[11]",
+        "4-mmc/safety[12]",
+        "4-mmc/research[5]"
+      ]
+    }
+  ]
+}
