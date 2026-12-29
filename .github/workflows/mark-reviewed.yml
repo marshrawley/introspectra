@@ -54,6 +54,8 @@ jobs:
           --label "${{ inputs.label }}"
           --hold "${{ inputs.hold }}"
           --only "${{ inputs.only }}"
+      - name: Install build dependencies
+        run: npm ci
       - name: Validate and build
         run: npm test
       - name: Open a pull request
