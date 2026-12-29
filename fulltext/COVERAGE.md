@@ -1,12 +1,12 @@
 # Full-text coverage
 
-Generated 2026-12-07 by `scripts/ingest-fulltext.mjs`. Do not edit by hand.
+Generated 2026-12-28 by `scripts/ingest-fulltext.mjs`. Do not edit by hand.
 
 | | Papers | Atlas entries citing them |
 |---|---|---|
-| Full text stored (open access, Creative Commons) | 37 | 90 |
+| Full text stored (open access, Creative Commons) | 36 | 87 |
 | Abstract only (paywalled, no PMC copy, or licence does not allow republishing) | 56 | 92 |
-| Lookup failed, retried next run | 0 | 0 |
+| Lookup failed, retried next run | 1 | 3 |
 
 ## Papers to supply privately
 
@@ -22,7 +22,7 @@ has access, put the PDF in the private Drive folder "03 Research Corpus / full t
 - https://doi.org/10.1016/bs.irn.2025.02.003 (no PMC copy; cited by 3)
 - https://doi.org/10.1016/j.biopha.2022.113612 (no PMC copy; cited by 1)
 - https://doi.org/10.1016/j.brainresbull.2016.04.016 (PMC copy is not open access; cited by 1)
-- https://doi.org/10.1016/j.drugalcdep.2026.113387 (no PMC copy; cited by 2)
+- https://doi.org/10.1016/j.drugalcdep.2026.113387 (PMC copy is not open access; cited by 2)
 - https://doi.org/10.1016/j.euroneuro.2023.04.019 (no PMC copy; cited by 1)
 - https://doi.org/10.1016/j.genhosppsych.2025.08.001 (no PMC copy; cited by 2)
 - https://doi.org/10.1016/j.genhosppsych.2025.10.010 (no PMC copy; cited by 3)
@@ -72,4 +72,4 @@ has access, put the PDF in the private Drive folder "03 Research Corpus / full t
 
 ## Lookups that failed
 
-None.
+- https://doi.org/10.1017/s0033291718001356: 500 for https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6378413/fullTextXML

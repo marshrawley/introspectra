@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-28",
  "complete": true,
  "papers": {
   "10.1001/archgenpsychiatry.2010.116": {
@@ -10,7 +10,7 @@
     "psilocybin/dose[27]",
     "psilocybin/research[25]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -22,9 +22,9 @@
     "psilocybin/dose[29]",
     "psilocybin/research[27]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC11621983.xml"
   },
@@ -36,9 +36,9 @@
     "psilocybin/dose[17]",
     "psilocybin/research[15]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC12976795.xml"
   },
@@ -50,9 +50,9 @@
     "psilocybin/dose[18]",
     "psilocybin/research[16]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc-nd",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC13153991.xml"
   },
@@ -64,9 +64,9 @@
     "psilocybin/dose[1]",
     "psilocybin/research[8]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC7643046.xml"
   },
@@ -78,9 +78,9 @@
     "psilocybin/dose[13]",
     "psilocybin/research[11]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC9403854.xml"
   },
@@ -92,9 +92,9 @@
     "psilocybin/dose[31]",
     "psilocybin/research[29]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc-nd",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10701666.xml"
   },
@@ -107,7 +107,7 @@
     "psilocybin/dose[7]",
     "psilocybin/dose[9]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -118,9 +118,9 @@
    "cited_by": [
     "dmt/overview[6]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10088084.xml"
   },
@@ -131,7 +131,7 @@
    "cited_by": [
     "dmt/overview[7]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -143,7 +143,7 @@
    "cited_by": [
     "dmt/overview[9]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -155,7 +155,7 @@
     "psilocybin/dose[23]",
     "psilocybin/research[21]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -169,9 +169,9 @@
     "dmt/dose[8]",
     "dmt/overview[4]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10122081.xml"
   },
@@ -183,7 +183,7 @@
     "psilocybin/dose[0]",
     "psilocybin/dose[10]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -198,9 +198,9 @@
     "mescaline/dose[6]",
     "mescaline/overview[5]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC12479620.xml"
   },
@@ -213,7 +213,7 @@
     "mescaline/overview[10]",
     "psilocybin/overview[19]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -224,7 +224,7 @@
    "cited_by": [
     "psilocybin/overview[15]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -235,22 +235,23 @@
    "cited_by": [
     "dmt/overview[14]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
   },
   "10.1016/j.drugalcdep.2026.113387": {
    "doi": "10.1016/j.drugalcdep.2026.113387",
-   "pmid": null,
-   "pmcid": null,
+   "pmid": 42913354,
+   "pmcid": "PMC13846675",
    "cited_by": [
     "psilocybin/dose[14]",
     "psilocybin/research[12]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
+   "license": null,
    "status": "abstract_only",
-   "reason": "no PMC copy"
+   "reason": "PMC copy is not open access"
   },
   "10.1016/j.euroneuro.2023.04.019": {
    "doi": "10.1016/j.euroneuro.2023.04.019",
@@ -259,7 +260,7 @@
    "cited_by": [
     "psilocybin/research[35]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -271,7 +272,7 @@
     "psilocybin/dose[28]",
     "psilocybin/research[26]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -284,7 +285,7 @@
     "psilocybin/practice[7]",
     "psilocybin/practice[8]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -296,7 +297,7 @@
     "psilocybin/dose[34]",
     "psilocybin/research[32]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -308,7 +309,7 @@
     "psilocybin/dose[21]",
     "psilocybin/research[19]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -321,7 +322,7 @@
     "psilocybin/dose[5]",
     "psilocybin/research[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -332,7 +333,7 @@
    "cited_by": [
     "mescaline/overview[11]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -343,7 +344,7 @@
    "cited_by": [
     "dmt/safety[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -354,7 +355,7 @@
    "cited_by": [
     "psilocybin/research[6]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -366,7 +367,7 @@
     "psilocybin/dose[11]",
     "psilocybin/dose[8]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -377,7 +378,7 @@
    "cited_by": [
     "dmt/dose[13]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -390,11 +391,10 @@
     "dmt/dose[9]",
     "dmt/research[0]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
-   "status": "full_text",
-   "file": "fulltext/PMC6378413.xml"
+   "status": "error",
+   "reason": "500 for https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6378413/fullTextXML"
   },
   "10.1021/acsptsci.0c00187": {
    "doi": "10.1021/acsptsci.0c00187",
@@ -403,7 +403,7 @@
    "cited_by": [
     "frameworks/Set and setting[9]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -415,7 +415,7 @@
    "cited_by": [
     "psilocybin/overview[10]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -428,9 +428,9 @@
     "psilocybin/dose[36]",
     "psilocybin/research[34]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC9018810.xml"
   },
@@ -444,9 +444,9 @@
     "mescaline/research[1]",
     "psilocybin/overview[14]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10517157.xml"
   },
@@ -457,9 +457,9 @@
    "cited_by": [
     "dmt/dose[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC12032411.xml"
   },
@@ -471,7 +471,7 @@
     "dmt/dose[6]",
     "dmt/research[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -486,9 +486,9 @@
     "dmt/dose[7]",
     "dmt/research[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10206108.xml"
   },
@@ -502,9 +502,9 @@
     "mescaline/overview[4]",
     "mescaline/research[0]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC11442856.xml"
   },
@@ -515,9 +515,9 @@
    "cited_by": [
     "dmt/dose[2]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC13039932.xml"
   },
@@ -529,9 +529,9 @@
     "psilocybin/dose[22]",
     "psilocybin/research[20]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10427429.xml"
   },
@@ -542,9 +542,9 @@
    "cited_by": [
     "dmt/research[2]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10850177.xml"
   },
@@ -556,7 +556,7 @@
     "psilocybin/dose[4]",
     "psilocybin/research[9]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -568,7 +568,7 @@
     "psilocybin/dose[3]",
     "psilocybin/research[7]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -579,9 +579,9 @@
    "cited_by": [
     "dmt/overview[12]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10068756.xml"
   },
@@ -594,7 +594,7 @@
     "mescaline/research[3]",
     "psilocybin/research[4]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -605,7 +605,7 @@
    "cited_by": [
     "frameworks/Set and setting[7]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -616,7 +616,7 @@
    "cited_by": [
     "frameworks/Grof's cartography of the psyche[9]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -627,9 +627,9 @@
    "cited_by": [
     "frameworks/Grof's cartography of the psyche[10]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC4677109.xml"
   },
@@ -640,7 +640,7 @@
    "cited_by": [
     "dmt/nature[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -651,7 +651,7 @@
    "cited_by": [
     "psilocybin/research[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -662,9 +662,9 @@
    "cited_by": [
     "dmt/overview[5]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC9747126.xml"
   },
@@ -675,9 +675,9 @@
    "cited_by": [
     "dmt/dose[5]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc-nd",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC12070030.xml"
   },
@@ -689,7 +689,7 @@
     "psilocybin/dose[25]",
     "psilocybin/research[23]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -701,9 +701,9 @@
     "psilocybin/dose[35]",
     "psilocybin/research[33]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC11804157.xml"
   },
@@ -715,7 +715,7 @@
     "psilocybin/dose[24]",
     "psilocybin/research[22]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -726,7 +726,7 @@
    "cited_by": [
     "dmt/safety[2]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -737,7 +737,7 @@
    "cited_by": [
     "frameworks/Mystical-type experience[0]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -750,7 +750,7 @@
     "dmt/dose[11]",
     "dmt/dose[12]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -763,7 +763,7 @@
     "psilocybin/overview[16]",
     "psilocybin/overview[17]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -775,9 +775,9 @@
    "cited_by": [
     "psilocybin/research[2]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC11062320.xml"
   },
@@ -789,7 +789,7 @@
     "psilocybin/dose[33]",
     "psilocybin/research[31]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -802,7 +802,7 @@
     "mescaline/safety[0]",
     "psilocybin/safety[2]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -815,7 +815,7 @@
     "psilocybin/dose[15]",
     "psilocybin/research[13]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -828,7 +828,7 @@
     "mescaline/safety[1]",
     "psilocybin/safety[4]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -839,7 +839,7 @@
    "cited_by": [
     "frameworks/Mystical-type experience[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -852,7 +852,7 @@
     "psilocybin/practice[6]",
     "psilocybin/safety[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -865,9 +865,9 @@
     "psilocybin/dose[26]",
     "psilocybin/research[24]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC5367551.xml"
   },
@@ -879,9 +879,9 @@
     "psilocybin/dose[2]",
     "psilocybin/research[10]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC5367557.xml"
   },
@@ -892,7 +892,7 @@
    "cited_by": [
     "frameworks/Set and setting[0]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -903,7 +903,7 @@
    "cited_by": [
     "psilocybin/safety[0]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -915,7 +915,7 @@
    "cited_by": [
     "dmt/overview[13]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -926,7 +926,7 @@
    "cited_by": [
     "frameworks/Set and setting[4]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -937,7 +937,7 @@
    "cited_by": [
     "frameworks/Set and setting[6]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -949,9 +949,9 @@
     "psilocybin/dose[30]",
     "psilocybin/research[28]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC13198616.xml"
   },
@@ -963,9 +963,9 @@
     "psilocybin/dose[20]",
     "psilocybin/research[18]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by-nc",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC13310279.xml"
   },
@@ -976,7 +976,7 @@
    "cited_by": [
     "frameworks/Set and setting[5]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -987,7 +987,7 @@
    "cited_by": [
     "dmt/safety[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -1001,7 +1001,7 @@
     "frameworks/Set and setting[2]",
     "frameworks/Set and setting[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -1014,9 +1014,9 @@
     "mescaline/overview[9]",
     "psilocybin/overview[18]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC2814854.xml"
   },
@@ -1027,7 +1027,7 @@
    "cited_by": [
     "psilocybin/overview[11]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -1040,9 +1040,9 @@
     "dmt/research[5]",
     "psilocybin/research[5]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC10845102.xml"
   },
@@ -1053,7 +1053,7 @@
    "cited_by": [
     "mescaline/overview[12]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -1066,7 +1066,7 @@
     "psilocybin/dose[16]",
     "psilocybin/research[14]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": null,
    "status": "abstract_only",
    "reason": "PMC copy is not open access"
@@ -1081,9 +1081,9 @@
     "psilocybin/practice[2]",
     "psilocybin/safety[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC6225734.xml"
   },
@@ -1094,9 +1094,9 @@
    "cited_by": [
     "frameworks/Set and setting[10]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC8129555.xml"
   },
@@ -1108,9 +1108,9 @@
     "mescaline/overview[7]",
     "mescaline/overview[8]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC8865417.xml"
   },
@@ -1124,9 +1124,9 @@
     "mescaline/practice[1]",
     "psilocybin/practice[1]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC9386447.xml"
   },
@@ -1140,9 +1140,9 @@
     "mescaline/practice[3]",
     "psilocybin/practice[3]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC9168432.xml"
   },
@@ -1162,9 +1162,9 @@
     "psilocybin/nature[8]",
     "psilocybin/nature[9]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC9693126.xml"
   },
@@ -1176,9 +1176,9 @@
     "psilocybin/overview[12]",
     "psilocybin/overview[13]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "license": "cc by",
-   "retrieved_at": "2026-12-07",
+   "retrieved_at": "2026-12-28",
    "status": "full_text",
    "file": "fulltext/PMC12030428.xml"
   },
@@ -1190,7 +1190,7 @@
     "psilocybin/dose[32]",
     "psilocybin/research[30]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   },
@@ -1202,7 +1202,7 @@
     "psilocybin/dose[19]",
     "psilocybin/research[17]"
    ],
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "status": "abstract_only",
    "reason": "no PMC copy"
   }
