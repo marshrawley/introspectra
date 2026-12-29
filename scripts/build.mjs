@@ -292,8 +292,8 @@ write("atlas.html", page("codex.html", "Codex", `<div class="intro"><h1>This pag
 
 // ---------------------------------------------------------------- the Atlas: Before / During / After
 const STATIONS = [
-  { t: "T−30d", phase: "before", id: "whether", title: "Whether at all", text: "Your health, your medications, your history, and what you actually have." },
-  { t: "T−7d", phase: "before", id: "arrangements", title: "Arrangements", text: "How much is a dose, who knows your plan, your space, the day after." },
+  { t: "T−30d", phase: "before", id: "whether", title: "Whether at all", text: "Why prepare, whether at all, your intention, your health and medications, and what you actually have." },
+  { t: "T−7d", phase: "before", id: "arrangements", title: "Arrangements", text: "How much is a dose, who knows your plan, a sitter or facilitator, your space, the day after." },
   { t: "T−24h", phase: "before", id: "last-checks", title: "Last checks", text: "Sleep, food, and a last look at the plan." },
   { t: "The day", phase: "during", id: "the-day", title: "On the day", text: "Staying safe on your own, when it gets hard, when to call.", day: true },
   { t: "T+24h", phase: "after", id: "after", title: "After", text: "Rest, write it down, hold off on big decisions." },
